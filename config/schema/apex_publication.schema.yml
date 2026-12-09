@@ -1,0 +1,12 @@
+# Config schema for the APEX Publication theme settings.
+#
+# Core has no wildcard schema for a theme's `<theme>.settings` object, so the
+# theme declares its own, as core's themes do. The type is
+# `apex_theme.settings`, not `theme_settings`: the saved object holds the same
+# keys as apex_theme's, which the APEX modules add to that type.
+#
+# Add a key here only if it belongs to this theme alone; shared keys belong in
+# the schema of the module that owns them.
+apex_publication.settings:
+  type: apex_theme.settings
+  label: 'APEX Publication theme settings'

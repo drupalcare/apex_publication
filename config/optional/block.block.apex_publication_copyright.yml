@@ -1,0 +1,36 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - apex_copyright
+  theme:
+    - apex_publication
+id: apex_publication_copyright
+theme: apex_publication
+region: copyright
+weight: -8
+provider: null
+plugin: apex_copyright_block
+settings:
+  id: apex_copyright_block
+  label: Copyright
+  label_display: '0'
+  provider: apex_copyright
+  copyright__text: '© %year% %site_name%. All rights reserved.'
+  copyright__start_year: ''
+  copyright__auto_year_on: true
+  copyright__organization_name: ''
+  copyright__legal_links: []
+  copyright__powered_by_text: 'Powered by APEX'
+  copyright__developer_name: 'Flash Web Center, LLC'
+  copyright__developer_url: 'https://flashwebcenter.com/'
+  copyright__show_logo_on: true
+  copyright__layout: stacked
+  copyright__separator: '|'
+  copyright__alignment: center
+  copyright__show_icons_on: true
+  copyright__extra_classes: ''
+  copyright__schema_org_enabled_on: true
+  copyright__schema_org_type: Organization
+  copyright__business_registration: ''
+visibility: {}

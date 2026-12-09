@@ -1,0 +1,50 @@
+# cspell:ignore autorun
+
+################################################################################
+# GitLab CI for the APEX Publication sub-theme on drupal.org.
+#
+# - `_STYLELINT_EXTRA: --config-basedir` is required. The theme ships a
+#   .stylelintrc.json whose `extends: stylelint-config-standard` cannot resolve
+#   from a drupal.org checkout, and the job fails with exit 78 without it. The
+#   config is shipped because core's own stylelint config rejects the
+#   `@layer apex.*` names, has no print units for the `@media print` block and
+#   requires an uppercase color space in `color-mix` where APEX writes lowercase.
+# - SKIP_TWIG_CS_FIXER stays at '1': that job needs core/.twig-cs-fixer.php,
+#   which exists only in Drupal 11.5 and later.
+# - Two switches per core variant: `OPT_IN_TEST_*` decides whether a job is
+#   created, `_AUTORUN_*` whether it runs. The template defaults every
+#   `_AUTORUN_` except CURRENT to 'none', so opting in alone would leave the
+#   advertised `^11.3 || ^12` range untested.
+################################################################################
+
+include:
+  - project: $_GITLAB_TEMPLATES_REPO
+    ref: $_GITLAB_TEMPLATES_REF
+    file:
+      - '/includes/include.drupalci.main.yml'
+      - '/includes/include.drupalci.variables.yml'
+      - '/includes/include.drupalci.workflows.yml'
+
+variables:
+  OPT_IN_TEST_PREVIOUS_MINOR: 1
+  _AUTORUN_PREVIOUS_MINOR: 'all'
+  OPT_IN_TEST_NEXT_MINOR: 1
+  _AUTORUN_NEXT_MINOR: 'all'
+  OPT_IN_TEST_NEXT_MAJOR: 1
+  _AUTORUN_NEXT_MAJOR: 'all'
+  OPT_IN_TEST_MAX_PHP: 1
+  _AUTORUN_MAX_PHP: 'all'
+  _PHPUNIT_CONCURRENT: '1'
+  SKIP_TWIG_CS_FIXER: '1'
+  # Without this line stylelint cannot load the project's config (exit 78,
+  # ConfigurationError); see the header.
+  _STYLELINT_EXTRA: '--config-basedir $CI_PROJECT_DIR/$_WEB_ROOT/core'
+
+  # Failure policy. Every upstream lint job ends `allow_failure: true`, so a
+  # red job would still give a green pipeline.
+  #
+  # Binding: phpcs and phpstan.
+  # Advisory: stylelint, eslint and cspell. The theme ships no JavaScript, so
+  # the eslint job has nothing to read.
+  _PHPCS_ALLOW_FAILURE: '0'
+  _PHPSTAN_ALLOW_FAILURE: '0'

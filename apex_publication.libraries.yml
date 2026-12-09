@@ -1,0 +1,6 @@
+global:
+  css:
+    theme:
+      css/pb/highlight-alert.css: {}
+  dependencies:
+    - apex_theme/global

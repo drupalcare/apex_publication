@@ -1,0 +1,16 @@
+# cspell dictionary for this theme.
+#
+# Each theme ships its own copy because drupal.org's cspell job reads
+# `.cspell-project-words.txt` from the project root of each project.
+#
+# Add real words and machine names only. A misspelling is corrected in the
+# source, not added here.
+analyse
+autorun
+loginoverlay
+mainnavigation
+mglaman
+offcanvas
+searchoverlay
+socialicons
+useraccountmenu

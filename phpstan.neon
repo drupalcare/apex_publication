@@ -1,0 +1,22 @@
+# PHPStan for the APEX Publication sub-theme.
+#
+# No baseline is shipped: a baseline is a list of problems a contributor is
+# told to ignore. A suppression, if one is ever needed, goes in `ignoreErrors`
+# with a reason.
+#
+# tests/ is excluded because the test class extends
+# `Drupal\Tests\apex_theme\Functional\SubThemeRenderTestBase`, which lives in
+# the apex_theme project. Analyzed alone, this package cannot resolve that
+# class, so every inherited method reports as undefined. Needs checking on a
+# drupal.org pipeline, where apex_theme is installed and the exclusion may be
+# unnecessary.
+parameters:
+  level: 6
+  paths:
+    - .
+  excludePaths:
+    - '*/node_modules/*'
+    - 'tests/*'
+  fileExtensions:
+    - php
+    - theme

@@ -1,0 +1,55 @@
+/**
+ * @file
+ * APEX Publication: the demo notice in the highlight region (an alert holding an accordion).
+ *
+ * Colours: only the highlight region's own --r-* variables (website rule CSS-98).
+ * The scheme sets them from the approved mockup (scheme-regions.yml, build step B3).
+ * In css/pb/ because it overrides Paragraphs Bundles' own unlayered styles
+ * (website rule CSS-88); every selector names a Paragraphs Bundles class.
+ */
+
+/* The region's background runs edge to edge. */
+.apex-highlight:has(.pb-alert) {
+  color: var(--r-text);
+  background-color: var(--r-background);
+}
+
+/* Paragraphs Bundles colours its inner text with --pb-tx; nested bundles inherit it. */
+.apex-highlight .paragraphs-bundles {
+  --pb-tx: var(--r-text);
+}
+
+.apex-highlight .paragraphs-bundles.pb-alert,
+.apex-highlight .paragraphs-bundles.pb-alert[data-alert-state] > .pb-ui-inner {
+  color: var(--r-text);
+  border: 0;
+  background-color: var(--r-background);
+}
+
+/* The mockup draws the notice without the alert's state icon. */
+.apex-highlight .paragraphs-bundles.pb-alert[data-alert-state] > .pb-ui-inner > .pb-alert--top > .pb-alert__state-icon {
+  display: none;
+}
+
+.apex-highlight .paragraphs-bundles.pb-accordion .pb-accordion__button {
+  padding-block: 4px;
+  color: var(--r-heading);
+  background-color: transparent;
+  font-weight: 600;
+}
+
+/* Hover and focus change nothing but the text. */
+.apex-highlight .paragraphs-bundles.pb-accordion .pb-accordion__button:hover,
+.apex-highlight .paragraphs-bundles.pb-accordion .pb-accordion__button:focus {
+  color: var(--r-heading);
+  background-color: transparent;
+}
+
+.apex-highlight .pb-accordion__pane a {
+  text-decoration: underline;
+  color: var(--r-link);
+}
+
+.apex-highlight .pb-accordion__pane a:hover {
+  color: var(--r-link-hover);
+}

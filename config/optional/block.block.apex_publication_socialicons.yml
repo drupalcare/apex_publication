@@ -1,0 +1,113 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - apex_social
+  theme:
+    - apex_publication
+id: apex_publication_socialicons
+theme: apex_publication
+region: nav_footer
+weight: 0
+provider: null
+plugin: apex_social_icons
+settings:
+  id: apex_social_icons
+  label: 'Social Icons'
+  label_display: '0'
+  provider: apex_social
+  social__links:
+    facebook:
+      platform: facebook
+      url: 'https://www.facebook.com/yourpage'
+      weight: 0
+      enabled: false
+    twitter:
+      platform: twitter
+      url: 'https://x.com/yourhandle'
+      weight: 1
+      enabled: false
+    bluesky:
+      platform: bluesky
+      url: 'https://bsky.app/profile/yourhandle'
+      weight: 2
+      enabled: false
+    linkedin:
+      platform: linkedin
+      url: 'https://www.linkedin.com/company/yourcompany'
+      weight: 3
+      enabled: false
+    instagram:
+      platform: instagram
+      url: 'https://www.instagram.com/yourhandle'
+      weight: 4
+      enabled: false
+    youtube:
+      platform: youtube
+      url: 'https://www.youtube.com/user/yourchannel'
+      weight: 5
+      enabled: false
+    pinterest:
+      platform: pinterest
+      url: 'https://www.pinterest.com/yourprofile'
+      weight: 6
+      enabled: false
+    mastodon:
+      platform: mastodon
+      url: 'https://mastodon.social/@yourhandle'
+      weight: 7
+      enabled: false
+    threads:
+      platform: threads
+      url: 'https://www.threads.net/@yourhandle'
+      weight: 8
+      enabled: false
+    tiktok:
+      platform: tiktok
+      url: 'https://www.tiktok.com/@yourhandle'
+      weight: 9
+      enabled: false
+    reddit:
+      platform: reddit
+      url: 'https://www.reddit.com/user/yourprofile'
+      weight: 10
+      enabled: false
+    whatsapp:
+      platform: whatsapp
+      url: 'https://wa.me/yourphonenumber'
+      weight: 11
+      enabled: false
+    telegram:
+      platform: telegram
+      url: 'https://t.me/yourhandle'
+      weight: 12
+      enabled: false
+    snapchat:
+      platform: snapchat
+      url: 'https://www.snapchat.com/add/yourhandle'
+      weight: 13
+      enabled: false
+    drupal:
+      platform: drupal
+      url: 'https://www.drupal.org/u/yourprofile'
+      weight: 14
+      enabled: false
+    rss:
+      platform: rss
+      url: '/rss.xml'
+      weight: 15
+      enabled: false
+    email:
+      platform: email
+      url: 'contact@example.com'
+      weight: 16
+      enabled: false
+  social__size: medium
+  social__color_mode: brand
+  social__custom_color: ''
+  social__shape: circle
+  social__fill: none
+  social__hover: scale
+  social__entrance: none
+  social__tooltip_on: false
+visibility: {}

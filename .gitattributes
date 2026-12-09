@@ -1,0 +1,6 @@
+# Keep development files out of the release tarball drupal.org builds from a tag.
+#
+# `tests/`, phpcs.xml, phpstan.neon and .gitlab-ci.yml stay in the tarball:
+# drupal.org runs them from the project root.
+/.gitattributes    export-ignore
+/.DS_Store         export-ignore

@@ -1,0 +1,45 @@
+name: 'APEX Publication'
+type: theme
+description: 'Sub-theme of APEX Theme for news and magazine publishers.'
+package: APEX
+base theme: apex_theme
+core_version_requirement: ^11.3 || ^12
+# This theme has no .theme file. The PHP it relies on lives in the apex module.
+dependencies:
+  - apex:apex_subtheme_helper
+php: 8.3
+
+libraries:
+  - apex_publication/global
+
+# The 28 regions of apex_theme, declared again because Drupal does not
+# inherit regions from a base theme.
+regions:
+  overlay_search: 'Overlay Search'
+  overlay_login: 'Overlay Login'
+  highlight: 'Highlight'
+  header: 'Header'
+  nav_primary: 'Primary Navigation'
+  nav_offcanvas: 'Off-Canvas Navigation'
+  hero: 'Hero'
+  top_first: 'Top First'
+  top_second: 'Top Second'
+  top_third: 'Top Third'
+  messages: 'Messages'
+  title: 'Title'
+  breadcrumb: 'Breadcrumb'
+  content_above: 'Content Above'
+  sidebar_first: 'Sidebar First'
+  content: 'Content'
+  sidebar_second: 'Sidebar Second'
+  content_below: 'Content Below'
+  bottom_first: 'Bottom First'
+  bottom_second: 'Bottom Second'
+  bottom_third: 'Bottom Third'
+  bottom_fourth: 'Bottom Fourth'
+  footer_first: 'Footer First'
+  footer_second: 'Footer Second'
+  footer_third: 'Footer Third'
+  nav_footer: 'Footer Navigation'
+  copyright: 'Copyright'
+  hidden: 'Hidden'

@@ -1,1 +1,38 @@
+# Files that must never enter the project repository.
+#
+# A tracked file stays tracked whatever this file says, so it only keeps new
+# local files out. It complements .gitattributes, which controls what is
+# left out of the release tarball.
+
+# --- OS and editor noise -----------------------------------------------------
 .DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- Dependencies, installed rather than committed ---------------------------
+/vendor/
+/node_modules/
+composer.lock
+package-lock.json
+
+# --- Tooling caches ----------------------------------------------------------
+.phpunit.result.cache
+.phpcs.cache
+.stylelintcache
+.eslintcache
+.twig-cs-fixer.cache
+
+# --- Build output ------------------------------------------------------------
+/dist/
+/build/
+
+# --- Local assistant working files ------------------------------------------
+.claude/
+
+# --- Python caches left by local scripts (added 2026-12-09) -----------------
+__pycache__/
+*.pyc

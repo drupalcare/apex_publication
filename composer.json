@@ -1,0 +1,45 @@
+{
+    "name": "drupal/apex_publication",
+    "description": "Sub-theme of APEX for newspapers, magazines and blogs. It adds a dateline masthead strip and a byline component, a serif editorial type pair, and sets the Editorial color scheme.",
+    "type": "drupal-theme",
+    "license": "GPL-2.0-or-later",
+    "homepage": "https://www.drupal.org/project/apex_publication",
+    "require": {
+        "php": ">=8.3",
+        "drupal/apex_theme": "*",
+        "drupal/core": "^11.3 || ^12"
+    },
+    "require-dev": {
+        "drupal/coder": "^8.3",
+        "mglaman/phpstan-drupal": "^2.0",
+        "phpstan/extension-installer": "^1.4",
+        "phpstan/phpstan": "^2.0",
+        "phpstan/phpstan-deprecation-rules": "^2.0",
+        "squizlabs/php_codesniffer": "^3.7",
+        "vincentlanglet/twig-cs-fixer": "^3.0"
+    },
+    "suggest": {
+        "drupal/apex": "REQUIRED for the theme settings this sub-theme styles to appear. It inherits every setting from apex_theme, and each of those is owned by an apex_* module."
+    },
+    "scripts": {
+        "phpcs": "phpcs --standard=phpcs.xml",
+        "phpcbf": "phpcbf --standard=phpcs.xml",
+        "phpstan": "phpstan analyse -c phpstan.neon --memory-limit=512M",
+        "twig-cs": "twig-cs-fixer lint templates/ partials/",
+        "lint:php": [
+            "@phpcs",
+            "@phpstan"
+        ],
+        "test": [
+            "@lint:php",
+            "@twig-cs"
+        ]
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true,
+            "phpstan/extension-installer": true
+        }
+    }
+}

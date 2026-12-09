@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  PHP_CodeSniffer ruleset for the APEX Publication sub-theme: Drupal and
+  DrupalPractice. Every path resolves from inside this directory, so it works
+  from the drupal.org project root.
+
+  - `extensions` is limited to PHP files, so the Drupal standard's CSS and
+    JavaScript sniffs do not read css/.
+  - LineLength is excluded for tests/ and *.md, as Drupal core does: a test
+    method name plus an assertion message often passes 80 columns.
+  - @author tags are allowed.
+  - ValidFunctionName strict is off. Strict mode rejects two adjacent capitals,
+    so a test named testRendersACard would fail. Snake_case names are still
+    flagged.
+-->
+<ruleset name="APEX Publication">
+  <description>APEX Publication sub-theme coding standards - Drupal + DrupalPractice.</description>
+
+  <file>.</file>
+
+  <arg name="extensions" value="php,module,inc,install,test,profile,theme"/>
+
+  <exclude-pattern>*/node_modules/*</exclude-pattern>
+
+  <rule ref="Drupal"/>
+  <rule ref="DrupalPractice"/>
+
+  <rule ref="Drupal.Commenting.DocComment.AuthorTag">
+    <severity>0</severity>
+  </rule>
+  <rule ref="DrupalPractice.Commenting.AuthorTag">
+    <severity>0</severity>
+  </rule>
+
+  <rule ref="Drupal.Files.LineLength.TooLong">
+    <exclude-pattern>*.md</exclude-pattern>
+    <exclude-pattern>*/tests/*</exclude-pattern>
+  </rule>
+
+  <rule ref="Drupal.NamingConventions.ValidFunctionName">
+    <properties>
+      <property name="strict" value="false"/>
+    </properties>
+  </rule>
+</ruleset>

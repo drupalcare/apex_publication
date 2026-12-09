@@ -1,0 +1,25 @@
+# APEX Publication theme settings.
+#
+# This file lives in config/install/, not config/optional/: core installs
+# only config entities from config/optional, so simple config there is
+# skipped. The block.block.*.yml files are entities and stay in
+# config/optional.
+#
+# Every key this theme needs is declared here. There is no base-theme
+# fallback: the theme settings are read from system.theme.global and this
+# theme's own settings only.
+
+features:
+  comment_user_picture: true
+  comment_user_verification: true
+  favicon: true
+  logo: true
+  name: true
+  node_user_picture: true
+  slogan: true
+
+logo:
+  use_default: true
+
+favicon:
+  use_default: true
