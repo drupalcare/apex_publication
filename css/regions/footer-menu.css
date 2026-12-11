@@ -1,0 +1,15 @@
+/**
+ * @file
+ * APEX Publication: the footer menu row (the nav_footer region), layout only.
+ *
+ * Source: the approved mockup, mockups/view/publication/v001/home.html.
+ * Verdicts (CSS-10): SUB; APEX has no setting for the row spacing.
+ */
+
+@layer apex.subtheme {
+  /* One row from the left, 24px between links, as in the mockup. */
+  .hx-sc-menu-block-footer-menu .apex-menu__menubar {
+    justify-content: space-between;
+    gap: 0 var(--apex-px24);
+  }
+}

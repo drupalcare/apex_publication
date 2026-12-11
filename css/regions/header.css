@@ -1,0 +1,40 @@
+/**
+ * @file
+ * APEX Publication: the header region (logo and site name), layout and type only.
+ *
+ * Source: the approved mockup, mockups/view/publication/v001/home.html.
+ * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
+ * Verdicts (CSS-10): SUB, Publication's own look; APEX has no setting for the logo
+ * size or the branding gap. The fonts and the site name size are APEX settings,
+ * written by mockup-to-spec.py.
+ * The mockup draws the date line above the logo; APEX puts it beside the logo
+ * (BLOCKERS.md, header rows above the logo).
+ */
+
+@layer apex.subtheme {
+  /* Logo 68px high, 16px before the name, as in the mockup. */
+  .hx-sc-site-logo .apex-branding__logo-svg > :where(svg) {
+    inline-size: auto;
+    block-size: calc(var(--apex-px48) + var(--apex-px20));
+  }
+
+  .hx-sc-site-logo .apex-branding__wrapper {
+    align-items: center;
+    gap: var(--apex-px16);
+  }
+
+  /* The site name: the heading font (APEX's site-name list holds display faces only), bold and slightly tight, no heading margin. */
+  .hx-sc-site-logo .site-name {
+    margin: 0;
+    letter-spacing: -0.02em;
+    font-family: var(--apex-font-heading, inherit);
+    font-weight: var(--apex-font-bold);
+  }
+
+  /* The slogan: italic in the heading font, 8px under the name, as in the mockup. */
+  .hx-sc-site-logo .site-slogan {
+    margin-block-start: var(--apex-px8);
+    font-family: var(--apex-font-heading, inherit);
+    font-style: italic;
+  }
+}

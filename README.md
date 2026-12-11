@@ -10,7 +10,7 @@ Project page: https://www.drupal.org/project/apex_publication
 
 From `apex_publication.info.yml` and `composer.json`:
 
-- Drupal ^11.3 or ^12, and PHP 8.3 or later.
+- Drupal core `^11.3 || ^12`, and PHP 8.3 or later.
 - Base theme: [APEX Theme](https://www.drupal.org/project/apex_theme)
   (`drupal/apex_theme`).
 - The [APEX](https://www.drupal.org/project/apex) module (`drupal/apex`),

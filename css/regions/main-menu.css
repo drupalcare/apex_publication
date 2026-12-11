@@ -1,0 +1,25 @@
+/**
+ * @file
+ * APEX Publication: the main menu, layout and type only.
+ *
+ * Source: the approved mockup, mockups/view/publication/v001/home.html.
+ * Verdicts (CSS-10): SUB; the spacing uses the variables apex_menu reads (CSS-94);
+ * no APEX setting gives the label weight.
+ */
+
+@layer apex.subtheme {
+  /* 32px between labels: 16px gap plus APEX's own 8px label padding on each side, as in the mockup. */
+  .hx-sc-main-menu {
+    --apex-menu-toggler-size: var(--apex-px24);
+    --apex-menu-toggler-icon-size: var(--apex-px16);
+  }
+
+  .hx-sc-main-menu .apex-menu__menubar {
+    gap: var(--apex-px16);
+  }
+
+  /* Semibold labels, as in the mockup. */
+  .hx-sc-main-menu .apex-menu__link {
+    font-weight: var(--apex-font-semibold);
+  }
+}
