@@ -1,0 +1,31 @@
+/**
+ * @file
+ * APEX Publication: color declarations of the theme's own CSS (website rule CSS-87).
+ *
+ * Only the scheme's own variables are read here; no color value and no new
+ * color variable (CSS-98). Attached last, as the apex_publication/scheme
+ * library.
+ */
+
+/* The dateline band: the header's form gray, ruled in the heading color. */
+.hx-sc-header-block-block-header-one {
+  border-color: var(--r-heading);
+  background-color: var(--r-form-background);
+}
+
+/* The ear: a border-colored box with a link-hover top rule. */
+.hx-sc-header-block-block-header-two {
+  border-color: var(--r-border);
+  border-block-start-color: var(--r-link-hover);
+}
+
+/* Subscribe: the region's button colors. */
+.hx-sc-header-block-block-header-two .paragraphs-bundles p a[href] {
+  color: var(--r-button-text);
+  background-color: var(--r-button-background);
+}
+
+.hx-sc-header-block-block-header-two .paragraphs-bundles p a[href]:hover {
+  color: var(--r-button-text-hover);
+  background-color: var(--r-button-background-hover);
+}

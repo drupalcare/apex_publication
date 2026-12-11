@@ -24,11 +24,13 @@
   .hx-sc-social-links .apex-social__list {
     justify-content: flex-start;
     gap: var(--apex-px10);
+    padding-inline: 0;
   }
 
+  /* Social icons: 46px outlined squares, as in the mockup (shape, fill and color are the block's settings). */
   .hx-sc-social-links .apex-social__icon {
-    inline-size: calc(var(--apex-px20) + var(--apex-px4));
-    block-size: calc(var(--apex-px20) + var(--apex-px4));
+    inline-size: calc(var(--apex-px48) - var(--apex-px2));
+    block-size: calc(var(--apex-px48) - var(--apex-px2));
   }
 
   /* The reading menu: two columns of 48px semibold lines, as in the mockup. */
@@ -41,5 +43,12 @@
   .hx-sc-menu-block-nav-read-and-listen .apex-menu__link {
     min-block-size: var(--apex-px48);
     font-weight: var(--apex-font-semibold);
+  }
+
+  /* Footer columns 1fr, 1.1fr and 1.3fr from APEX's 992px footer breakpoint, as in the mockup; APEX's three-column presets are equal or 1-2-1. */
+  @media (min-width: 62rem) {
+    .apex-footer__inner.apex-grid {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr) minmax(0, 1.3fr);
+    }
   }
 }

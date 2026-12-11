@@ -37,4 +37,66 @@
     font-family: var(--apex-font-heading, inherit);
     font-style: italic;
   }
+
+  /* Two rows, as in the mockup: the dateline band across the top; the nameplate on the left and the ear (support line and Subscribe) on the right. Placed by grid lines, because APEX's header preset orders the logo first. */
+  .apex-header__inner:has(> .hx-sc-header-block-block-header-one) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 20rem);
+    align-items: center;
+    gap: var(--apex-px16) var(--apex-px32);
+  }
+
+  .apex-header__inner > :where(.apex-skip-target) {
+    grid-area: 1 / 1;
+  }
+
+  .hx-sc-site-logo {
+    grid-row: 2;
+    grid-column: 1;
+  }
+
+  /* The dateline: a 44px band, semibold, ruled underneath. */
+  .hx-sc-header-block-block-header-one {
+    display: flex;
+    grid-row: 1;
+    grid-column: 1 / -1;
+    align-items: center;
+    min-block-size: calc(var(--apex-px32) + var(--apex-px12));
+    padding-inline: var(--apex-px16);
+    border-block-end: calc(var(--apex-px2) + var(--apex-border-thin)) solid;
+    font-weight: var(--apex-font-semibold);
+  }
+
+  .hx-sc-header-block-block-header-one :where(p) {
+    margin: 0;
+  }
+
+  /* The ear: a box up to 20rem wide, a 4px top rule, italic serif words over a filled button. */
+  .hx-sc-header-block-block-header-two {
+    display: grid;
+    grid-row: 2;
+    grid-column: 2;
+    justify-items: start;
+    gap: var(--apex-px10);
+    padding: var(--apex-px12) var(--apex-px16);
+    border: var(--apex-border-thin) solid;
+    border-block-start-width: var(--apex-px4);
+    font-family: var(--apex-font-heading, inherit);
+    font-size: var(--apex-text-lg);
+    font-style: italic;
+  }
+
+  .hx-sc-header-block-block-header-two :where(p) {
+    margin: 0;
+  }
+
+  /* Below 768px (APEX's medium grid breakpoint; the header has no breakpoint setting, CSS-61) the ear goes full width under the nameplate, as in the mockup. */
+  @media (max-width: 47.99rem) {
+    .hx-sc-header-block-block-header-two {
+      grid-row: 3;
+      grid-column: 1 / -1;
+      inline-size: 100%;
+      max-inline-size: none;
+    }
+  }
 }
