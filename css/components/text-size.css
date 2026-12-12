@@ -6,8 +6,9 @@
  * classes that file adds. The sizes apply only while `<html>` carries
  * `data-apex-text-size` (set by that file on story pages only) and only to the
  * story body text in main; headings keep their own sizes.
- * Colors are not here: the buttons take APEX's button colors, and any change
- * belongs in css/scheme/apex_publication-scheme.css (CSS-87).
+ * The buttons' own rules (size, frame, pressed state, focus) are in
+ * css/pb/text-size.css, because Paragraphs Bundles resets buttons outside any
+ * layer. Colors are not here: css/scheme/apex_publication-scheme.css (CSS-87).
  */
 
 @layer apex.subtheme {
@@ -39,14 +40,6 @@
     font-weight: var(--apex-font-semibold);
   }
 
-  /* Each button at least 44px square; the letter grows with the size it sets. */
-  .apex-page .apex-publication-text-size__button {
-    min-inline-size: var(--apex-interactive-min-size);
-    min-block-size: var(--apex-interactive-min-size);
-    padding-inline: var(--apex-px8);
-    line-height: 1;
-  }
-
   .apex-publication-text-size__glyph--standard {
     font-size: var(--apex-text-base);
   }
@@ -57,28 +50,6 @@
 
   .apex-publication-text-size__glyph--larger {
     font-size: var(--apex-text-xl);
-  }
-
-  /* The chosen size: bold, underlined and a thicker frame, never color alone. */
-  .apex-page .apex-publication-text-size__button[aria-pressed="true"] {
-    text-decoration: underline;
-    text-underline-offset: var(--apex-px4);
-    border-width: var(--apex-border-medium);
-    font-weight: var(--apex-font-bold);
-  }
-}
-
-/* No motion when a size is picked. */
-@media (prefers-reduced-motion: reduce) {
-  .apex-page .apex-publication-text-size__button {
-    transition: none;
-  }
-}
-
-/* Forced colors: keep a visible frame on every button. */
-@media (forced-colors: active) {
-  .apex-page .apex-publication-text-size__button {
-    border-style: solid;
   }
 }
 

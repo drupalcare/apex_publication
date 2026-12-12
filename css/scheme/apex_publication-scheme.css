@@ -36,3 +36,17 @@
   border-color: var(--r-border);
   background-color: var(--r-background);
 }
+
+/* Text size buttons: APEX's button colors, restated above the Paragraphs Bundles reset (css/pb/text-size.css). */
+.paragraphs-bundles .apex-publication-text-size__button {
+  --apex-focus-ring-color: var(--r-text);
+
+  color: var(--r-button-text);
+  border-color: var(--r-border);
+  background-color: var(--r-button-background);
+}
+
+.paragraphs-bundles .apex-publication-text-size__button:where(:hover) {
+  color: var(--r-button-text-hover);
+  background-color: var(--r-button-background-hover);
+}

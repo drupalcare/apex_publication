@@ -38,6 +38,7 @@ text_size:
   css:
     component:
       css/components/text-size.css: {}
+      css/pb/text-size.css: {}
   js:
     js/text-size.js: {}
   dependencies:

@@ -1,0 +1,64 @@
+/**
+ * @file
+ * APEX Publication: the "Text size" buttons, restated after the Paragraphs Bundles reset.
+ *
+ * The control is placed before the story body, inside `.paragraphs-bundles`,
+ * and Paragraphs Bundles resets every button there with `all: unset`, outside
+ * any cascade layer (paragraphs_bundles/css/paragraphs-bundles-base.css:93-99,
+ * specificity 0,1,1). This file therefore lives here, also outside a layer,
+ * naming the PB class (CSS-88 exception; selectors stay at 0,2,0). It restates
+ * what `all: unset` removed: APEX's form-control base (apex_theme
+ * css/base/apex-normalize.css:364-410), the focus ring
+ * (apex-normalize.css:569-570) and the button sizing from
+ * css/components/text-size.css, which this file replaced for the buttons.
+ * Group, label and glyph sizes: css/components/text-size.css.
+ * Colors: css/scheme/apex_publication-scheme.css (CSS-87).
+ */
+
+/* Each button at least 44px square; the letter grows with the size it sets. */
+.paragraphs-bundles .apex-publication-text-size__button {
+  display: inline-block;
+  overflow: visible;
+  margin: 0;
+  text-align: center;
+  text-decoration: none;
+  text-transform: none;
+  border: var(--apex-border-thin) solid;
+  border-radius: 0;
+  font-family: inherit;
+  font-size: 100%;
+  font-weight: inherit;
+  line-height: 1;
+  min-inline-size: var(--apex-interactive-min-size);
+  min-block-size: var(--apex-interactive-min-size);
+  padding-block: 0;
+  padding-inline: var(--apex-px8);
+  appearance: auto;
+}
+
+/* The chosen size: bold, underlined and a thicker frame, never color alone. */
+.paragraphs-bundles .apex-publication-text-size__button:where([aria-pressed="true"]) {
+  text-decoration: underline;
+  text-underline-offset: var(--apex-px4);
+  border-width: var(--apex-border-medium);
+  font-weight: var(--apex-font-bold);
+}
+
+.paragraphs-bundles .apex-publication-text-size__button:where(:focus-visible) {
+  outline: var(--apex-focus-ring-width) solid var(--apex-focus-ring-color);
+  outline-offset: var(--apex-focus-ring-offset);
+}
+
+/* No motion when a size is picked. */
+@media (prefers-reduced-motion: reduce) {
+  .paragraphs-bundles .apex-publication-text-size__button {
+    transition: none;
+  }
+}
+
+/* Forced colors: keep a visible frame on every button. */
+@media (forced-colors: active) {
+  .paragraphs-bundles .apex-publication-text-size__button {
+    border-style: solid;
+  }
+}
