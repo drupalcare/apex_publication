@@ -1,0 +1,90 @@
+/**
+ * @file
+ * APEX Publication: the "Text size" control of js/text-size.js and the story body sizes it sets, layout and type only.
+ *
+ * The control exists only when JavaScript made it, so its selectors are the
+ * classes that file adds. The sizes apply only while `<html>` carries
+ * `data-apex-text-size` (set by that file on story pages only) and only to the
+ * story body text in main; headings keep their own sizes.
+ * Colors are not here: the buttons take APEX's button colors, and any change
+ * belongs in css/scheme/apex_publication-scheme.css (CSS-87).
+ */
+
+@layer apex.subtheme {
+  /* The story body, one step and two steps up; paragraphs and lists inherit it. */
+  html[data-apex-text-size="large"] body.path-node:not(.path-frontpage) main .apex-field--text-formatted {
+    font-size: 112.5%;
+  }
+
+  html[data-apex-text-size="larger"] body.path-node:not(.path-frontpage) main .apex-field--text-formatted {
+    font-size: 125%;
+  }
+
+  /* A field inside a field is already scaled by its parent. */
+  html[data-apex-text-size] body.path-node:not(.path-frontpage) main .apex-field--text-formatted .apex-field--text-formatted {
+    font-size: inherit;
+  }
+
+  /* The group: the label and three buttons in one row above the story body. */
+  .apex-publication-text-size {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--apex-px8);
+    margin-block-end: var(--apex-space-s);
+    font-size: var(--apex-text-xs);
+  }
+
+  .apex-publication-text-size__label {
+    font-weight: var(--apex-font-semibold);
+  }
+
+  /* Each button at least 44px square; the letter grows with the size it sets. */
+  .apex-page .apex-publication-text-size__button {
+    min-inline-size: var(--apex-interactive-min-size);
+    min-block-size: var(--apex-interactive-min-size);
+    padding-inline: var(--apex-px8);
+    line-height: 1;
+  }
+
+  .apex-publication-text-size__glyph--standard {
+    font-size: var(--apex-text-base);
+  }
+
+  .apex-publication-text-size__glyph--large {
+    font-size: var(--apex-text-lg);
+  }
+
+  .apex-publication-text-size__glyph--larger {
+    font-size: var(--apex-text-xl);
+  }
+
+  /* The chosen size: bold, underlined and a thicker frame, never color alone. */
+  .apex-page .apex-publication-text-size__button[aria-pressed="true"] {
+    text-decoration: underline;
+    text-underline-offset: var(--apex-px4);
+    border-width: var(--apex-border-medium);
+    font-weight: var(--apex-font-bold);
+  }
+}
+
+/* No motion when a size is picked. */
+@media (prefers-reduced-motion: reduce) {
+  .apex-page .apex-publication-text-size__button {
+    transition: none;
+  }
+}
+
+/* Forced colors: keep a visible frame on every button. */
+@media (forced-colors: active) {
+  .apex-page .apex-publication-text-size__button {
+    border-style: solid;
+  }
+}
+
+/* Nothing to press on paper. */
+@media print {
+  .apex-publication-text-size {
+    display: none;
+  }
+}

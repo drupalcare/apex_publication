@@ -19,3 +19,27 @@ scheme:
       css/scheme/apex_publication-scheme.css: {}
   dependencies:
     - apex_publication/global
+
+# Quote this passage (feature PUB-M1).
+quote_passage:
+  css:
+    component:
+      css/components/quote-passage.css: {}
+  js:
+    js/quote-passage.js: {}
+  dependencies:
+    - core/drupal
+    - core/drupal.announce
+    - core/once
+    - apex/clipboard
+
+# Reader text size on article pages (feature PUB-2).
+text_size:
+  css:
+    component:
+      css/components/text-size.css: {}
+  js:
+    js/text-size.js: {}
+  dependencies:
+    - core/drupal
+    - core/once

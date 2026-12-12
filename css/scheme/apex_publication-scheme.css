@@ -29,3 +29,10 @@
   color: var(--r-button-text-hover);
   background-color: var(--r-button-background-hover);
 }
+
+/* Quote this passage bar (css/components/quote-passage.css sets its layout): opaque over the text. */
+.apex-publication-quote {
+  color: var(--r-text);
+  border-color: var(--r-border);
+  background-color: var(--r-background);
+}

@@ -1,0 +1,75 @@
+/**
+ * @file
+ * APEX Publication: the "Citation tools" bar ("Copy as citation") of js/quote-passage.js, layout and type only.
+ *
+ * The bar exists only when JavaScript made it, so every selector here is a
+ * class that file adds. It sits fixed at the foot of the window, inline end,
+ * so it covers no text near the selection and moves nothing on the page.
+ * The button is the parent's copy button (apex/clipboard); its focus ring,
+ * glyph, forced-colors glyph and print rule come from
+ * apex/css/components/apex-icon-button.css.
+ * Colors are not here: the bar's ground, text and border color belong in
+ * css/scheme/apex_publication-scheme.css (CSS-87).
+ */
+
+@layer apex.subtheme {
+  /* The bar: a small box at the foot of the window, at the sticky level, below the header and dialogs. */
+  .apex-publication-quote {
+    position: fixed;
+    z-index: var(--apex-z-sticky);
+    inset-block-end: var(--apex-space-s);
+    inset-inline-end: var(--apex-space-s);
+    padding: var(--apex-px4);
+    border: var(--apex-border-thin) solid;
+    border-radius: var(--apex-radius-md);
+  }
+
+  .apex-publication-quote[hidden] {
+    display: none;
+  }
+
+  /* The button: icon and words side by side, at least 44px high and wide. */
+  .apex-publication-quote__button {
+    gap: var(--apex-px8);
+    min-inline-size: var(--apex-interactive-min-size);
+    min-block-size: var(--apex-interactive-min-size);
+    padding-inline: var(--apex-space-xs);
+    font-family: var(--apex-font-global, inherit);
+    font-size: var(--apex-text-base);
+    font-weight: var(--apex-font-semibold);
+  }
+
+  /* The copy glyph at 20px beside the words (the parent sizes it to fill an icon-only box). */
+  .apex-publication-quote__button .apex-copy__icon {
+    inline-size: var(--apex-px20);
+    block-size: var(--apex-px20);
+  }
+}
+
+/* The bar appears and hides with no motion, so there is nothing to reduce. */
+@media (prefers-reduced-motion: reduce) {
+  .apex-publication-quote {
+    transition: none;
+  }
+}
+
+/* A thicker frame where the reader asks for more contrast. */
+@media (prefers-contrast: more) {
+  .apex-publication-quote {
+    border-width: var(--apex-border-medium);
+  }
+}
+
+/* Forced colors: the system draws ground, text and frame. */
+@media (forced-colors: active) {
+  .apex-publication-quote {
+    border-style: solid;
+  }
+}
+
+/* Nothing to quote on paper. */
+@media print {
+  .apex-publication-quote {
+    display: none;
+  }
+}

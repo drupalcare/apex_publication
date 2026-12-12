@@ -11,6 +11,8 @@ php: 8.3
 
 libraries:
   - apex_publication/global
+  - apex_publication/text_size
+  - apex_publication/quote_passage
   - apex_publication/scheme
 
 # The 28 regions of apex_theme, declared again because Drupal does not
