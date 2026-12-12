@@ -1,0 +1,28 @@
+/**
+ * @file
+ * APEX Publication: the footer "Theme demo by Flash Web Center" line as one sentence.
+ *
+ * The package builds the line from several Paragraphs Bundles paragraphs (the
+ * words, an icon, the link, the company line, an icon, the Comptroller link);
+ * the mockup prints them as one paragraph (mockups/view/publication/v001/home.html,
+ * p.llc). Paragraphs Bundles sets their display outside any cascade layer, so
+ * this override lives here, also outside a layer, naming PB classes (CSS-88
+ * exception).
+ */
+
+.hx-sc-footer-block-block-socialicons-text :is(.paragraphs-bundles, .pb-ui-inner, .pb-content__full, .pb-icon__header, .icon-wrapper, .apex-field, p) {
+  display: inline;
+  margin: 0;
+  padding: 0;
+}
+
+/* The icon paragraphs: Paragraphs Bundles lays them out with four-class selectors, matched here plus the block class. */
+.hx-sc-footer-block-block-socialicons-text .paragraphs-bundles.pb-icon.pb-icon--line :is(.pb-icon__inner, .pb-content__full, .pb-icon__header, .icon-wrapper, .apex-field) {
+  display: inline;
+}
+
+/* The link icons sit on the text line. */
+.hx-sc-footer-block-block-socialicons-text .paragraphs-bundles.pb-icon .pb-svg {
+  display: inline-flex;
+  vertical-align: middle;
+}

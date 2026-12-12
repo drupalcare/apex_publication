@@ -6,5 +6,16 @@ global:
       css/regions/footer.css: {}
       css/regions/footer-menu.css: {}
       css/pb/highlight-alert.css: {}
+      css/pb/footer-made-by.css: {}
+      css/pb/header-ear.css: {}
   dependencies:
     - apex_theme/global
+
+# Color declarations, kept apart from layout (website rule CSS-87); attached
+# after global in apex_publication.info.yml.
+scheme:
+  css:
+    theme:
+      css/scheme/apex_publication-scheme.css: {}
+  dependencies:
+    - apex_publication/global
