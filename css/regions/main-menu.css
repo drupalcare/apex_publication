@@ -8,7 +8,7 @@
  */
 
 @layer apex.subtheme {
-  /* Labels with no side padding, 48px high, and the mockup's gap (clamp(1rem, 2vw, 2rem)) between them. The padding variables are apex_menu's (apex_menu/css/base/apex-menu-variables.css:46-47, read at apex-menu-basic.css:113-114). */
+  /* Labels with no side padding, 48px high and the mockup's gap (clamp(1rem, 2vw, 2rem)) between them. The padding variables are apex_menu's (apex_menu/css/base/apex-menu-variables.css:46-47, read at apex-menu-basic.css:113-114). */
   .hx-sc-main-menu {
     --apex-menu-toggler-size: var(--apex-px24);
     --apex-menu-toggler-icon-size: var(--apex-px16);
@@ -20,14 +20,11 @@
     gap: clamp(var(--apex-px16), 2vw, var(--apex-px32));
   }
 
-  .hx-sc-main-menu .apex-menu__default > li.apex-menu__item > :is(a, span, button) {
+  .hx-sc-main-menu .apex-menu__link {
     display: inline-flex;
     align-items: center;
+    box-sizing: border-box;
     min-block-size: var(--apex-px48);
-  }
-
-  /* Semibold labels, as in the mockup. */
-  .hx-sc-main-menu .apex-menu__link {
     font-weight: var(--apex-font-semibold);
   }
 }

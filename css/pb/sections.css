@@ -17,7 +17,7 @@
  * keep the mockup's clamp(); fixed steps use --apex-px* (apex-variables.css:102-114).
  * Verdicts (CSS-10): SUB. Not here (PB settings, content or a wrapper the site does not have):
  * the "Top stories" heading alignment (center in the package, left in the mockup), the events
- * picture beside the ledger (two separate paragraphs here, one grid in the mockup), the voices
+ * picture beside the ledger (round 5: one two-column paragraph, l4_l8), the voices
  * portraits beside each quote, the flip card height and the strip picture height.
  */
 
@@ -29,14 +29,13 @@
 :where(.hx-pg-home) .hx-sc-band-grid,
 :where(.hx-pg-home) .hx-sc-band-slideshow-shuffle,
 :where(.hx-pg-home) .hx-sc-features-two-columns-signup,
-:where(.hx-pg-home) .hx-sc-rows-vvjb-ledger,
 :where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-tabs-glossary),
 :where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-grid),
 :where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-slideshow-shuffle),
-:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-image),
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-two-columns),
 :where(.hx-pg-home) .hx-sc-band-image:has(+ .hx-sc-features-two-columns-signup),
-:where(.hx-pg-home) .hx-sc-band-image:has(+ .hx-sc-rows-vvjb-ledger),
-:where(.hx-pg-home) .hx-sc-rows-vvjb-ledger + .hx-sc-prose-simple {
+:where(.hx-pg-home) .hx-sc-band-two-columns,
+:where(.hx-pg-home) .hx-sc-band-two-columns + .hx-sc-prose-simple {
   padding-inline: clamp(1.25rem, 4vw, 4rem);
 }
 
@@ -61,7 +60,7 @@
 :where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-tabs-glossary),
 :where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-grid),
 :where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-slideshow-shuffle),
-:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-image),
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-two-columns),
 :where(.hx-pg-home) .hx-sc-band-image:has(+ .hx-sc-features-two-columns-signup) {
   padding-block-start: clamp(2.5rem, 5vw, 4.5rem);
 }
@@ -69,7 +68,7 @@
 :where(.hx-pg-home) .hx-sc-band-tabs-glossary,
 :where(.hx-pg-home) .hx-sc-band-grid,
 :where(.hx-pg-home) .hx-sc-band-slideshow-shuffle,
-:where(.hx-pg-home) .hx-sc-rows-vvjb-ledger + .hx-sc-prose-simple {
+:where(.hx-pg-home) .hx-sc-band-two-columns + .hx-sc-prose-simple {
   padding-block-end: clamp(2.5rem, 5vw, 4.5rem);
 }
 
@@ -95,7 +94,7 @@
 :where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-tabs-glossary) :where(.field--name-pb-content-body),
 :where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-grid) :where(.field--name-pb-content-body),
 :where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-slideshow-shuffle) :where(.field--name-pb-content-body),
-:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-image) :where(.field--name-pb-content-body) {
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-two-columns) :where(.field--name-pb-content-body) {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
@@ -110,7 +109,7 @@
 :where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-tabs-glossary) h2,
 :where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-grid) h2,
 :where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-slideshow-shuffle) h2,
-:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-image) h2 {
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-two-columns) h2 {
   margin: 0;
   text-wrap: balance;
   font-family: var(--apex-font-heading, inherit);
@@ -121,7 +120,7 @@
 :where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-tabs-glossary) p,
 :where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-grid) p,
 :where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-slideshow-shuffle) p,
-:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-image) p {
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-two-columns) p {
   margin: 0;
 }
 

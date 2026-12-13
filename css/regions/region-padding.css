@@ -1,0 +1,28 @@
+/**
+ * @file
+ * APEX Publication: region padding the approved mockup leaves out.
+ *
+ * Moved here from the package theme settings on 2026-12-13: Hatchout locks region padding settings to the theme's
+ * defaults (hatchout library/layout-rules.yml locked_settings, owner rule 2026-11-18), so the package may not set them.
+ * Same result as the settings it replaces: APEX adds .apex-padding-inline-off / .apex-padding-block-off for them
+ * (apex_theme partials/_footer-container.html.twig, _nav-primary.html.twig, _top-container.html.twig), which skips
+ * apex_theme/css/layout/apex-layout.css:173-181. Layer apex.subtheme comes after apex.layout, so these win.
+ */
+
+@layer apex.subtheme {
+  .apex-footer__slot-inner--1 {
+    padding-inline: 0;
+  }
+
+  .apex-footer__slot-inner--2 {
+    padding-inline: 0;
+  }
+
+  .apex-footer__slot-inner--3 {
+    padding-inline: 0;
+  }
+
+  .apex-nav-primary__inner {
+    padding-block: 0;
+  }
+}

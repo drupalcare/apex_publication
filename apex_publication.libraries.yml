@@ -1,11 +1,13 @@
 global:
   css:
     theme:
+      css/regions/region-padding.css: {}
       css/regions/gutter.css: {}
       css/regions/header.css: {}
       css/regions/main-menu.css: {}
       css/regions/footer.css: {}
       css/regions/footer-menu.css: {}
+      css/regions/breadcrumb.css: {}
       css/pb/highlight-alert.css: {}
       css/pb/footer-made-by.css: {}
       css/pb/header-ear.css: {}

@@ -1,6 +1,6 @@
 name: 'APEX Publication'
 type: theme
-description: 'Sub-theme of APEX Theme for news and magazine publishers.'
+description: 'Sub-theme of APEX Theme for news and magazine publishers. <a href="https://docs.flashwebcenter.com/apex-publication">Documentation</a>, <a href="https://publication.flashwebcenter.com">Live demo</a>'
 package: APEX
 base theme: apex_theme
 core_version_requirement: ^11.3 || ^12

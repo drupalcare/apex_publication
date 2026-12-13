@@ -12,23 +12,26 @@
  */
 
 @layer apex.subtheme {
-  /* Logo 68px high, 16px before the name, as in the mockup. */
+  /* Logo 68px high, 16px before the name, its top level with the name's line (the name's line is 68px high), as in the mockup (.brand: flex, gap 16px). */
   .hx-sc-site-logo .apex-branding__logo-svg > :where(svg) {
     inline-size: auto;
     block-size: calc(var(--apex-px48) + var(--apex-px20));
   }
 
   .hx-sc-site-logo .apex-branding__wrapper {
-    align-items: center;
+    align-items: flex-start;
     gap: var(--apex-px16);
   }
 
   /* The site name: the heading font (APEX's site-name list holds display faces only), bold and slightly tight, no heading margin. */
   .hx-sc-site-logo .site-name {
+    display: flex;
+    align-items: center;
+    min-block-size: calc(var(--apex-px48) + var(--apex-px20));
     margin: 0;
     letter-spacing: -0.02em;
     font-family: var(--apex-font-heading, inherit);
-    font-weight: var(--apex-font-bold);
+    font-weight: 750;
   }
 
   /* The slogan: italic in the heading font, 8px under the name, as in the mockup. It wraps on a phone: APEX keeps it on
@@ -45,7 +48,8 @@
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 20rem);
     align-items: center;
-    gap: var(--apex-px16) var(--apex-px32);
+    gap: var(--apex-px24) var(--apex-px32);
+    padding-block: 0 1.1rem;
   }
 
   .apex-header__inner > :where(.apex-skip-target) {
@@ -63,7 +67,7 @@
     grid-row: 1;
     grid-column: 1 / -1;
     align-items: center;
-    min-block-size: calc(var(--apex-px32) + var(--apex-px12));
+    min-block-size: calc(var(--apex-px32) + var(--apex-px12) + var(--apex-px2) + var(--apex-border-thin));
     margin-inline: calc(-1 * var(--apex-region-padding-inline));
     padding-inline: var(--apex-region-padding-inline);
     border-block-end: calc(var(--apex-px2) + var(--apex-border-thin)) solid;
@@ -80,13 +84,14 @@
     grid-row: 2;
     grid-column: 2;
     justify-items: start;
-    gap: var(--apex-px10);
-    padding: var(--apex-px12) var(--apex-px16);
+    gap: 0.6rem;
+    padding: 0.8rem var(--apex-px16);
     border: var(--apex-border-thin) solid;
     border-block-start-width: var(--apex-px4);
     font-family: var(--apex-font-heading, inherit);
     font-size: calc(var(--apex-px16) + var(--apex-px2));
     font-style: italic;
+    line-height: 1.35;
   }
 
   .hx-sc-header-block-block-header-two :where(p) {
@@ -104,6 +109,18 @@
       grid-column: 1 / -1;
       inline-size: 100%;
       max-inline-size: none;
+      margin-block-start: calc(-1 * var(--apex-px8));
+    }
+  }
+
+  /* Phone (mockup max-width 600px): a 52px logo. */
+  @media (max-width: 37.5rem) {
+    .hx-sc-site-logo .apex-branding__logo-svg > :where(svg) {
+      block-size: calc(var(--apex-px48) + var(--apex-px4));
+    }
+
+    .hx-sc-site-logo .site-name {
+      min-block-size: calc(var(--apex-px48) + var(--apex-px4));
     }
   }
 }

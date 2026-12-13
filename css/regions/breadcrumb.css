@@ -1,0 +1,24 @@
+/**
+ * @file
+ * APEX Publication: the breadcrumb row on inner pages, layout and type only (colors: the region roles, set in the scheme file).
+ * Values from the mockup's own breadcrumb rules (hatchout_eggs/mockups/sites/p/publication/_work, every inner page).
+ */
+
+@layer apex.subtheme {
+  /* APEX's lines above and below the row stay; 16px text and 44px link rows, as in the mockup. */
+  .apex-breadcrumb .apex-breadcrumb__menu {
+    min-block-size: calc(var(--apex-px48) - var(--apex-px4));
+    font-size: 1rem;
+  }
+
+  .apex-breadcrumb .apex-breadcrumb__menu a {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: calc(var(--apex-px48) - var(--apex-px4));
+  }
+
+  /* The row is as tall as its links: no padding above or below, as in the mockup. */
+  .apex-breadcrumb > .apex-container__inner {
+    padding-block: 0;
+  }
+}

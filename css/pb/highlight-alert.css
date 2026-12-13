@@ -1,10 +1,11 @@
+/* cspell:ignore colors outside any layer */
 /**
  * @file
  * APEX Publication: the demo notice in the highlight region (an alert holding an accordion).
  *
- * Colours: only the highlight region's own --r-* variables (website rule CSS-98).
+ * Colors: only the highlight region's own --r-* variables (website rule CSS-98).
  * The scheme sets them from the approved mockup (scheme-regions.yml, build step B3).
- * In css/pb/ because it overrides Paragraphs Bundles' own unlayered styles
+ * In css/pb/ because it overrides Paragraphs Bundles' own outside any layer styles
  * (website rule CSS-88); every selector names a Paragraphs Bundles class.
  */
 
@@ -14,7 +15,7 @@
   background-color: var(--r-background);
 }
 
-/* Paragraphs Bundles colours its inner text with --pb-tx; nested bundles inherit it. */
+/* Paragraphs Bundles colors its inner text with --pb-tx; nested bundles inherit it. */
 .apex-highlight .paragraphs-bundles {
   --pb-tx: var(--r-text);
 }
@@ -32,10 +33,13 @@
 }
 
 .apex-highlight .paragraphs-bundles.pb-accordion .pb-accordion__button {
-  padding-block: 4px;
+  padding-block: 0;
+  min-block-size: 38px;
   color: var(--r-heading);
   background-color: transparent;
+  font-size: 1rem;
   font-weight: 600;
+  line-height: 1;
 }
 
 /* Hover and focus change nothing but the text. */
@@ -52,4 +56,9 @@
 
 .apex-highlight .pb-accordion__pane a:hover {
   color: var(--r-link-hover);
+}
+
+/* No space above or below the 38px row (Paragraphs Bundles pads the alert box 6px). */
+.apex-highlight .paragraphs-bundles.pb-alert > .pb-ui-inner {
+  padding-block: 0;
 }

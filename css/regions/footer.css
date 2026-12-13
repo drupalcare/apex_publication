@@ -12,12 +12,38 @@
  */
 
 @layer apex.subtheme {
-  /* Column headings: the heading font at the APEX lg text size (20px at desktop) bold (mockup 22.4px), 12px above the lines, as in the mockup. */
-  :where(.hx-sc-footer-block-block-footer-first-one, .hx-sc-menu-block-nav-read-and-listen, .hx-sc-social-links) h2 {
-    margin: 0 0 var(--apex-px12);
+  /* These regions keep the mockup's 1.125rem text on a phone (its body size at every width); APEX's fluid base would make it smaller. */
+  :where(.apex-footer, .apex-nav-footer) {
+    --apex-text-base: 1.125rem;
+
+    font-size: 1.125rem;
+  }
+
+  /* The footer band: 40px between the rows, the column gap and the top and bottom padding fluid (mockup .foot). The slots add none of their own. */
+  .apex-footer .apex-footer__inner {
+    padding-block: clamp(2.5rem, 5vw, 4rem);
+    row-gap: 2.5rem;
+    column-gap: clamp(2rem, 5vw, 5rem);
+  }
+
+  .apex-footer .apex-footer__slot-inner {
+    padding-block: 0;
+  }
+
+  /* Column headings: the heading font, 1.4rem bold, 0.7rem above the lines (mockup .foot h2). */
+  .apex-footer :where(.hx-sc-footer-block-block-footer-first-one, .hx-sc-menu-block-nav-read-and-listen, .hx-sc-social-links) h2 {
+    margin: 0 0 0.7rem;
     font-family: var(--apex-font-heading, inherit);
-    font-size: var(--apex-text-lg);
+    font-size: 1.4rem;
     font-weight: var(--apex-font-bold);
+    line-height: 1.15;
+  }
+
+  /* The copyright row: 16px above and below, 16px type (mockup .copy). */
+  .apex-copyright .apex-copyright__inner {
+    padding-block: var(--apex-px16);
+    font-size: var(--apex-px16);
+    line-height: 1.55;
   }
 
   /* Social links: small icons beside their names, side by side from the left, as in the mockup. */
@@ -40,7 +66,7 @@
     gap: 0 var(--apex-px24);
   }
 
-  .hx-sc-menu-block-nav-read-and-listen {
+  .hx-sc-menu-block-nav-read-and-listen.apex-menu {
     --apex-menu-padding-inline: 0;
     --apex-menu-padding-block: 0;
   }
@@ -52,10 +78,41 @@
     font-weight: var(--apex-font-semibold);
   }
 
+  /* Between 600px and 992px: two columns, the third across the full row (mockup max-width 991px). */
+  @media (min-width: 37.5625rem) and (max-width: 61.99rem) {
+    .apex-footer__inner.apex-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .apex-footer__slot--3 {
+      grid-column: 1 / -1;
+    }
+  }
+
   /* Footer columns 1fr, 1.1fr and 1.3fr from APEX's 992px footer breakpoint, as in the mockup; APEX's three-column presets are equal or 1-2-1. */
   @media (min-width: 62rem) {
     .apex-footer__inner.apex-grid {
       grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr) minmax(0, 1.3fr);
+    }
+  }
+
+  /* Phone: the copyright line from the left, then the designer credit on one line at the right, 8px under it, as in the mockup (its copyright row wraps; the second part is right-aligned). */
+  @media (max-width: 47.99rem) {
+    .hx-sc-copyright .apex-copyright-block {
+      text-align: start;
+    }
+
+    .hx-sc-copyright .apex-copyright-block__primary {
+      gap: var(--apex-px8);
+    }
+
+    .hx-sc-copyright .apex-copyright-block__primary-right {
+      display: block;
+      text-align: end;
+    }
+
+    .hx-sc-copyright .apex-copyright-block__primary-right > span {
+      display: inline;
     }
   }
 }
