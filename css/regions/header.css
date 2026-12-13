@@ -31,9 +31,11 @@
     font-weight: var(--apex-font-bold);
   }
 
-  /* The slogan: italic in the heading font, 8px under the name, as in the mockup. */
+  /* The slogan: italic in the heading font, 8px under the name, as in the mockup. It wraps on a phone: APEX keeps it on
+   * one line (apex_theme css/components/header.css:154), which pushed the nameplate past the screen edge at 390. */
   .hx-sc-site-logo .site-slogan {
     margin-block-start: var(--apex-px8);
+    white-space: normal;
     font-family: var(--apex-font-heading, inherit);
     font-style: italic;
   }
@@ -62,7 +64,8 @@
     grid-column: 1 / -1;
     align-items: center;
     min-block-size: calc(var(--apex-px32) + var(--apex-px12));
-    padding-inline: var(--apex-px16);
+    margin-inline: calc(-1 * var(--apex-region-padding-inline));
+    padding-inline: var(--apex-region-padding-inline);
     border-block-end: calc(var(--apex-px2) + var(--apex-border-thin)) solid;
     font-weight: var(--apex-font-semibold);
   }
@@ -82,7 +85,7 @@
     border: var(--apex-border-thin) solid;
     border-block-start-width: var(--apex-px4);
     font-family: var(--apex-font-heading, inherit);
-    font-size: var(--apex-text-lg);
+    font-size: calc(var(--apex-px16) + var(--apex-px2));
     font-style: italic;
   }
 
@@ -92,6 +95,10 @@
 
   /* Below 768px (APEX's medium grid breakpoint; the header has no breakpoint setting, CSS-61) the ear goes full width under the nameplate, as in the mockup. */
   @media (max-width: 47.99rem) {
+    .apex-header__inner:has(> .hx-sc-header-block-block-header-one) {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
     .hx-sc-header-block-block-header-two {
       grid-row: 3;
       grid-column: 1 / -1;

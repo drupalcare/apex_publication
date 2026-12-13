@@ -40,7 +40,14 @@
     gap: 0 var(--apex-px24);
   }
 
+  .hx-sc-menu-block-nav-read-and-listen {
+    --apex-menu-padding-inline: 0;
+    --apex-menu-padding-block: 0;
+  }
+
   .hx-sc-menu-block-nav-read-and-listen .apex-menu__link {
+    display: flex;
+    align-items: center;
     min-block-size: var(--apex-px48);
     font-weight: var(--apex-font-semibold);
   }

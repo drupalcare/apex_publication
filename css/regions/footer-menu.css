@@ -8,6 +8,17 @@
 
 @layer apex.subtheme {
   /* One row from the left, 24px between links, as in the mockup. */
+  .hx-sc-menu-block-footer-menu {
+    --apex-menu-padding-inline: 0;
+    --apex-menu-padding-block: 0;
+  }
+
+  .hx-sc-menu-block-footer-menu .apex-menu__link {
+    display: flex;
+    align-items: center;
+    min-block-size: var(--apex-px48);
+  }
+
   .hx-sc-menu-block-footer-menu .apex-menu__menubar {
     justify-content: space-between;
     gap: 0 var(--apex-px24);
