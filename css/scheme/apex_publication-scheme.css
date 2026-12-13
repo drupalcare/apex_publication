@@ -1,3 +1,4 @@
+/* cspell:ignore vvjb */
 /**
  * @file
  * APEX Publication: color declarations of the theme's own CSS (website rule CSS-87).
@@ -49,4 +50,138 @@
 .paragraphs-bundles .apex-publication-text-size__button:where(:hover) {
   color: var(--r-button-text-hover);
   background-color: var(--r-button-background-hover);
+}
+
+/* Home page content sections (css/pb/sections.css sets their layout). Each band takes its ground and text
+   roles from the scheme seeds, set on the paragraph itself so the Paragraphs Bundles bridge
+   (--pb-tx, --pb-lk from --r-text, --r-link) follows. Mockup .g-plum, .g-teal and .g-brown are the
+   accent, secondary and primary seeds with the light ink; .g-rose, .g-paper and .g-sand have no seed,
+   so they are mixes: rose 10% accent, paper 3% dark ink (both match the mockup values to one step),
+   sand a 9% primary mix, an approximation of the mockup's #f1e7d9 (no seed holds that value). */
+:where(.hx-pg-home) .hx-sc-band-alert {
+  --r-background: var(--apex-scheme-accent);
+  --r-text: var(--apex-scheme-ink-light);
+  --r-heading: var(--apex-scheme-ink-light);
+  --r-link: var(--apex-scheme-ink-light);
+  --r-link-hover: var(--apex-scheme-ink-light);
+  --r-border: color-mix(in sRGB, var(--apex-scheme-ink-light) 80%, var(--apex-scheme-primary));
+  --r-button-background: var(--apex-scheme-ink-light);
+  --r-button-text: var(--apex-scheme-accent);
+}
+
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-tabs-glossary),
+:where(.hx-pg-home) .hx-sc-band-tabs-glossary {
+  --r-background: var(--apex-scheme-secondary);
+  --r-text: var(--apex-scheme-ink-light);
+  --r-heading: var(--apex-scheme-ink-light);
+  --r-link: var(--apex-scheme-ink-light);
+  --r-link-hover: var(--apex-scheme-ink-light);
+  --r-border: color-mix(in sRGB, var(--apex-scheme-ink-light) 80%, var(--apex-scheme-primary));
+  --r-button-background: var(--apex-scheme-ink-light);
+  --r-button-text: var(--apex-scheme-secondary);
+}
+
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-image),
+:where(.hx-pg-home) .hx-sc-band-image:has(+ .hx-sc-rows-vvjb-ledger),
+:where(.hx-pg-home) .hx-sc-rows-vvjb-ledger,
+:where(.hx-pg-home) .hx-sc-rows-vvjb-ledger + .hx-sc-prose-simple {
+  --r-background: var(--apex-scheme-primary);
+  --r-text: var(--apex-scheme-ink-light);
+  --r-heading: var(--apex-scheme-ink-light);
+  --r-link: var(--apex-scheme-ink-light);
+  --r-link-hover: var(--apex-scheme-ink-light);
+  --r-border: color-mix(in sRGB, var(--apex-scheme-ink-light) 80%, var(--apex-scheme-primary));
+  --r-button-background: var(--apex-scheme-ink-light);
+  --r-button-text: var(--apex-scheme-primary);
+}
+
+:where(.hx-pg-home) .hx-sc-gallery-carousel-feed {
+  --r-background: color-mix(in sRGB, var(--apex-scheme-accent) 10%, var(--apex-scheme-ink-light));
+  --r-text: var(--apex-scheme-ink-dark);
+  --r-heading: var(--apex-scheme-primary);
+  --r-link: color-mix(in sRGB, var(--apex-scheme-secondary) 85%, black);
+  --r-link-hover: var(--apex-scheme-accent);
+  --r-button-background: var(--apex-scheme-accent);
+  --r-button-text: var(--apex-scheme-ink-light);
+}
+
+:where(.hx-pg-home) .hx-sc-features-three-columns-frontpage,
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-grid),
+:where(.hx-pg-home) .hx-sc-band-grid,
+:where(.hx-pg-home) .hx-sc-band-image:has(+ .hx-sc-features-two-columns-signup),
+:where(.hx-pg-home) .hx-sc-features-two-columns-signup {
+  --r-background: color-mix(in sRGB, var(--apex-scheme-ink-dark) 3%, var(--apex-scheme-ink-light));
+  --r-text: var(--apex-scheme-ink-dark);
+  --r-heading: var(--apex-scheme-primary);
+  --r-link: color-mix(in sRGB, var(--apex-scheme-secondary) 85%, black);
+  --r-link-hover: var(--apex-scheme-accent);
+  --r-button-background: var(--apex-scheme-accent);
+  --r-button-text: var(--apex-scheme-ink-light);
+}
+
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-slideshow-shuffle),
+:where(.hx-pg-home) .hx-sc-band-slideshow-shuffle {
+  --r-background: color-mix(in sRGB, var(--apex-scheme-primary) 9%, var(--apex-scheme-ink-light));
+  --r-text: var(--apex-scheme-ink-dark);
+  --r-heading: var(--apex-scheme-primary);
+  --r-link: color-mix(in sRGB, var(--apex-scheme-secondary) 85%, black);
+  --r-link-hover: var(--apex-scheme-accent);
+  --r-button-background: var(--apex-scheme-accent);
+  --r-button-text: var(--apex-scheme-ink-light);
+}
+
+/* Every band paints its ground and its headings (Paragraphs Bundles headings inherit the text color). */
+:where(.hx-pg-home) .hx-sc-band-alert,
+:where(.hx-pg-home) .hx-sc-gallery-carousel-feed,
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-tabs-glossary),
+:where(.hx-pg-home) .hx-sc-band-tabs-glossary,
+:where(.hx-pg-home) .hx-sc-features-three-columns-frontpage,
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-grid),
+:where(.hx-pg-home) .hx-sc-band-grid,
+:where(.hx-pg-home) .hx-sc-band-image:has(+ .hx-sc-features-two-columns-signup),
+:where(.hx-pg-home) .hx-sc-features-two-columns-signup,
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-slideshow-shuffle),
+:where(.hx-pg-home) .hx-sc-band-slideshow-shuffle,
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-image),
+:where(.hx-pg-home) .hx-sc-band-image:has(+ .hx-sc-rows-vvjb-ledger),
+:where(.hx-pg-home) .hx-sc-rows-vvjb-ledger,
+:where(.hx-pg-home) .hx-sc-rows-vvjb-ledger + .hx-sc-prose-simple {
+  color: var(--r-text);
+  background-color: var(--r-background);
+}
+
+:where(.hx-pg-home) .hx-sc-band-alert :is(h1, h2, h3),
+:where(.hx-pg-home) .hx-sc-gallery-carousel-feed :is(h1, h2, h3),
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-tabs-glossary) :is(h1, h2, h3),
+:where(.hx-pg-home) .hx-sc-band-tabs-glossary :is(h1, h2, h3),
+:where(.hx-pg-home) .hx-sc-features-three-columns-frontpage :is(h1, h2, h3),
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-grid) :is(h1, h2, h3),
+:where(.hx-pg-home) .hx-sc-band-grid :is(h1, h2, h3),
+:where(.hx-pg-home) .hx-sc-band-image:has(+ .hx-sc-features-two-columns-signup) :is(h1, h2, h3),
+:where(.hx-pg-home) .hx-sc-features-two-columns-signup :is(h1, h2, h3),
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-slideshow-shuffle) :is(h1, h2, h3),
+:where(.hx-pg-home) .hx-sc-band-slideshow-shuffle :is(h1, h2, h3),
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-image) :is(h1, h2, h3),
+:where(.hx-pg-home) .hx-sc-band-image:has(+ .hx-sc-rows-vvjb-ledger) :is(h1, h2, h3),
+:where(.hx-pg-home) .hx-sc-rows-vvjb-ledger :is(h1, h2, h3),
+:where(.hx-pg-home) .hx-sc-rows-vvjb-ledger + .hx-sc-prose-simple :is(h1, h2, h3) {
+  color: var(--r-heading);
+}
+
+/* Section heads and the Top stories heading: the 3px rule in the heading color. */
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-tabs-glossary) :where(.field--name-pb-content-body, .pb-content__title),
+:where(.hx-pg-home) .hx-sc-band-tabs-glossary :where(.field--name-pb-content-body, .pb-content__title),
+:where(.hx-pg-home) .hx-sc-features-three-columns-frontpage :where(.field--name-pb-content-body, .pb-content__title),
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-grid) :where(.field--name-pb-content-body, .pb-content__title),
+:where(.hx-pg-home) .hx-sc-band-grid :where(.field--name-pb-content-body, .pb-content__title),
+:where(.hx-pg-home) .hx-sc-band-image:has(+ .hx-sc-features-two-columns-signup) :where(.field--name-pb-content-body, .pb-content__title),
+:where(.hx-pg-home) .hx-sc-features-two-columns-signup :where(.field--name-pb-content-body, .pb-content__title),
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-slideshow-shuffle) :where(.field--name-pb-content-body, .pb-content__title),
+:where(.hx-pg-home) .hx-sc-band-slideshow-shuffle :where(.field--name-pb-content-body, .pb-content__title),
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-image) :where(.field--name-pb-content-body, .pb-content__title),
+:where(.hx-pg-home) .hx-sc-band-image:has(+ .hx-sc-rows-vvjb-ledger) :where(.field--name-pb-content-body, .pb-content__title),
+:where(.hx-pg-home) .hx-sc-rows-vvjb-ledger :where(.field--name-pb-content-body, .pb-content__title),
+:where(.hx-pg-home) .hx-sc-rows-vvjb-ledger + .hx-sc-prose-simple :where(.field--name-pb-content-body, .pb-content__title),
+:where(.hx-pg-home) .hx-sc-gallery-carousel-feed :where(.field--name-pb-content-body, .pb-content__title) {
+  border-color: var(--r-heading);
 }

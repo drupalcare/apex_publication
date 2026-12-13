@@ -9,6 +9,7 @@ global:
       css/pb/highlight-alert.css: {}
       css/pb/footer-made-by.css: {}
       css/pb/header-ear.css: {}
+      css/pb/sections.css: {}
   dependencies:
     - apex_theme/global
 

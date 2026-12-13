@@ -1,0 +1,190 @@
+/* cspell:ignore hx */
+/**
+ * @file
+ * APEX Publication: the home page content sections, layout and type only (sections round 1).
+ *
+ * Source: mockups/view/publication/v001/home.html, its .y (section padding), .lab (section head),
+ * .brk (breaking bar), .flips, .sign rules and the inline gutter .wrap. Colors are in
+ * css/scheme/apex_publication-scheme.css (CSS-87).
+ * Outside any cascade layer because Paragraphs Bundles' own CSS is outside any layer and
+ * resets links and buttons inside `.paragraphs-bundles` with `all: unset`
+ * (paragraphs_bundles/css/paragraphs-bundles-base.css:93-99). Selectors name the hx-sc section
+ * class; a paragraph that shares its hx-sc class with others (prose, image) is told apart by
+ * the paragraph beside it, `:has(+ .hx-sc-x)`, and the field class sits inside `:where()` so
+ * no selector passes 0,2,0 (CSS-88). Every selector starts with `:where(.hx-pg-home)` (no weight) so
+ * nothing reaches another page that shares an hx-sc class (css-scoped.md).
+ * Mockup lengths with no token in apex_theme (apex-variables.css has fixed 2 to 48px steps)
+ * keep the mockup's clamp(); fixed steps use --apex-px* (apex-variables.css:102-114).
+ * Verdicts (CSS-10): SUB. Not here (PB settings, content or a wrapper the site does not have):
+ * the "Top stories" heading alignment (center in the package, left in the mockup), the events
+ * picture beside the ledger (two separate paragraphs here, one grid in the mockup), the voices
+ * portraits beside each quote, the flip card height and the strip picture height.
+ */
+
+/* Every content band: the mockup's inline gutter, so text never touches the edge of a colored band. */
+:where(.hx-pg-home) .hx-sc-band-alert,
+:where(.hx-pg-home) .hx-sc-features-three-columns-frontpage,
+:where(.hx-pg-home) .hx-sc-gallery-carousel-feed,
+:where(.hx-pg-home) .hx-sc-band-tabs-glossary,
+:where(.hx-pg-home) .hx-sc-band-grid,
+:where(.hx-pg-home) .hx-sc-band-slideshow-shuffle,
+:where(.hx-pg-home) .hx-sc-features-two-columns-signup,
+:where(.hx-pg-home) .hx-sc-rows-vvjb-ledger,
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-tabs-glossary),
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-grid),
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-slideshow-shuffle),
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-image),
+:where(.hx-pg-home) .hx-sc-band-image:has(+ .hx-sc-features-two-columns-signup),
+:where(.hx-pg-home) .hx-sc-band-image:has(+ .hx-sc-rows-vvjb-ledger),
+:where(.hx-pg-home) .hx-sc-rows-vvjb-ledger + .hx-sc-prose-simple {
+  padding-inline: clamp(1.25rem, 4vw, 4rem);
+}
+
+/* Breaking bar: 12px above and below, the lead word in capitals. */
+:where(.hx-pg-home) .hx-sc-band-alert > .pb-ui-inner {
+  padding-block: var(--apex-px12);
+  padding-inline: 0;
+}
+
+:where(.hx-pg-home) .hx-sc-band-alert strong {
+  margin-inline-end: 0.6rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+:where(.hx-pg-home) .hx-sc-band-alert a {
+  text-decoration: underline;
+}
+
+/* Section top and bottom: the mockup's .y, 40px at phone to 72px. The first paragraph of a band
+   carries the top, the last the bottom. */
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-tabs-glossary),
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-grid),
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-slideshow-shuffle),
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-image),
+:where(.hx-pg-home) .hx-sc-band-image:has(+ .hx-sc-features-two-columns-signup) {
+  padding-block-start: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+:where(.hx-pg-home) .hx-sc-band-tabs-glossary,
+:where(.hx-pg-home) .hx-sc-band-grid,
+:where(.hx-pg-home) .hx-sc-band-slideshow-shuffle,
+:where(.hx-pg-home) .hx-sc-rows-vvjb-ledger + .hx-sc-prose-simple {
+  padding-block-end: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+/* The three bands that are Paragraphs Bundles patterns (pb-sl). Round 2 (CSS-88 css/pb exception):
+   each rule names the PB classes of the rule it must beat.
+   Beats apex_patterns/css/pb-sl-base.css:133 `.paragraphs-bundles.pb-sl { padding-block }` (0,2,0), and
+   for the feed also pb-sl-base.css:135-137 `& + &` (`.paragraphs-bundles.pb-sl + .paragraphs-bundles.pb-sl`,
+   0,4,0, which zeroes the top padding of a pb-sl band that follows another). */
+:where(.hx-pg-home) .paragraphs-bundles.pb-sl.pb-sl-carousel.pb-sl-carousel--feed.hx-sc-gallery-carousel-feed {
+  padding-block: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+:where(.hx-pg-home) .paragraphs-bundles.pb-sl.pb-sl-two-col.hx-sc-features-two-columns-signup {
+  padding-block-end: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+/* "Top stories" starts 24px under the breaking bar. */
+:where(.hx-pg-home) .paragraphs-bundles.pb-sl.pb-sl-three-col.hx-sc-features-three-columns-frontpage {
+  padding-block-start: var(--apex-px24);
+}
+
+/* Section head (mockup .lab): a 3px rule, the name left and its line right, 22px under. */
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-tabs-glossary) :where(.field--name-pb-content-body),
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-grid) :where(.field--name-pb-content-body),
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-slideshow-shuffle) :where(.field--name-pb-content-body),
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-image) :where(.field--name-pb-content-body) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-block-end: 1.4rem;
+  padding-block-start: 0.7rem;
+  border-block-start: var(--apex-border-thick) solid;
+  gap: 0.2rem 2rem;
+}
+
+/* The section name: 40px at 1440, serif heading font, tight line. */
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-tabs-glossary) h2,
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-grid) h2,
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-slideshow-shuffle) h2,
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-image) h2 {
+  margin: 0;
+  text-wrap: balance;
+  font-family: var(--apex-font-heading, inherit);
+  font-size: clamp(1.8rem, 1.4rem + 1.4vw, 2.5rem);
+  line-height: 1.15;
+}
+
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-tabs-glossary) p,
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-grid) p,
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-slideshow-shuffle) p,
+:where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-image) p {
+  margin: 0;
+}
+
+/* The voices title, same size as every section name. Round 3: the winner at 1440 was
+   apex_patterns css/patterns/pb-sl-carousel/pb-sl-carousel--feed.css:173-178,
+   `.paragraphs-bundles.pb-sl.pb-sl-carousel--feed.pb-sl-carousel--feed .pb-content__title:not(:is(...) *)`
+   (0,6,0; font-size var(--apex-display-sm) = 60px; margin-block-end 32px). The `:not(:is(...) *)` counts as one
+   class. This rule has seven classes (0,7,0): it names `.pb-ui-inner >` (the title is a direct child of the
+   track element, which carries both pb-ui-inner and pb-carousel__track-inner). It also beats pb-sl-base.css:140-149
+   and pb-sl-carousel--feed.css:5-12 (0,4,0) and :224-226 (`:has(+ .pb-content__lede)` margin, 0,6,0). */
+:where(.hx-pg-home) .paragraphs-bundles.pb-sl.pb-sl-carousel.pb-sl-carousel--feed.hx-sc-gallery-carousel-feed > .pb-ui-inner > .pb-content__title {
+  margin: 0;
+  text-wrap: balance;
+  font-family: var(--apex-font-heading, inherit);
+  font-size: clamp(1.8rem, 1.4rem + 1.4vw, 2.5rem);
+  line-height: 1.15;
+}
+
+/* Top stories heading: same size and rule as every section name. Round 3: the winner at 1440 was
+   apex_patterns css/patterns/pb-sl-three-col/pb-sl-three-col--frontpage.css:9-19,
+   `.paragraphs-bundles.pb-sl-three-col--frontpage > .pb-ui-inner > .pb-content__full > .pb-content__title`
+   (0,5,0, a tie with the round-2 rule, which lost on load order; font-size var(--apex-display-md) = 76px,
+   margin-block 0 var(--apex-space-l)). This rule names the same child chain plus the section classes
+   (seven classes, 0,7,0). It also beats pb-sl-base.css:140-149. */
+:where(.hx-pg-home) .paragraphs-bundles.pb-sl.pb-sl-three-col.hx-sc-features-three-columns-frontpage > .pb-ui-inner > .pb-content__full > .pb-content__title {
+  margin-block-end: 0.8rem;
+  padding-block-start: 0.7rem;
+  border-block-start: var(--apex-border-thick) solid;
+  font-family: var(--apex-font-heading, inherit);
+  font-size: clamp(1.8rem, 1.4rem + 1.4vw, 2.5rem);
+  line-height: 1.15;
+}
+
+/* Data and trackers: four cards 24px apart. */
+:where(.hx-pg-home) .hx-sc-band-grid .pb-grid__wrapper {
+  gap: var(--apex-px24);
+}
+
+/* Signup: the form heading is 51px at 1440 (mockup .sign h2), the lines 18px.
+   The heading beats pb-sl-base.css:146-149 (`.paragraphs-bundles.pb-sl :is(h2, h2.pb-content__title)`, 0,3,1, text-2xl). */
+:where(.hx-pg-home) .paragraphs-bundles.pb-sl.pb-sl-two-col.hx-sc-features-two-columns-signup h2 {
+  margin: 0 0 0.8rem;
+  font-family: var(--apex-font-heading, inherit);
+  font-size: clamp(2.2rem, 1.4rem + 2.2vw, 3.2rem);
+  line-height: 1.15;
+}
+
+/* The lines: pb-sl-two-col.css:41-45 sets `p` and the body field to var(--apex-text-base) at 0,5,0, so the
+   section sets that variable (apex_theme/css/base/apex-tokens.css:43) instead of out-weighing the rule. */
+:where(.hx-pg-home) .hx-sc-features-two-columns-signup {
+  --apex-text-base: 1.125rem;
+}
+
+/* The picture over the signup form: 32px under it. */
+:where(.hx-pg-home) .hx-sc-band-image:has(+ .hx-sc-features-two-columns-signup) {
+  padding-block-end: var(--apex-px32);
+}
+
+/* Section headings take the heading role, as the mockup does (#5d3917 on light grounds). Round 3.
+   Beats paragraphs_bundles css/paragraphs-bundles-custom.css:119-121,
+   `.paragraphs-bundles .pb-ui-inner :where(h1..h6) { color: inherit }` (0,2,0), which made them take the text
+   color (#3a3029). Dark bands keep white: the scheme sets --r-heading to ink-light there
+   (css/scheme/apex_publication-scheme.css:64-90). */
+.hx-pg-home .paragraphs-bundles .pb-ui-inner h2 {
+  color: var(--r-heading);
+}
