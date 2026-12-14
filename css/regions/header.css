@@ -98,6 +98,13 @@
     margin: 0;
   }
 
+  /* The words and the button sit in one text field, so the 0.6rem gap is set on that field as well (mockup .ear). */
+  .hx-sc-header-block-block-header-two .apex-field {
+    display: grid;
+    justify-items: start;
+    gap: 0.6rem;
+  }
+
   /* Below 768px (APEX's medium grid breakpoint; the header has no breakpoint setting, CSS-61) the ear goes full width under the nameplate, as in the mockup. */
   @media (max-width: 47.99rem) {
     .apex-header__inner:has(> .hx-sc-header-block-block-header-one) {
@@ -121,6 +128,11 @@
 
     .hx-sc-site-logo .site-name {
       min-block-size: calc(var(--apex-px48) + var(--apex-px4));
+    }
+
+    /* The name wraps to two lines here; the mockup centres the 52px logo on them (.brand: align-items center), about 12px down. */
+    .hx-sc-site-logo .branding-first {
+      margin-block-start: var(--apex-px12);
     }
   }
 }
