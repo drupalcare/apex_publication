@@ -17,19 +17,58 @@
   padding: 0;
 }
 
-/* The icon paragraphs: Paragraphs Bundles lays them out with four-class selectors, matched here plus the block class. */
-.hx-sc-footer-block-block-socialicons-text .paragraphs-bundles.pb-icon.pb-icon--line :is(.pb-icon__inner, .pb-content__full, .pb-icon__header, .icon-wrapper, .apex-field) {
+/* The icon paragraphs: Paragraphs Bundles lays them out with three- and four-class selectors, matched here plus the
+ * block class (the package's icon paragraphs carry no pb-icon--line class). */
+.hx-sc-footer-block-block-socialicons-text .paragraphs-bundles.pb-icon :is(.pb-icon__inner, .pb-content__full, .pb-icon__header, .icon-wrapper, .apex-field) {
   display: inline;
 }
 
-/* The link icons sit on the text line. */
+.hx-sc-footer-block-block-socialicons-text .paragraphs-bundles.pb-icon .pb-svg svg {
+  inline-size: 20px;
+  block-size: 20px;
+}
+
+/* The link icons sit on the text line, 20px as in the mockup (p.llc svg); Paragraphs Bundles draws them 80px. */
 .hx-sc-footer-block-block-socialicons-text .paragraphs-bundles.pb-icon .pb-svg {
   display: inline-flex;
   vertical-align: middle;
+  inline-size: 20px;
+  block-size: 20px;
 }
 
 /* The contact lines in the first footer column: Paragraphs Bundles icon paragraphs, no margin, 38px rows (mockup .ln). Unlayered because Paragraphs Bundles sets their box outside any layer. */
 .hx-sc-footer-block-block-footer-first-one .hx-sc-band-icon {
   min-block-size: 38px;
+  margin: 0;
+}
+
+/* Each contact line is one row: a 23px icon, then the words 9.6px after it, at the column's start (mockup .ln: flex,
+ * gap .6rem, align center; .i 23px). Paragraphs Bundles stacks and centers an icon paragraph and draws the icon 80px. */
+.hx-sc-footer-block-block-footer-first-one .hx-sc-band-icon :is(.pb-icon__inner, .pb-content__full) {
+  margin: 0;
+  padding: 0;
+}
+
+.hx-sc-footer-block-block-footer-first-one .hx-sc-band-icon .pb-content__full {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.6rem;
+  min-block-size: 38px;
+  text-align: start;
+}
+
+.hx-sc-footer-block-block-footer-first-one .hx-sc-band-icon .pb-icon__header {
+  display: flex;
+  flex: none;
+  margin: 0;
+}
+
+.hx-sc-footer-block-block-footer-first-one .hx-sc-band-icon .pb-svg.pb-svg--icon {
+  inline-size: 23px;
+  block-size: 23px;
+}
+
+.hx-sc-footer-block-block-footer-first-one .hx-sc-band-icon .pb-content__full p {
   margin: 0;
 }
