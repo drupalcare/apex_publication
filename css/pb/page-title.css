@@ -1,0 +1,52 @@
+/**
+ * @file
+ * APEX Publication: the page heading (h1) of inner pages, drawn as in the mockup.
+ *
+ * Source: the approved mockup, mockups/view/publication/v001: every page head is `clamp(2.6rem, 2rem + 3vw, 4.2rem)`
+ * at weight 700 on a 1.1 line with 0.6rem under it (`.who h1.pb-content__title` on the lede, intro and two-column heads,
+ * `.open .pb-sl-text--essay h1` on articles and episodes), the Mist hero title is weight 700, and the system pages use
+ * `.sys h1.sys__title` (2.1rem to 3.2rem, 1.1 line, the same on all 12 sites).
+ * Outside any cascade layer: apex_patterns sets these titles outside any layer (css/pb-sl-base.css at 0,3,0,
+ * css/pb-sl-two-col.css up to 0,6,0), so a layered rule loses (measured on hx-publication.test 2026-12-13). Each
+ * selector names `.paragraphs-bundles` and the pattern's class (CSS-88 exception for css/pb/). The page title region is
+ * sized through APEX's own two values, inside the theme layer.
+ */
+
+/* Lede, intro and essay heads. */
+.paragraphs-bundles.pb-sl:is(.hx-sc-intro-simple-lede, .hx-sc-intro-simple-intro, .pb-sl-text--essay) h1.pb-content__title {
+  margin: 0 0 0.6rem;
+  font-size: clamp(2.6rem, 2rem + 3vw, 4.2rem);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+/* Two-column heads (about this design, staff profiles). */
+.apex-main .paragraphs-bundles.pb-sl.pb-sl-two-col--picture-text :is(h1.pb-content__title.pb-content__title.pb-content__title, .field--name-pb-content-body h1) {
+  margin: 0 0 0.6rem;
+  font-size: clamp(2.6rem, 2rem + 3vw, 4.2rem);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+/* Mist hero heads (podcasts). */
+.apex-main .paragraphs-bundles.pb-hero.hx-sc-hero-mist .pb-hero__text-inner h1.pb-content__title.pb-content__title {
+  font-weight: 700;
+}
+
+/* The system pages (page not found, site map). */
+:is(.hx-pg-error, .hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-page-not-found) .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro h1.pb-content__title {
+  font-size: clamp(2.1rem, 1.6rem + 2vw, 3.2rem);
+}
+
+/* Pages whose title stays in the page title region (the stories index): the same head size. APEX sizes that title from
+   --apex-title-sm and --apex-title-lg with a rule outside any layer. */
+@layer apex.subtheme {
+  .apex-title {
+    --apex-title-sm: clamp(2.6rem, 2rem + 3vw, 4.2rem);
+    --apex-title-lg: clamp(2.6rem, 2rem + 3vw, 4.2rem);
+  }
+
+  .apex-title h1.title-text {
+    line-height: 1.1;
+  }
+}

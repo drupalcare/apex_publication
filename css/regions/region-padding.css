@@ -10,6 +10,14 @@
  */
 
 @layer apex.subtheme {
+  /* Pages whose body is a list of sections on a content type other than the section page (locations, people, events):
+     APEX pads the main container and its content slot both, so these pages sat one gutter further in than the
+     mockup's single page gutter (mockups/view/publication/v001, measured 2026-12-13). The content slot keeps its padding;
+     the container's is removed. */
+  body:not(.page-node-type-pb-content) .apex-main:has(.node.apex-ct-sections, .node--view-mode-full > .node__content > .paragraphs-bundles:first-child) > .apex-main__inner {
+    padding: 0;
+  }
+
   .apex-footer__slot-inner--1 {
     padding-inline: 0;
   }

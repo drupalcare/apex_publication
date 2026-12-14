@@ -12,6 +12,7 @@ global:
       css/pb/footer-made-by.css: {}
       css/pb/header-ear.css: {}
       css/pb/sections.css: {}
+      css/pb/page-title.css: {}
   dependencies:
     - apex_theme/global
 
