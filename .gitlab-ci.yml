@@ -48,3 +48,10 @@ variables:
   # the eslint job has nothing to read.
   _PHPCS_ALLOW_FAILURE: '0'
   _PHPSTAN_ALLOW_FAILURE: '0'
+
+# These modules, used by the demo site recipe, have no Drupal 12 release yet
+# (checked 2026-12-15). The setting lets Composer install them in the Drupal 12
+# job only. Remove a name once that module supports Drupal 12.
+composer (next major):
+  variables:
+    _LENIENT_ALLOW_LIST: 'contact_formatter,field_group,robotstxt,schema_metatag,simple_sitemap,sitemap,webform'

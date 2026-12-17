@@ -10,3 +10,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - A sub-theme of APEX Theme, with block placements for the main page parts.
+- A search result template for Paragraphs Bundles content pages. A result shows the page title and the search excerpt, not the full page layout.

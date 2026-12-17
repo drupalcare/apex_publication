@@ -1,0 +1,74 @@
+{#
+/**
+ * @file
+ * APEX Publication: PB Content in the teaser view mode (search results).
+ *
+ * PB Content is an open-layout content type: all of its content is the
+ * pb_content_type_body paragraphs field, and Paragraphs Bundles ships its
+ * teaser display disabled, so a teaser fell back to the whole page. This
+ * prints the same markup as apex_theme's node.html.twig, but its content is
+ * only the apex_search excerpt: PB Content's display fields (width, opacity,
+ * background) and links are layout settings, not text for a result row.
+ */
+#}
+{% set classes = [
+    'node',
+    'apex-clear',
+    'node--type-' ~ node.bundle|clean_class,
+    node.isPromoted() ? 'node--promoted',
+    node.isSticky() ? 'node--sticky',
+    not node.isPublished() ? 'node--unpublished',
+    view_mode ? 'node--view-mode-' ~ view_mode|clean_class,
+  ]
+%}
+
+<article{{ attributes.addClass(classes) }}>
+
+  {% set header_classes = ['apex-clear', 'node__header'] %}
+  {% if not ((label and view_mode != 'full') or display_submitted) %}{% set header_classes = header_classes|merge(['header-is-empty']) %}{% endif %}
+  <header{{ create_attribute().addClass(header_classes) }}>
+    {{ title_prefix }}
+    {# The display already returned a linked <h3>; wrapping it again nests a
+       heading inside a heading. See ApexThemeHooks::nodeLabel(). #}
+    {% if label and view_mode != 'full' and label_is_heading %}
+      {{ label }}
+    {% elseif label and view_mode != 'full' %}
+      <h3{{ title_attributes.addClass('node__title') }}>
+        <a href="{{ url }}" rel="bookmark">{{ label }}</a>
+      </h3>
+    {% endif %}
+    {{ title_suffix }}
+
+    {% if display_submitted %}
+      <div class="node__meta">
+      {% if author_picture %}
+        <div class="node__author-image">
+          {{ author_picture }}
+        </div>
+      {% endif %}
+        {#
+          `date` is the rendered `created` field (NodeThemeHooks.php:159), a
+          human-formatted string with no machine-readable half, so
+          `<time datetime>` carries the timestamp from
+          `node.getCreatedTime()` (same pattern as comment.html.twig:147).
+          It is guarded because core sets `date` to '' when the `created`
+          element is not in the display, which would otherwise yield an empty
+          <time>.
+        #}
+        <div{{ author_attributes.addClass('node__author-info') }}>
+          {{ 'By'|t }} {{ author_name }}
+          {%- if date %} |
+          <time datetime="{{ node.getCreatedTime|date('c') }}">{{ date }}</time>
+          {%- endif %}
+        </div>
+        {{ metadata }}
+      </div>
+    {% endif %}
+
+  </header>
+
+  <div{{ content_attributes.addClass('apex-clear node__content') }}>
+    {{ content.apex_search_excerpt }}
+  </div>
+
+</article>

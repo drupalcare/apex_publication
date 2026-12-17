@@ -1,22 +1,15 @@
 /**
  * @file
- * APEX Publication: the "Text size" buttons, restated after the Paragraphs Bundles reset.
+ * APEX Publication: the "Text size" buttons.
  *
- * The control is placed before the story body, inside `.paragraphs-bundles`,
- * and Paragraphs Bundles resets every button there with `all: unset`, outside
- * any cascade layer (paragraphs_bundles/css/paragraphs-bundles-base.css:93-99,
- * specificity 0,1,1). This file therefore lives here, also outside a layer,
- * naming the PB class (CSS-88 exception; selectors stay at 0,2,0). It restates
- * what `all: unset` removed: APEX's form-control base (apex_theme
- * css/base/apex-normalize.css:364-410), the focus ring
- * (apex-normalize.css:569-570) and the button sizing from
- * css/components/text-size.css, which this file replaced for the buttons.
- * Group, label and glyph sizes: css/components/text-size.css.
- * Colors: css/scheme/apex_publication-scheme.css (CSS-87).
+ * Outside a cascade layer, so the control looks the same at the start of the
+ * content area and inside a Paragraphs Bundles section, where buttons are
+ * reset with `all: unset`. Group, label and glyph sizes:
+ * css/components/text-size.css. Colors: css/scheme/apex_publication-scheme.css.
  */
 
 /* Each button at least 44px square; the letter grows with the size it sets. */
-.paragraphs-bundles .apex-publication-text-size__button {
+.apex-main .apex-publication-text-size__button {
   display: inline-block;
   overflow: visible;
   margin: 0;
@@ -37,28 +30,55 @@
 }
 
 /* The chosen size: bold, underlined and a thicker frame, never color alone. */
-.paragraphs-bundles .apex-publication-text-size__button:where([aria-pressed="true"]) {
+.apex-main .apex-publication-text-size__button:where([aria-pressed="true"]) {
   text-decoration: underline;
   text-underline-offset: var(--apex-px4);
   border-width: var(--apex-border-medium);
   font-weight: var(--apex-font-bold);
 }
 
-.paragraphs-bundles .apex-publication-text-size__button:where(:focus-visible) {
+.apex-main .apex-publication-text-size__button:where(:focus-visible) {
   outline: var(--apex-focus-ring-width) solid var(--apex-focus-ring-color);
   outline-offset: var(--apex-focus-ring-offset);
 }
 
 /* No motion when a size is picked. */
 @media (prefers-reduced-motion: reduce) {
-  .paragraphs-bundles .apex-publication-text-size__button {
+  .apex-main .apex-publication-text-size__button {
     transition: none;
   }
 }
 
 /* Forced colors: keep a visible frame on every button. */
 @media (forced-colors: active) {
-  .paragraphs-bundles .apex-publication-text-size__button {
+  .apex-main .apex-publication-text-size__button {
     border-style: solid;
+  }
+}
+
+/* Desktop: the control sits at the end of the breadcrumb row, so the first section keeps its own layout. */
+@media (min-width: 62rem) {
+  .apex-page:has(.apex-breadcrumb) .apex-main__slot--content {
+    position: relative;
+  }
+
+  .apex-page:has(.apex-breadcrumb) .apex-main .apex-main__slot--content > .apex-publication-text-size {
+    position: absolute;
+    z-index: 2;
+    flex-flow: row nowrap;
+    inset-block-start: -45px;
+    inset-inline-end: clamp(1.25rem, 4vw, 3.6rem);
+    inline-size: auto;
+    margin: 0;
+  }
+}
+
+/* Below that it is one row above the first section, with the page's side room. */
+@media (max-width: 61.99rem) {
+  .apex-main .apex-main__slot--content > .apex-publication-text-size {
+    flex-flow: row nowrap;
+    justify-content: flex-end;
+    margin: 0;
+    padding: 8px clamp(1.25rem, 4vw, 3.6rem);
   }
 }

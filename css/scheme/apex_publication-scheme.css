@@ -39,7 +39,7 @@
 }
 
 /* Text size buttons: APEX's button colors, restated above the Paragraphs Bundles reset (css/pb/text-size.css). */
-.paragraphs-bundles .apex-publication-text-size__button {
+.apex-main .apex-publication-text-size__button {
   --apex-focus-ring-color: var(--r-text);
 
   color: var(--r-button-text);
@@ -47,7 +47,7 @@
   background-color: var(--r-button-background);
 }
 
-.paragraphs-bundles .apex-publication-text-size__button:where(:hover) {
+.apex-main .apex-publication-text-size__button:where(:hover) {
   color: var(--r-button-text-hover);
   background-color: var(--r-button-background-hover);
 }
@@ -195,3 +195,469 @@
 :where(.hx-pg-home) .hx-sc-gallery-carousel-feed :where(.field--name-pb-content-body, .pb-content__title) {
   border-color: var(--r-heading);
 }
+
+/* Shared look (round 19): VVJ accordion and tab controls. apex_form's apex-form-pb-button-revert.css gives every .button
+   inside a Paragraphs Bundles paragraph the theme's button surface (0,4,0, outside the layers), which also painted these
+   controls solid. Each rule below restores what the pattern's own stylesheet sets. */
+.apex-page .paragraphs-bundles .vvj-pattern .vvja-button.vvja-button {
+  color: inherit;
+  background-color: transparent;
+}
+
+.apex-page .paragraphs-bundles .vvj-pattern .vvjt-button.vvjt-button {
+  color: var(--vvj-muted);
+  background-color: transparent;
+}
+
+.apex-page .paragraphs-bundles .vvj-pattern .vvjt-button.vvjt-button:is(:hover, .active) {
+  color: var(--vvj-ink);
+}
+
+.apex-page .paragraphs-bundles .vvj-pattern--vvjt-folder .vvjt-button.vvjt-button {
+  background-color: color-mix(in sRGB, var(--vvj-card-bg) 45%, transparent);
+}
+
+.apex-page .paragraphs-bundles .vvj-pattern--vvjt-folder .vvjt-button.vvjt-button.active {
+  background-color: var(--vvj-card-bg);
+}
+
+@container vvj-region (max-width: 767.98px) {
+  .apex-page .paragraphs-bundles .vvj-pattern--vvjt-contents .vvjt-button.vvjt-button.active {
+    color: var(--vvjt-tab-active-text);
+    background-color: var(--vvjt-tab-active-bg);
+  }
+}
+
+/* A heading's own field wrapper takes the heading's color; the bridge file gives a section's text color to every div. */
+.apex-page .paragraphs-bundles.paragraphs-bundles :is(h1, h2, h3, h4) :where(.apex-field, .field, .field__item) {
+  color: inherit;
+}
+
+/* Section headings take the heading role, as in the mockups; Paragraphs Bundles sets them to the text color. */
+.apex-page .apex-main .paragraphs-bundles .pb-ui-inner :where(h2, h3, h4) {
+  color: var(--r-heading);
+}
+
+/* Flip card figures take the pattern's own color for its dark ground, not the page's text color. */
+.apex-page .vvj-pattern.vvj-pattern.vvjf.vvj-pattern--vvjf-figures :is(.flipbox-front, .flipbox-back, .vvj-count) {
+  color: var(--vvj-stage-color);
+}
+
+/* Pattern colors of the inner pages (round 21), ported from the mockups by lead_port2.py. */
+.apex-page .apex-main .pb-sl:is(.hx-sc-band-two-columns, .hx-sc-band-two-columns *, .hx-sc-features-two-columns-signup, .hx-sc-features-two-columns-signup *, .hx-sc-features-two-columns-sticky-aside, .hx-sc-features-two-columns-sticky-aside *) {
+  border-top-color: var(--r-heading);
+}
+
+body:is(.hx-pg-about-publication, .hx-pg-contact-newsroom, .hx-pg-error, .hx-pg-home, .hx-pg-landing-membership, .hx-pg-landing-newsletters, .hx-pg-landing-podcasts, .hx-pg-listing-events, .hx-pg-listing-housing, .hx-pg-listing-sections, .hx-pg-page-sitemap) .apex-main .pb-3d-flip-box__front.pb-3d-flip-box__front:is(.hx-sc-band-grid, .hx-sc-band-grid *) {
+  background: var(--r-background);
+}
+
+body:is(.hx-pg-about-publication, .hx-pg-contact-newsroom, .hx-pg-error, .hx-pg-home, .hx-pg-landing-membership, .hx-pg-landing-newsletters, .hx-pg-landing-podcasts, .hx-pg-listing-events, .hx-pg-listing-housing, .hx-pg-listing-sections, .hx-pg-page-sitemap) .apex-main .pb-3d-flip-box.pb-pattern--3d-flip-box-peel.pb-pattern--3d-flip-box-peel:is(.hx-sc-band-grid, .hx-sc-band-grid *) .pb-3d-flip-box__toggle {
+  color: var(--r-button-text);
+  background-color: var(--r-button-background);
+}
+
+body:is(.hx-pg-article-event, .hx-pg-contact-newsroom, .hx-pg-guide-records-request, .hx-pg-listing-faq, .hx-pg-page-ethics) .apex-main .pb-content__full:is(.hx-sc-intro-simple-lede, .hx-sc-intro-simple-lede *) h1.pb-content__title.pb-content__title.pb-content__title {
+  color: var(--r-heading);
+  border-top-color: var(--r-heading);
+}
+
+body:is(.hx-pg-error, .hx-pg-home, .hx-pg-landing-eastgate, .hx-pg-listing-housing, .hx-pg-page-sitemap) .apex-main .paragraphs-bundles:is(.hx-sc-band-alert, .hx-sc-band-alert *) .pb-ui-inner.pb-ui-inner {
+  color: inherit;
+  background: none;
+}
+
+body:is(.hx-pg-error, .hx-pg-listing-housing, .hx-pg-page-sitemap) .apex-main .pb-pattern--slideshow-ledger:is(.hx-sc-band-slideshow-ledger, .hx-sc-band-slideshow-ledger *) > .pb-ui-inner.pb-ui-inner {
+  background: none;
+}
+
+body.hx-pg-home .apex-main .paragraphs-bundles.pb-sl-three-col--frontpage > .pb-ui-inner > .pb-content__full > .pb-content__title.pb-content__title {
+  border-top-color: var(--r-heading);
+}
+
+body.hx-pg-home .apex-main .pb-sl-carousel--feed .pb-carousel__track-inner {
+  border-top-color: var(--r-heading);
+}
+
+@media (max-width: 991px) {
+  body.hx-pg-home .apex-main .pb-sl-three-col--frontpage .pb-three-columns > .pb-col-left.pb-col-left {
+    border-block-start-color: var(--r-heading);
+  }
+}
+
+body.hx-pg-home .apex-main .pb-sl-three-col--frontpage.pb-sl-three-col--frontpage .pb-col-right blockquote::before {
+  color: var(--r-link-hover);
+  background: none;
+}
+
+body.hx-pg-landing-eastgate .apex-main .paragraphs-bundles.pb-3d-carousel.pb-pattern--3d-carousel-portfolio:is(.hx-sc-band-three-d-carousel-portfolio, .hx-sc-band-three-d-carousel-portfolio *) > .pb-3d-carousel__inner.pb-3d-carousel__inner {
+  background: none;
+}
+
+body.hx-pg-landing-eastgate .apex-main .paragraphs-bundles.pb-3d-carousel.pb-pattern--3d-carousel-portfolio:is(.hx-sc-band-three-d-carousel-portfolio, .hx-sc-band-three-d-carousel-portfolio *) .pb-3d-carousel__options.pb-3d-carousel__options {
+  background: none;
+}
+
+body.hx-pg-landing-eastgate .apex-main .pb-icon.pb-icon:is(.hx-sc-features-grid-icon-stats, .hx-sc-features-grid-icon-stats *) {
+  border-top-color: var(--r-border);
+}
+
+body.hx-pg-landing-eastgate .apex-main .pb-image__inner.pb-image__inner.pb-image__inner:is(.hx-sc-features-grid-layout, .hx-sc-features-grid-layout *) {
+  color: inherit;
+  background: none;
+}
+
+body.hx-pg-landing-eastgate .apex-main .pb-image__inner:is(.hx-sc-features-grid-layout, .hx-sc-features-grid-layout *)::after {
+  background:
+    radial-gradient(circle at 9px 50%, var(--r-border) 8px, transparent 9px),
+    linear-gradient(var(--r-border), var(--r-border)) 0 50%/100% 3px no-repeat;
+}
+
+body.hx-pg-landing-eastgate .apex-main .pb-sl:is(.hx-sc-features-grid-icon-stats, .hx-sc-features-grid-icon-stats *) .pb-icon .icon-wrapper.icon-wrapper {
+  color: inherit;
+  background: none;
+}
+
+body.hx-pg-landing-eastgate .apex-main .pb-icon:is(.hx-sc-features-grid-icon-stats, .hx-sc-features-grid-icon-stats *) .icon-wrapper svg {
+  fill: none;
+}
+
+body.hx-pg-landing-eastgate .apex-main .paragraphs-bundles.pb-3d-carousel.pb-pattern--3d-carousel-portfolio:is(.hx-sc-band-three-d-carousel-portfolio, .hx-sc-band-three-d-carousel-portfolio *) .pb-3d-carousel__ring > .pb-3d-carousel__slide.pb-3d-carousel__slide {
+  background: var(--r-background);
+}
+/* End of the ported pattern colors. */
+
+/* Band grounds of the inner pages (round 19), generated from the mockups by lead_tones.py: the colors each band draws,
+   as the region's own roles on that section; the ground runs to both screen edges. */
+.apex-page .hx-pg-article .hx-sc-prose-simple-pull-quote,
+.apex-page .hx-pg-article .hx-sc-intro-simple-inset,
+.apex-page .hx-pg-listing-housing .hx-sc-prose-simple:nth-child(2),
+.apex-page .hx-pg-listing-housing .hx-sc-band-slideshow-ledger,
+.apex-page .hx-pg-landing-newsletters .hx-sc-prose-simple:nth-child(2),
+.apex-page .hx-pg-landing-newsletters .hx-sc-band-grid,
+.apex-page .hx-pg-listing-sections .hx-sc-prose-simple,
+.apex-page .hx-pg-listing-sections .hx-sc-band-grid {
+  --r-background: #f7ecf2;
+  --r-text: var(--apex-scheme-ink-dark);
+  --r-heading: var(--apex-scheme-primary);
+  --r-link: #0b5c61;
+  --r-link-hover: var(--apex-scheme-accent);
+  --r-border: #b9a68f;
+  --r-button-background: var(--apex-scheme-accent);
+  --r-button-text: var(--apex-scheme-ink-light);
+
+  color: var(--r-text);
+  background-color: var(--r-background);
+  box-shadow: 0 0 0 100vmax var(--r-background);
+  clip-path: inset(0 -100vmax);
+}
+
+.apex-page .hx-pg-about-design .hx-sc-facts-widget-spec,
+.apex-page .hx-pg-about-publication .hx-sc-intro-simple-manifesto,
+.apex-page .hx-pg-article .hx-sc-prose-simple,
+.apex-page .hx-pg-article .hx-sc-features-grid-entries,
+.apex-page .hx-pg-contact-newsroom .hx-sc-features-two-columns-sticky-aside,
+.apex-page .hx-pg-article-event .hx-sc-prose-simple,
+.apex-page .hx-pg-article-event .hx-sc-band-two-columns,
+.apex-page .hx-pg-listing-events .hx-sc-prose-simple:nth-child(6),
+.apex-page .hx-pg-listing-faq .hx-sc-band-two-columns,
+.apex-page .hx-pg-guide-records-request .hx-sc-prose-simple:nth-child(2),
+.apex-page .hx-pg-guide-records-request .hx-sc-facts-widget-steps,
+.apex-page .hx-pg-guide-records-request .hx-sc-links-link-quick-links,
+.apex-page .hx-pg-landing-eastgate .hx-sc-prose-simple:nth-child(2),
+.apex-page .hx-pg-landing-eastgate .hx-sc-band-three-d-carousel-portfolio,
+.apex-page .hx-pg-listing-housing .hx-sc-prose-simple:nth-child(8),
+.apex-page .hx-pg-listing-housing .hx-sc-features-two-columns-halves,
+.apex-page .hx-pg-landing-membership .hx-sc-prose-simple:nth-child(4),
+.apex-page .hx-pg-landing-membership .hx-sc-features-two-columns-facing,
+.apex-page .hx-pg-landing-membership .hx-sc-prose-simple:nth-child(8),
+.apex-page .hx-pg-landing-membership .hx-sc-band-two-columns:nth-child(9),
+.apex-page .hx-pg-landing-newsletters .hx-sc-prose-simple:nth-child(6),
+.apex-page .hx-pg-landing-newsletters .hx-sc-band-two-columns,
+.apex-page .hx-pg-about-person .hx-sc-prose-simple,
+.apex-page .hx-pg-about-person .hx-sc-features-grid-entries,
+.apex-page .hx-pg-article-podcast-episode .hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-article-podcast-episode .hx-sc-prose-simple:nth-child(5),
+.apex-page .hx-pg-article-podcast-episode .hx-sc-features-grid-entries,
+.apex-page .hx-pg-landing-podcasts .hx-sc-prose-simple:nth-child(2),
+.apex-page .hx-pg-landing-podcasts .hx-sc-band-slideshow-shuffle,
+.apex-page .hx-pg-landing-podcasts .hx-sc-prose-simple:nth-child(6),
+.apex-page .hx-pg-landing-podcasts .hx-sc-band-two-columns,
+.apex-page .hx-pg-page-ethics .hx-sc-prose-simple,
+.apex-page .hx-pg-page-ethics .hx-sc-band-two-columns,
+.apex-page .hx-pg-listing-resources .hx-sc-features-two-columns-media-row,
+.apex-page .hx-pg-listing-sections .hx-sc-links-link-contents,
+.apex-page .hx-pg-listing-stories .hx-sc-links-link-quick-links {
+  --r-background: #f1e7d9;
+  --r-text: var(--apex-scheme-ink-dark);
+  --r-heading: var(--apex-scheme-primary);
+  --r-link: #0b5c61;
+  --r-link-hover: var(--apex-scheme-accent);
+  --r-border: #b9a68f;
+  --r-button-background: var(--apex-scheme-accent);
+  --r-button-text: var(--apex-scheme-ink-light);
+
+  color: var(--r-text);
+  background-color: var(--r-background);
+  box-shadow: 0 0 0 100vmax var(--r-background);
+  clip-path: inset(0 -100vmax);
+}
+
+.apex-page .hx-pg-about-publication .hx-sc-prose-simple:nth-child(3),
+.apex-page .hx-pg-about-publication .hx-sc-features-grid-figures {
+  --r-background: var(--apex-scheme-secondary);
+  --r-text: var(--apex-scheme-ink-light);
+  --r-heading: var(--apex-scheme-ink-light);
+  --r-link: var(--apex-scheme-ink-light);
+  --r-link-hover: var(--apex-scheme-ink-light);
+  --r-border: #e8d3b4;
+  --r-button-background: var(--apex-scheme-ink-light);
+  --r-button-text: var(--apex-scheme-secondary);
+
+  color: var(--r-text);
+  background-color: var(--r-background);
+  box-shadow: 0 0 0 100vmax var(--r-background);
+  clip-path: inset(0 -100vmax);
+}
+
+.apex-page .hx-pg-page-ethics .hx-sc-intro-simple-inset {
+  --r-background: #f9f9f9;
+  --r-text: var(--apex-scheme-ink-dark);
+  --r-heading: var(--apex-scheme-primary);
+  --r-link: #0b5c61;
+  --r-link-hover: var(--apex-scheme-accent);
+  --r-border: #b9a68f;
+  --r-button-background: var(--apex-scheme-accent);
+  --r-button-text: var(--apex-scheme-ink-light);
+
+  color: var(--r-text);
+  background-color: var(--r-background);
+  box-shadow: 0 0 0 100vmax var(--r-background);
+  clip-path: inset(0 -100vmax);
+}
+
+.apex-page .hx-pg-listing-events .hx-sc-prose-simple:nth-child(2),
+.apex-page .hx-pg-listing-events .hx-sc-band-two-columns,
+.apex-page .hx-pg-landing-eastgate .hx-sc-prose-simple:nth-child(6),
+.apex-page .hx-pg-landing-eastgate .hx-sc-features-grid-layout,
+.apex-page .hx-pg-listing-housing .hx-sc-prose-simple:nth-child(4),
+.apex-page .hx-pg-listing-housing .hx-sc-rows-vvjt-contents {
+  --r-background: var(--apex-scheme-primary);
+  --r-text: var(--apex-scheme-ink-light);
+  --r-heading: var(--apex-scheme-ink-light);
+  --r-link: var(--apex-scheme-ink-light);
+  --r-link-hover: var(--apex-scheme-ink-light);
+  --r-border: #e8d3b4;
+  --r-button-background: var(--apex-scheme-ink-light);
+  --r-button-text: var(--apex-scheme-primary);
+
+  color: var(--r-text);
+  background-color: var(--r-background);
+  box-shadow: 0 0 0 100vmax var(--r-background);
+  clip-path: inset(0 -100vmax);
+}
+
+.apex-page .hx-pg-landing-eastgate .hx-sc-prose-simple:nth-child(8),
+.apex-page .hx-pg-landing-eastgate .hx-sc-features-grid-icon-stats {
+  --r-background: var(--apex-scheme-accent);
+  --r-text: var(--apex-scheme-ink-light);
+  --r-heading: var(--apex-scheme-ink-light);
+  --r-link: var(--apex-scheme-ink-light);
+  --r-link-hover: var(--apex-scheme-ink-light);
+  --r-border: #e8d3b4;
+  --r-button-background: var(--apex-scheme-ink-light);
+  --r-button-text: var(--apex-scheme-accent);
+
+  color: var(--r-text);
+  background-color: var(--r-background);
+  box-shadow: 0 0 0 100vmax var(--r-background);
+  clip-path: inset(0 -100vmax);
+}
+
+/* End of the generated band grounds. */
+
+/* Footer icons follow the footer text color. */
+.apex-page .apex-footer .pb-icon .pb-svg svg,
+.apex-page [class*="footer"] .pb-icon .pb-svg svg {
+  color: var(--r-text);
+}
+
+/* Round 22, home page by its mockup (home.html). */
+.hx-pg-home.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup li::marker {
+  color: #a94a7c;
+}
+
+.hx-pg-home.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .pb-col-left p > a:only-child {
+  color: #fff;
+  background-color: #a94a7c;
+}
+
+.hx-pg-home.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .pb-col-left p > a:only-child:is(:hover, :focus-visible) {
+  background-color: #5d3917;
+}
+
+/* Round 26, inner pages by their mockups */
+.apex-page :is(.hx-pg-article, .hx-pg-landing-eastgate, .hx-pg-landing-newsletters, .hx-pg-listing-housing, .hx-pg-listing-sections) .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup li::before {
+  background-color: #a94a7c;
+}
+
+.apex-page :is(.hx-pg-article, .hx-pg-landing-eastgate, .hx-pg-landing-newsletters, .hx-pg-listing-housing, .hx-pg-listing-sections) .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .pb-col-left p > a:only-child {
+  color: #fff;
+  background-color: #a94a7c;
+}
+
+.apex-page :is(.hx-pg-article, .hx-pg-landing-eastgate, .hx-pg-landing-newsletters, .hx-pg-listing-housing, .hx-pg-listing-sections) .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .pb-col-left p > a:only-child:is(:hover, :focus-visible) {
+  background-color: #5d3917;
+}
+
+/* Landing pages: teal opening band with white words. */
+.apex-page :is(.hx-pg-landing-membership, .hx-pg-landing-eastgate, .hx-pg-listing-resources) .hx-sc-hero-keyline.hx-sc-hero-keyline {
+  --r-background: #0f6c71;
+  --r-text: #fff;
+  --r-heading: #fff;
+  --r-link: #fff;
+  --r-border: #e8d3b4;
+
+  color: #fff;
+  background-color: #0f6c71;
+}
+
+.apex-page :is(.hx-pg-landing-membership, .hx-pg-landing-eastgate, .hx-pg-listing-resources) .hx-sc-hero-keyline.hx-sc-hero-keyline :is(h1, h2, h3, p, a) {
+  color: #fff;
+}
+
+/* Inner pages: carousel cards are white panels. */
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-band-slideshow-shuffle.hx-sc-band-slideshow-shuffle .pb-slideshow__slide .pb-hero:not(.pb-pattern) .hero-bundle-inner,
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio .pb-3d-carousel__ring > .pb-3d-carousel__slide.pb-3d-carousel__slide {
+  background: #fff;
+}
+
+/* Entry facts and forms: plain rows, white fields. */
+.apex-page .apex-main article.apex-ct-sections .hx-sc-features-two-columns-picture-text table :is(tr, th, td) {
+  background-color: transparent;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .pb-sl-two-col--signup {
+  --r-form-background: #fff;
+}
+
+/* Events: the visiting facts stand on the same ground as their heading. */
+.apex-page .apex-main .hx-pg-listing-events .paragraphs-bundles.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec {
+  background-color: #f1e7d9;
+}
+
+/* Icons stand bare on the card, as the mockups draw them; layout in css/pb/sections.css. */
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats .pb-icon__header .icon-wrapper {
+  --apex-icon-ground: transparent;
+
+  border-color: transparent;
+  box-shadow: none;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats .pb-icon__header .icon-wrapper .pb-svg svg {
+  color: #fff;
+}
+
+/* Line icons keep their open shapes.  The base paints every icon shape. */
+.apex-page .apex-main .paragraphs-bundles.pb-icon .icon-wrapper svg[fill="none"] :is(path, rect, circle, line, polyline, polygon, ellipse) {
+  fill: none;
+}
+
+/* Inner pages, round 34: grounds and text colors of the mockups. */
+body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule {
+  --r-background: #0f6d70;
+  --r-heading: #fff;
+  --r-text: #fff;
+  --pb-pattern-ink: #fff;
+  --pb-tx: #fff;
+
+  color: #fff;
+  background: #0f6d70;
+}
+
+body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule :is(h1, p, .pb-content__kicker) {
+  color: #fff;
+}
+
+body .apex-page .apex-main .hx-pg-landing-newsletters .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .pb-col-left p:last-child a {
+  color: var(--r-link);
+  background: none;
+}
+
+body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule .pb-hero__action .pb-hero__button.pb-hero__button {
+  color: #0c5658;
+  background: #fff;
+}
+
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-error .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro {
+    background: #5d3917;
+  }
+
+  body .apex-page .apex-main .hx-pg-error .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro :is(h1, p, .field) {
+    color: #fff;
+  }
+}
+
+body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-slideshow-shuffle.hx-sc-band-slideshow-shuffle .hero-bundle-inner {
+  background: #fff;
+}
+
+body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-slideshow-shuffle.hx-sc-band-slideshow-shuffle .hero-bundle-inner .pb-u-image-full {
+  background: #f1e7d9;
+}
+
+body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-exposed-form input[type="submit"] {
+  color: #fff;
+  border-color: #a94a7c;
+  border-radius: 0;
+  background: #a94a7c;
+}
+
+/* Log in, round 32: the panel wears the heading color, its words the page ground. */
+body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content.apex-region--content {
+  border-color: var(--r-border);
+}
+
+body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content > section:not(.block-local-tasks-block, .block-system-main-block) {
+  background-color: var(--r-heading);
+}
+
+body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content > section:not(.block-local-tasks-block, .block-system-main-block) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles :is(h1, div, p, a, span) {
+  color: var(--r-background);
+  background-color: transparent;
+}
+
+body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .user-login-form .form-actions input.form-submit {
+  color: #fff;
+  background-color: #ab4a7d;
+}
+
+body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .tabs.tabs.primary > li.task-local > a {
+  color: var(--r-link);
+  background: none;
+}
+
+body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .tabs.tabs.primary > li.task-local > svg {
+  color: var(--r-link);
+  fill: currentColor;
+}
+
+body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .tabs.tabs.primary > li.task-local.is-active > a {
+  color: var(--r-text);
+}
+
+body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-ct h3.apex-listing__heading a {
+  color: var(--r-link);
+}
+
+body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-filters .exposed-form input.form-submit {
+  color: #fff;
+  background-color: #ab4a7d;
+}
+
+body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-filters .exposed-form label {
+  color: var(--r-heading);
+}
+
+/* End of log in. */

@@ -10,6 +10,14 @@
  */
 
 @layer apex.subtheme {
+  /* Pages on the landing page content type (contact, forms): APEX pads the main container and its content slot both
+     (apex_theme/css/layout/apex-layout.css:178-181), so the sections sat one gutter further in than the mockup's single
+     page gutter. The :has() rule below never matches them (no .apex-ct-sections node, no first-child sections
+     wrapper). Measured 2026-12-15 (round 15f): the first heading's left edge then matches the mockup at 1440 and 390. */
+  body.page-node-type-apex-landing-page .apex-main > .apex-main__inner {
+    padding-inline: 0;
+  }
+
   /* Pages whose body is a list of sections on a content type other than the section page (locations, people, events):
      APEX pads the main container and its content slot both, so these pages sat one gutter further in than the
      mockup's single page gutter (mockups/view/publication/v001, measured 2026-12-13). The content slot keeps its padding;

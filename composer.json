@@ -6,20 +6,18 @@
     "homepage": "https://www.drupal.org/project/apex_publication",
     "require": {
         "php": ">=8.3",
-        "drupal/apex_theme": "*",
+        "drupal/apex": "1.0.x-dev",
+        "drupal/apex_theme": "1.0.x-dev",
         "drupal/core": "^11.3 || ^12"
     },
     "require-dev": {
-        "drupal/coder": "^8.3",
+        "drupal/coder": "^8.3 || ^9.0",
         "mglaman/phpstan-drupal": "^2.0",
         "phpstan/extension-installer": "^1.4",
         "phpstan/phpstan": "^2.0",
         "phpstan/phpstan-deprecation-rules": "^2.0",
-        "squizlabs/php_codesniffer": "^3.7",
-        "vincentlanglet/twig-cs-fixer": "^3.0"
-    },
-    "suggest": {
-        "drupal/apex": "REQUIRED for the theme settings this sub-theme styles to appear. It inherits every setting from apex_theme, and each of those is owned by an apex_* module."
+        "squizlabs/php_codesniffer": "^3.7 || ^4.0",
+        "vincentlanglet/twig-cs-fixer": "^3.0 || ^4.0"
     },
     "scripts": {
         "phpcs": "phpcs --standard=phpcs.xml",

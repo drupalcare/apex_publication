@@ -1,9 +1,12 @@
 /**
+ * @param Drupal
+ * @param once
  * @file
  * APEX Publication: a reader's text size control (A, A+, A++) on story pages.
  *
- * A small "Text size" group with three buttons is placed before the first
- * body text of the story (`.apex-field--text-formatted` in main). Pressing a
+ * A small "Text size" group with three buttons is placed at the start of the
+ * content area, on pages with body text (`.apex-field--text-formatted` in
+ * main). Pressing a
  * button sets `data-apex-text-size` on `<html>`, and
  * css/components/text-size.css scales the story body text by it. The choice
  * is a reading preference kept in localStorage under
@@ -187,7 +190,13 @@
       });
     });
 
-    target.before(group);
+    // The control stands outside the sections, so it never takes room in one.
+    const slot = target.closest('.apex-main__slot--content');
+    if (slot) {
+      slot.prepend(group);
+    } else {
+      target.before(group);
+    }
   };
 
   /**

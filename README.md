@@ -22,7 +22,8 @@ installed. Enable `apex_subtheme_helper` first, then the theme.
 
 ## Install
 
-1. Add the theme with Composer, which also fetches `drupal/apex_theme`:
+1. Add the theme with Composer, which also fetches `drupal/apex_theme` and
+   `drupal/apex`:
 
    ```
    composer require drupal/apex_publication
