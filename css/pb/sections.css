@@ -4002,3 +4002,146 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
 body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text > .pb-ui-inner {
   padding-inline: max(16px, 4vw);
 }
+
+/* Round 38, pages by their mockups */
+/* Home, Top stories on a phone: the desktop sizes leaked down. Middle column full width, lead 33.6px, picture 16:9. */
+@media (max-width: 61.99rem) {
+  .hx-pg-home.hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-features-three-columns-frontpage .pb-col-middle,
+  .hx-pg-home.hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-features-three-columns-frontpage .pb-col-right {
+    padding-inline: 0;
+  }
+
+  .hx-pg-home.hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-features-three-columns-frontpage .pb-col-middle .pb-simple__inner h3 {
+    margin-block-end: 0.6rem;
+    font-size: 2.1rem;
+    line-height: 1.05;
+  }
+
+  .hx-pg-home.hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-features-three-columns-frontpage .pb-col-middle .pb-image__wrapper .pb-svg--art,
+  .hx-pg-home.hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-features-three-columns-frontpage .pb-col-middle .pb-image__wrapper svg {
+    block-size: auto;
+    aspect-ratio: 16 / 9;
+  }
+}
+
+/* Home, Voices on a phone: title above the lede, band 40px top and bottom, quote 22.7px. */
+@media (max-width: 61.99rem) {
+  .hx-pg-home.hx-pg-home.hx-pg-home .paragraphs-bundles.pb-sl.pb-sl-carousel.pb-sl-carousel--feed.hx-sc-gallery-carousel-feed {
+    padding-block: 40px;
+  }
+
+  .hx-pg-home.hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-gallery-carousel-feed .pb-carousel__track-inner {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0.25rem;
+  }
+
+  .hx-pg-home.hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-gallery-carousel-feed .pb-content__lede {
+    justify-self: start;
+  }
+
+  .hx-pg-home.hx-pg-home.hx-pg-home .paragraphs-bundles.pb-sl.pb-sl-carousel--feed.hx-sc-gallery-carousel-feed .pb-carousel__slide > .pb-image > .pb-image__inner > .pb-image__desc p:first-child {
+    font-size: 22.7px;
+    line-height: 1.2;
+  }
+}
+
+/* Home, Data and trackers on a phone: the section pads the sides, so the inner block does not (double indent). */
+@media (max-width: 61.99rem) {
+  .hx-pg-home.hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-band-grid > .pb-ui-inner > .pb-content__full {
+    padding-inline: 0;
+  }
+}
+
+/* Round 38b, pages by their mockups */
+/* Podcasts, opening on a phone: picture inset 20px at 4:3, no extra margin round the text, no band padding below. */
+@media (max-width: 61.99rem) {
+  body .apex-page .apex-main .hx-pg-landing-podcasts .paragraphs-bundles.hx-sc-hero-mist.hx-sc-hero-mist.hx-sc-hero-mist {
+    padding-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-podcasts .paragraphs-bundles.hx-sc-hero-mist.hx-sc-hero-mist.hx-sc-hero-mist .pb-u-image-full {
+    margin-inline: 20px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-podcasts .paragraphs-bundles.hx-sc-hero-mist.hx-sc-hero-mist.hx-sc-hero-mist .pb-u-image-full svg {
+    block-size: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-podcasts .paragraphs-bundles.hx-sc-hero-mist.hx-sc-hero-mist.hx-sc-hero-mist .pb-hero__text-inner p {
+    margin-block: 0;
+  }
+}
+
+/* Podcasts, heading bands on a phone: 40px above, tight title and lede, 22px below (as the mockup). */
+@media (max-width: 61.99rem) {
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-landing-podcasts .node__content > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .paragraphs-bundles):has(h2) {
+    padding-block-start: 40px;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-landing-podcasts .node__content > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .paragraphs-bundles):has(h2) > .pb-ui-inner > .pb-content__full {
+    padding-block: 11px 22px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-podcasts .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full h2 {
+    margin-block-end: 3px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-podcasts .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full p {
+    margin-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-podcasts .paragraphs-bundles.hx-sc-band-slideshow-shuffle.hx-sc-band-slideshow-shuffle.hx-sc-band-slideshow-shuffle.hx-sc-band-slideshow-shuffle {
+    padding-block-end: 40px;
+  }
+}
+
+/* Round 38c, pages by their mockups */
+/* Eastgate Files, opening on a phone: picture inset 20px, band ends at the picture. */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-landing-eastgate .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .hero-bundle-inner {
+    padding-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-eastgate .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .pb-u-image-full {
+    margin-inline: 20px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-eastgate .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .pb-u-image-full svg {
+    block-size: auto;
+    aspect-ratio: 335 / 290;
+  }
+}
+
+/* Eastgate Files, "The eight parts" heading band on a phone: 40px above, tight title and lede, 22px below. */
+@media (max-width: 47.9375rem) {
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-landing-eastgate .node__content > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .paragraphs-bundles):has(h2) {
+    padding-block-start: 40px;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-landing-eastgate .node__content > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .paragraphs-bundles):has(h2) > .pb-ui-inner > .pb-content__full {
+    padding-block: 11px 22px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-eastgate .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full h2 {
+    margin-block-end: 3px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-eastgate .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full p {
+    margin-block: 0;
+  }
+}
+
+/* Eastgate Files, opening on a wide screen: text and picture columns 1.4 to 1, picture 480 by 419, sides as the mockup. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-landing-eastgate .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .hero-bundle-inner {
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    column-gap: 52.4px;
+    padding-inline: 110px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-eastgate .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .pb-u-image-full svg {
+    block-size: auto;
+    aspect-ratio: 480 / 419;
+  }
+}
