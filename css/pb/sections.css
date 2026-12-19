@@ -4145,3 +4145,73 @@ body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.paragraphs-bu
     aspect-ratio: 480 / 419;
   }
 }
+
+/* Round 39, phone */
+/* Eastgate Files, carousel band on a phone: stage 450 tall, 500 tall slide, no extra space below. */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-landing-eastgate .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio {
+    padding-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-eastgate .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio > .pb-3d-carousel__inner {
+    block-size: 450px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-eastgate .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio > .pb-3d-carousel__inner > .pb-3d-carousel__ring {
+    margin-block-start: -65px;
+    block-size: 515px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-eastgate .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio > .pb-3d-carousel__inner > .pb-3d-carousel__ring > .pb-3d-carousel__slide {
+    block-size: 500px;
+  }
+}
+
+/* Header on a phone: two-line slogan 50 tall, menu row 48 tall with 13px below it (public pages only). */
+@media (max-width: 47.9375rem) {
+  body:not(.path-admin) .apex-page .apex-header .site-slogan {
+    line-height: 25px;
+  }
+
+  body:not(.path-admin) .apex-page nav.hx-sc-main-menu.hx-sc-main-menu {
+    min-block-size: 48px;
+    margin-block-end: 13px;
+  }
+}
+
+/* Round 39b, phone */
+/* Eastgate Files, carousel on a phone: 20px sides so the ring and card are 335 and 311 wide. */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-landing-eastgate .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio > .pb-3d-carousel__inner {
+    margin-inline: 20px;
+  }
+}
+
+/* Eastgate Files, carousel card on a phone: card as wide as the slide, picture fills the card width. */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-landing-eastgate .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio .pb-3d-carousel__slide > .pb-hero {
+    margin-inline: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-eastgate .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio .pb-3d-carousel__slide .pb-u-image-full .pb-svg {
+    position: relative;
+    overflow: hidden;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-eastgate .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio .pb-3d-carousel__slide .pb-u-image-full .pb-svg svg {
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline-start: 0;
+    translate: 0 -50%;
+    inline-size: 100%;
+    max-inline-size: none;
+    block-size: auto;
+  }
+}
+
+/* Eastgate Files, space below the carousel controls on a phone. */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-landing-eastgate .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio {
+    padding-block-end: 40px;
+  }
+}
