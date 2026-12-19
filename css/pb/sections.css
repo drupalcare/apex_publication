@@ -4215,3 +4215,135 @@ body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.paragraphs-bu
     padding-block-end: 40px;
   }
 }
+
+/* Round 40, phone: Eastgate Files "How it was reported" tabs block sized as its mockup. */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-landing-eastgate .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side {
+    padding-block-end: 40px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-eastgate .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__tabset .pb-tabs__panel {
+    padding: 26px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-eastgate .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__tabset .pb-tabs__tab {
+    padding-block: 13px;
+    padding-inline: 13px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-eastgate .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__panel .pb-simple__inner {
+    margin-block-start: 24px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-eastgate .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__panel .pb-simple__inner .field--name-pb-content-body p {
+    margin-block: 0;
+  }
+}
+
+/* Round 40, phone: Eastgate Files signup form stacked, button full width. */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-landing-eastgate .paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .pb-col-right form.webform-submission-form {
+    grid-template-columns: 1fr;
+    row-gap: 10px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-eastgate .paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .pb-col-right form.webform-submission-form > .form-actions {
+    grid-area: 2 / 1;
+    inline-size: 100%;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-eastgate .paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .pb-col-right form.webform-submission-form > .webform-type-webform-markup {
+    grid-area: 3 / 1;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-eastgate .paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .pb-col-right form.webform-submission-form > .form-actions .webform-button--submit {
+    inline-size: 100%;
+  }
+}
+
+/* Round 41, phone: opening summary sized as its mockups (all entry and section openings). */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .field--name-pb-content-body > p:first-child {
+    font-size: 1.25rem;
+    line-height: 1.4;
+  }
+}
+
+/* Round 41, phone: label band over the text tabs, tabs band bottom, and the table inside content panels. */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-tabs-text-side) {
+    padding-block-start: 40px;
+  }
+
+  body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-tabs-text-side) > .pb-ui-inner > .pb-content__full {
+    padding-block-end: 0;
+  }
+
+  body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-tabs-text-side) .field--name-pb-content-body > p {
+    margin-block: 0;
+  }
+
+  body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side.hx-sc-tabs-text-side {
+    padding-block-end: 40px;
+  }
+
+  body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .apex-table__wrapper,
+  body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .apex-table__wrapper > table {
+    margin-block-end: 0;
+  }
+}
+
+/* Round 41b, phone: membership opening as its mockup (picture inset, no teal below it). */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-landing-membership .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .hero-bundle-inner {
+    padding-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-membership .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .pb-u-image-full {
+    margin-inline: 20px;
+  }
+}
+
+/* Round 41b, phone: membership cards, picture band and sign-up gap as the mockup. */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-landing-membership .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing .pb-simple__inner {
+    padding: 26px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-membership .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing .pb-simple__inner .field--name-pb-content-body p,
+  body .apex-page .apex-main .hx-pg-landing-membership .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing .pb-simple__inner .apex-field--text-formatted p {
+    margin-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-membership .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-image.hx-sc-band-image.hx-sc-band-image {
+    padding-block-start: 40px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-membership .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-image.hx-sc-band-image.hx-sc-band-image .pb-image__wrapper {
+    position: relative;
+    overflow: hidden;
+    block-size: 160px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-membership .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-image.hx-sc-band-image.hx-sc-band-image .pb-image__wrapper svg {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: 50%;
+    translate: -50% 0;
+    inline-size: auto;
+    max-inline-size: none;
+    block-size: 100%;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-membership .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns {
+    padding-block-start: 32px;
+  }
+}
+
+/* Round 41b, phone: membership card pills and link spacing. */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-landing-membership .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing .pb-simple__inner .apex-field--text-formatted ul,
+  body .apex-page .apex-main .hx-pg-landing-membership .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing .pb-simple__inner .pb-content__full > .apex-field:last-child {
+    margin-block-start: 14px;
+  }
+}
