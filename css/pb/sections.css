@@ -4347,3 +4347,59 @@ body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.paragraphs-bu
     margin-block-start: 14px;
   }
 }
+
+/* Round 42, article phone: opening block and picture band by the mockup */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-article .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay {
+    padding-block: 0 32px;
+  }
+
+  body .apex-page .apex-main .hx-pg-article .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .pb-content__title {
+    margin-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-article .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-gallery-image-wide.hx-sc-gallery-image-wide {
+    padding-block-start: 6px;
+  }
+}
+
+/* Round 42, article phone: sign-up opening and column gap */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-article .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup {
+    padding-block: 4px 38px;
+  }
+
+  body .apex-page .apex-main .hx-pg-article .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .pb-two-columns {
+    gap: 24px;
+  }
+}
+
+/* Round 42c, membership phone: heading bands 40px above, tight title and lede (as the mockup). */
+@media (max-width: 47.9375rem) {
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-landing-membership .node__content > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .paragraphs-bundles):has(h2) {
+    padding-block-start: 40px;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-landing-membership .node__content > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .paragraphs-bundles):has(h2) > .pb-ui-inner > .pb-content__full {
+    padding-block: 11px 22px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-membership .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full h2 {
+    margin-block-end: 3px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-membership .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full p {
+    margin-block: 0;
+  }
+}
+
+/* Round 42c, membership phone: questions band closer to its picture and list (as the mockup). */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-landing-membership .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(9) {
+    padding-block-start: 10px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-membership .hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(9) .paragraphs-bundles.pb-sl-accordion--faq.pb-sl-accordion--faq.pb-sl-accordion--faq {
+    padding-block: 6px 12px;
+  }
+}
