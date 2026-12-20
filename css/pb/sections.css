@@ -4646,3 +4646,23 @@ body .apex-page .apex-main .hx-pg-home .vvj-pattern.vvjb.vvj-pattern--vvjb-ledge
     margin-block: 0;
   }
 }
+
+/* Round 69, pages by their mockups */
+/* Phone: the FAQ intro opens 40px from the top and the heading sits close to its rule, as in the mockup. */
+@media (max-width: 47.9375rem) {
+  body.hx-pg-article-event:not(.hx-pg-home) .apex-page .apex-main .apex-ct-sections > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .paragraphs-bundles):has(h2) {
+    padding-block: 2.5rem 0;
+  }
+
+  body.hx-pg-article-event:not(.hx-pg-home) .apex-page .apex-main .apex-ct-sections > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .paragraphs-bundles):has(h2) > .pb-ui-inner > .pb-content__full h2 {
+    margin-block-end: 0.2rem;
+  }
+
+  body.hx-pg-about-publication:not(.hx-pg-home) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .paragraphs-bundles):has(h2) {
+    padding-block: 2.5rem 0;
+  }
+
+  body.hx-pg-about-publication:not(.hx-pg-home) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .paragraphs-bundles):has(h2) > .pb-ui-inner > .pb-content__full h2 {
+    margin-block-end: 0.2rem;
+  }
+}
