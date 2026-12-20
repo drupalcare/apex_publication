@@ -4453,3 +4453,90 @@ body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.paragraphs-bu
     block-size: 16rem;
   }
 }
+
+/* Round 61, pages by their mockups */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette {
+    padding-block-end: 120px;
+  }
+
+  body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette h2.pb-content__title {
+    margin-block-end: 32px;
+    padding-block: 16px;
+  }
+
+  body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-exposed-form::after,
+  body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-exposed-form > .exposed-form::after {
+    display: none;
+  }
+
+  body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-exposed-form > .exposed-form {
+    margin-block-end: 32px;
+  }
+
+  body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .view-content {
+    gap: 24px;
+  }
+
+  body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row:not(:first-child) {
+    gap: 8px;
+    padding-block-end: 24px;
+  }
+
+  body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row:not(:first-child) .views-field-fw-row-text {
+    display: none;
+  }
+
+  body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row:not(:first-child) .views-field-title {
+    margin-block-end: 7px;
+  }
+
+  body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row:not(:first-child) .views-field-title > h3 {
+    font-size: 1.25rem;
+    line-height: 1.2;
+  }
+
+  body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row:not(:first-child) .views-field-fw-row-label > div {
+    font-size: 1.125rem;
+    line-height: 1.55;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-podcasts .paragraphs-bundles.hx-sc-band-slideshow-shuffle.hx-sc-band-slideshow-shuffle.hx-sc-band-slideshow-shuffle.hx-sc-band-slideshow-shuffle {
+    padding-block-end: 4rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-podcasts .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns {
+    padding-block-end: 4.5rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-podcasts .hx-sc-band-two-columns .paragraphs-bundles.pb-sl-accordion--faq.pb-sl-accordion--faq {
+    padding-block: 3rem;
+    padding-inline: 1.5rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-podcasts .hx-sc-band-two-columns .pb-sl-accordion--faq.pb-sl-accordion--faq .pb-accordion__button {
+    padding-block: 0.75rem;
+    font-size: 1.25rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-podcasts .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__desc {
+    padding-block: 0.5rem 1.5rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-podcasts .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__desc h3 {
+    margin-block: 0.5rem;
+    font-size: 1.25rem;
+    line-height: 1.2;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-landing-podcasts .hx-sc-band-two-columns .paragraphs-bundles.pb-sl-accordion--faq.pb-sl-accordion--faq {
+    padding-block: 2.4375rem;
+    padding-inline: 1.2188rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-podcasts .hx-sc-band-two-columns .pb-sl-accordion--faq.pb-sl-accordion--faq .pb-accordion__button {
+    font-size: 0.975rem;
+  }
+}
