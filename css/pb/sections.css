@@ -4403,3 +4403,53 @@ body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.paragraphs-bu
     padding-block: 6px 12px;
   }
 }
+
+/* Round 48, pages by their mockups */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-landing-membership .hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .hero-bundle-inner {
+    column-gap: 3.275rem;
+    padding-inline: 6.84rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-membership .paragraphs-bundles.paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid {
+    padding-block-end: 72px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-membership .pb-sl-accordion--faq.pb-sl-accordion--faq.pb-sl-accordion--faq .pb-accordion__button {
+    padding-block: 12px;
+    font-size: 20px;
+  }
+}
+
+/* Round 48, podcast episode phone: section bands 40px above and below, as the mockup. */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-article-podcast-episode .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
+    padding-block: 40px;
+  }
+
+  body .apex-page .apex-main .hx-pg-article-podcast-episode .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .paragraphs-bundles):has(h2) {
+    padding-block-start: 40px;
+  }
+
+  body .apex-page .apex-main .hx-pg-article-podcast-episode .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side.hx-sc-tabs-text-side {
+    padding-block-end: 40px;
+  }
+
+  body .apex-page .apex-main .hx-pg-article-podcast-episode .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-entries.hx-sc-features-grid-entries.hx-sc-features-grid-entries {
+    padding-block-end: 40px;
+  }
+}
+
+/* Round 53: on a phone the dates band stacks the picture above the
+   list, as in the mockup, so the date kickers have room for one line. */
+@media (max-width: 47.9375rem) {
+  .hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-two-columns {
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-flow: row;
+    gap: var(--pb-px16);
+  }
+
+  .hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-two-columns > .pb-col-left {
+    block-size: 16rem;
+  }
+}
