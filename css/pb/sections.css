@@ -4540,3 +4540,34 @@ body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.paragraphs-bu
     font-size: 0.975rem;
   }
 }
+
+/* Round 63, pages by their mockups: events hub dates band */
+@media (min-width: 62rem) {
+  .hx-pg-listing-events.hx-pg-listing-events .paragraphs-bundles.hx-sc-band-two-columns {
+    padding-block-end: 72px;
+  }
+
+  .hx-pg-listing-events.hx-pg-listing-events .paragraphs-bundles.hx-sc-band-two-columns vvjb-carousel {
+    padding: 0;
+  }
+
+  .hx-pg-listing-events.hx-pg-listing-events .paragraphs-bundles.hx-sc-band-two-columns .pb-col-left .pb-image__inner,
+  .hx-pg-listing-events.hx-pg-listing-events .paragraphs-bundles.hx-sc-band-two-columns .pb-col-left .pb-image__wrapper,
+  .hx-pg-listing-events.hx-pg-listing-events .paragraphs-bundles.hx-sc-band-two-columns .pb-col-left .pb-svg--art,
+  .hx-pg-listing-events.hx-pg-listing-events .paragraphs-bundles.hx-sc-band-two-columns .pb-col-left .pb-svg--art svg {
+    block-size: 100%;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  .hx-pg-listing-events.hx-pg-listing-events .paragraphs-bundles.hx-sc-band-two-columns vvjb-carousel {
+    padding: 0;
+  }
+
+  .hx-pg-listing-events.hx-pg-listing-events .paragraphs-bundles.hx-sc-band-two-columns .pb-col-left .pb-svg--art svg {
+    inline-size: 100%;
+    block-size: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
+}
