@@ -4619,3 +4619,30 @@ body .apex-page .apex-main .hx-pg-listing-events .vvj-pattern.vvjb.vvj-pattern--
 body .apex-page .apex-main .hx-pg-home .vvj-pattern.vvjb.vvj-pattern--vvjb-ledger .vvjb-item .vvj-link:empty {
   display: none;
 }
+
+/* Round 66, pages by their mockups */
+/* Podcasts, the FAQ band on a phone: 40px below, as the mockup. */
+@media (max-width: 61.99rem) {
+  .apex-page .hx-pg-landing-podcasts .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns {
+    padding-block-end: 40px;
+  }
+}
+
+/* Events, heading bands on a phone: 40px above, tight title and lede, 22px below (as the mockup). */
+@media (max-width: 61.99rem) {
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-listing-events .node__content > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .paragraphs-bundles):has(h2) {
+    padding-block-start: 40px;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-listing-events .node__content > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .paragraphs-bundles):has(h2) > .pb-ui-inner > .pb-content__full {
+    padding-block: 11px 22px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-events .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full h2 {
+    margin-block-end: 3px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-events .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full p {
+    margin-block: 0;
+  }
+}
