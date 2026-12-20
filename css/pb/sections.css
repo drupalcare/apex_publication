@@ -4571,3 +4571,51 @@ body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.paragraphs-bu
     object-fit: cover;
   }
 }
+
+/* Events hub and home dates list: the date box (day number and month) replaces the 01/02/03 counter, as in the mockup. */
+body .apex-page .apex-main .hx-pg-listing-events .vvj-pattern.vvjb.vvj-pattern--vvjb-ledger .vvjb-item.vvjb-item.vvjb-item,
+body .apex-page .apex-main .hx-pg-home .vvj-pattern.vvjb.vvj-pattern--vvjb-ledger .vvjb-item.vvjb-item.vvjb-item {
+  grid-template-columns: 104px minmax(0, 1fr);
+  column-gap: 1.5rem;
+}
+
+body .apex-page .apex-main .hx-pg-listing-events .vvj-pattern.vvjb.vvj-pattern--vvjb-ledger .vvjb-item.vvjb-item.vvjb-item::before,
+body .apex-page .apex-main .hx-pg-home .vvj-pattern.vvjb.vvj-pattern--vvjb-ledger .vvjb-item.vvjb-item.vvjb-item::before {
+  content: none;
+}
+
+body .apex-page .apex-main .hx-pg-listing-events .vvj-pattern.vvjb.vvj-pattern--vvjb-ledger .vvjb-item.vvjb-item.vvjb-item .vvj-media,
+body .apex-page .apex-main .hx-pg-home .vvj-pattern.vvjb.vvj-pattern--vvjb-ledger .vvjb-item.vvjb-item.vvjb-item .vvj-media {
+  grid-column: 1;
+  inline-size: 104px;
+  max-block-size: none;
+  aspect-ratio: 1;
+  justify-self: start;
+}
+
+body .apex-page .apex-main .hx-pg-listing-events .vvj-pattern.vvjb.vvj-pattern--vvjb-ledger .vvjb-item.vvjb-item.vvjb-item .vvj-media span,
+body .apex-page .apex-main .hx-pg-home .vvj-pattern.vvjb.vvj-pattern--vvjb-ledger .vvjb-item.vvjb-item.vvjb-item .vvj-media span {
+  font-family: var(--vvj-font-display, inherit);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+@media (max-width: 37.5rem) {
+  body .apex-page .apex-main .hx-pg-listing-events .vvj-pattern.vvjb.vvj-pattern--vvjb-ledger .vvjb-item.vvjb-item.vvjb-item,
+  body .apex-page .apex-main .hx-pg-home .vvj-pattern.vvjb.vvj-pattern--vvjb-ledger .vvjb-item.vvjb-item.vvjb-item {
+    grid-template-columns: 76px minmax(0, 1fr);
+    column-gap: 1rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-events .vvj-pattern.vvjb.vvj-pattern--vvjb-ledger .vvjb-item.vvjb-item.vvjb-item .vvj-media,
+  body .apex-page .apex-main .hx-pg-home .vvj-pattern.vvjb.vvj-pattern--vvjb-ledger .vvjb-item.vvjb-item.vvjb-item .vvj-media {
+    inline-size: 76px;
+  }
+}
+
+/* The empty link row of a dates list takes no space, so a long title and summary fit the fixed slide height on a phone. */
+body .apex-page .apex-main .hx-pg-listing-events .vvj-pattern.vvjb.vvj-pattern--vvjb-ledger .vvjb-item .vvj-link:empty,
+body .apex-page .apex-main .hx-pg-home .vvj-pattern.vvjb.vvj-pattern--vvjb-ledger .vvjb-item .vvj-link:empty {
+  display: none;
+}
