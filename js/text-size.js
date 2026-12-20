@@ -1,6 +1,8 @@
 /**
- * @param Drupal
- * @param once
+ * @param {Object} Drupal
+ *   The Drupal global object.
+ * @param {Function} once
+ *   Core's once() function, which marks elements so a behavior runs once each.
  * @file
  * APEX Publication: a reader's text size control (A, A+, A++) on story pages.
  *
