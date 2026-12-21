@@ -1,0 +1,60 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11ea5688-d5d1-58b8-b996-2d4c016e5df6
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    21fab720-9af2-5489-be07-c52a34c00aac: node
+    c182a725-503d-55b6-b204-2a9004cf9540: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Where the flood money landed'
+  created:
+    -
+      value: 1796140800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-where-the-flood-money-landed
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Where the flood money landed'
+      options: {  }
+      target_uuid: 21fab720-9af2-5489-be07-c52a34c00aac
+      uri: 'internal:/stories/where-the-flood-money-landed'
+  fw_row_facet:
+    -
+      value: climate
+  fw_row_kicker:
+    -
+      value: Climate
+  fw_row_label:
+    -
+      value: 'By Ivy Sardar. August 19, 2027'
+  fw_row_list:
+    -
+      entity: c182a725-503d-55b6-b204-2a9004cf9540
+  fw_row_text:
+    -
+      value: '<p>Federal money bought 214 flooded properties in Dovebank. We mapped what happened to the land.</p>'
+      format: fw_basic

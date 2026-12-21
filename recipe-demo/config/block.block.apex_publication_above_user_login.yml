@@ -1,0 +1,31 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:1ec55e22-6b23-5389-ab9d-52b19900fb81'
+  module:
+    - apex_block
+    - block_content
+    - system
+  theme:
+    - apex_publication
+third_party_settings:
+  apex_block:
+    block__classes: hx-sc-intro-block-above-user-login
+id: apex_publication_above_user_login
+theme: apex_publication
+region: content
+weight: -50
+provider: null
+plugin: 'block_content:1ec55e22-6b23-5389-ab9d-52b19900fb81'
+settings:
+  id: 'block_content:1ec55e22-6b23-5389-ab9d-52b19900fb81'
+  label: 'Above /user/login'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /user/login

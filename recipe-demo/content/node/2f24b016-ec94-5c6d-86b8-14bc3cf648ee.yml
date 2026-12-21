@@ -1,0 +1,60 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2f24b016-ec94-5c6d-86b8-14bc3cf648ee
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    ae75b7df-a8da-5c28-bebb-a0ea3d2813c1: node
+    c182a725-503d-55b6-b204-2a9004cf9540: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The developer who owns half of Eastgate'
+  created:
+    -
+      value: 1796122800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-developer-who-owns-half-of-eastgate
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'The developer who owns half of Eastgate'
+      options: {  }
+      target_uuid: ae75b7df-a8da-5c28-bebb-a0ea3d2813c1
+      uri: 'internal:/sections/the-eastgate-files/the-developer-who-owns-half-of-eastgate'
+  fw_row_facet:
+    -
+      value: the-eastgate-files
+  fw_row_kicker:
+    -
+      value: 'The Eastgate Files'
+  fw_row_label:
+    -
+      value: 'By Marta Oyelaran and Devin Cho. August 2, 2027'
+  fw_row_list:
+    -
+      entity: c182a725-503d-55b6-b204-2a9004cf9540
+  fw_row_text:
+    -
+      value: '<p>How one family firm came to own every second building in a neighborhood.</p>'
+      format: fw_basic

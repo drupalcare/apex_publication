@@ -1,0 +1,494 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: eeaeed3c-574f-5654-a45e-4fa744d84868
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    c83e09cc-9325-5a4b-8328-045ecfa5e8c5: node
+    f056ebd1-ca54-5fed-b50c-7dd0ec22d339: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Corrections and clarifications'
+  created:
+    -
+      value: 1797816379
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-corrections
+  path:
+    -
+      alias: /about/corrections
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"How APEX Publication fixes its mistakes: in the place they were made, with a line that says what changed, and where to tell us about one."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 378a25b2-f8e5-58f3-b806-17c07bc47243
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>We get things wrong. Readers find most of the mistakes first. These are the four rules we follow when it happens, and how to tell us.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Corrections and clarifications'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--lede hx-sc-intro-simple-lede'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bc382ed3-eda5-5022-a3b1-1ad25fafd596
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Open one to see what it means in practice.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'How we fix it'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 78f45f4c-6c57-5c9a-aa0f-d2e7c8457853
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c71c188e-cbed-5173-8dda-33b51d6ec250
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_publication:publication-reported-count-12b5f1'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-corrections-numbered-rules-2-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 963c9247-0fef-5f47-9151-182854f06e05
+                  bundle: accordion_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_section:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1f1248de-10eb-58c0-8b2b-c2289da69965
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: e04e8a96-fe1d-5e18-9a53-2cd1e35aecaa
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>A correction goes on the page that was wrong, not on a separate page. If you read the story again, the fix is in the story.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-corrections-numbered-rules-2-i2-i1-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'We fix it where it was made'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 52bfd2f4-666b-57eb-a7c3-753c1fc12326
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 9367f0b9-793a-56a7-8a0a-2c41dc948c82
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Every correction has a line that says what was wrong and what is right now. A fix with no note is a change nobody can check.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-corrections-numbered-rules-2-i2-i2-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'We say what changed'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: e482550c-5302-5566-9434-90136e73d3c9
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: c8679f8f-6ced-5e8a-a270-433514782cd8
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>The Morning Cadd lists corrections, so the people who read it first see the fix first.</p>'
+                                      format: fw_basic
+                                  pb_content_link:
+                                    -
+                                      title: 'Get The Morning Cadd.'
+                                      options: {  }
+                                      target_uuid: c83e09cc-9325-5a4b-8328-045ecfa5e8c5
+                                      uri: 'internal:/newsletters'
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-corrections-numbered-rules-2-i2-i3-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'The newsletter carries it too'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 05d94e99-a758-516b-bf5d-0c79fa77a111
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 44b00ac6-7dca-5156-928c-822e4df277b7
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Readers find most of the mistakes first. Tell us the page, the line and what you think it should say.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-corrections-numbered-rules-2-i2-i4-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'Most corrections start with a reader'
+                  pb_display_accor_animated:
+                    -
+                      value: pb__animate_opacity
+                  pb_display_accor_indicator:
+                    -
+                      value: true
+                  pb_display_accor_open_first:
+                    -
+                      value: true
+                  pb_display_accor_show_expand:
+                    -
+                      value: true
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-page-corrections-numbered-rules-2-i2 pb-sl-accordion pb-sl-accordion--qa'
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-two-columns
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ca463bdd-0c9a-56cb-9d7b-92703c5c158c
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Seen something wrong? Tell us the page, the line and what you think it should say. If you have a record that shows it, say where we can find it. You can write to the newsroom, call (555) 555-0148, or come by on a Thursday, 4 to 6 p.m.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'write to the newsroom'
+              options: {  }
+              target_uuid: f056ebd1-ca54-5fed-b50c-7dd0ec22d339
+              uri: 'internal:/contact'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--inset hx-sc-intro-simple-inset'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

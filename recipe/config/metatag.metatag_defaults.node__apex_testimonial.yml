@@ -1,0 +1,8 @@
+langcode: en
+status: true
+dependencies: {  }
+id: node__apex_testimonial
+label: 'Apex Testimonial'
+tags:
+  description: '[node:apex_meta_description]'
+  og_type: website

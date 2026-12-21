@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c71fa79d-ddcf-5c1d-8b5b-4d343f537ded
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Is this a real newspaper?'
+  created:
+    -
+      value: 1796068800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-is-this-a-real-newspaper
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>No. APEX Publication is a fictional newsroom, made to show a Drupal theme. Its people, prices and stories are invented, and its forms do not send or keep anything. <a href="/about-this-design">About this design</a>.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Is this a real newspaper?'

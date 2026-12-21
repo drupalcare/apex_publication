@@ -1,0 +1,54 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: fb8f4138-3343-5bd9-a04b-a8a8be9571a5
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    ac5b795f-8136-59bd-93df-a68eb2aad862: node
+    94dc13c1-5817-54f2-8f7a-186bc7a268f3: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Do it yourself'
+  created:
+    -
+      value: 1796018400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-do-it-yourself-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_link:
+    -
+      title: 'How to sit in on eviction court'
+      options: {  }
+      target_uuid: ac5b795f-8136-59bd-93df-a68eb2aad862
+      uri: 'internal:/resources/how-to-sit-in-on-eviction-court'
+  fw_row_list:
+    -
+      entity: 94dc13c1-5817-54f2-8f7a-186bc7a268f3
+  fw_row_tab:
+    -
+      value: 'Do it yourself'
+  fw_row_text:
+    -
+      value: '<h3>Sit in on a hearing</h3><p>You can usually watch a hearing and take notes. Our guide lists what to bring, where to sit and what to write down. You do not need to be a reporter.</p><p><a href="/resources/records-request-checklist">Records request checklist</a></p><p><a href="/resources">Do what our reporters do</a></p><p><a href="/events/newsroom-open-hours">Come to open hours</a></p>'
+      format: fw_basic

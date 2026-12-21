@@ -1,0 +1,1111 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 21fab720-9af2-5489-be07-c52a34c00aac
+  bundle: apex_article
+  default_langcode: en
+  depends:
+    c6cd39d5-ffd8-5b97-938d-400c5e5d438b: taxonomy_term
+    56585cdf-b996-5771-96f9-d878b0323dbd: file
+    48fe888b-9b7f-5036-9551-dc7fc6c2c90d: node
+    e2c76ea4-cf20-5f61-bf72-939145482f31: node
+    51c5593b-c2f8-521e-a442-fac6df76435f: node
+    959f3484-d2e5-56ba-9635-33025775a0f3: node
+    eeaeed3c-574f-5654-a45e-4fa744d84868: node
+    14e327b1-0537-576e-bc5b-ce25e49db035: node
+    244bcc6c-78e5-5864-afa5-aa9e9875366f: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Where the flood money landed'
+  created:
+    -
+      value: 1797816379
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-where-the-landed
+  path:
+    -
+      alias: /stories/where-the-flood-money-landed
+      langcode: en
+  apex_article_reading_time:
+    -
+      value: 2
+  apex_body:
+    -
+      value: "<p>Federal buyout money bought 214 flooded properties in Dovebank. We mapped what happened to the land afterward, which nobody was required to publish. Some lots are parks now. Most are grass behind a chain.</p><h2>A buyout, then a blank</h2><p>After the 2023 flood, federal money bought homes that kept flooding so that no one would live in them again. The idea is simple. The paper trail after the sale is not. Nobody had to say what came next.</p><p>So we walked it. Over several weeks Ivy Sardar and Devin Cho visited all 214 properties, took a photograph of each lot and marked what stands there.</p><h2>What we found on the lots</h2><p>Some lots are parks, with a bench and a sign. Most are grass behind a chain, mowed a few times a year. A handful have a fence and a notice about a future use that has not started. One house is still standing in a row of empty lots, and we do not know why.</p><p>The map shows each lot in one of three colors: park, fenced or empty. Open it and look up your own street.</p><h2>Why it matters</h2><p>A buyout takes a family's home and a block's tax base at the same time. What replaces them is a public choice, and the public can only weigh in on what it can see. This map is a first count, not a final one. If a lot is wrong, tell us.</p><p>They bought the houses. Nobody told us what would be built where the houses were.</p><p>Note: how we counted. We visited all 214 properties on the buyout list and recorded what we saw on each lot on the day we saw it. Lots can change after our visit.</p>"
+      format: fw_basic
+  apex_category:
+    -
+      entity: c6cd39d5-ffd8-5b97-938d-400c5e5d438b
+  apex_featured_image:
+    -
+      alt: 'Drawing of empty grass lots by a river, with one house left among them'
+      title: ''
+      width: 1600
+      height: 1440
+      entity: 56585cdf-b996-5771-96f9-d878b0323dbd
+  apex_published_date:
+    -
+      value: '2027-08-19T17:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 71887c18-9620-5a0e-a989-20883b301526
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Federal buyout money bought 214 flooded properties in Dovebank. We mapped what happened to the land afterward, which nobody was required to publish. Some lots are parks now. Most are grass behind a chain.</p><p>By Ivy Sardar</p><p>August 19, 2027</p><p>Reported on foot in Dovebank, with data by Devin Cho.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Climate desk'
+              options: {  }
+              target_uuid: 48fe888b-9b7f-5036-9551-dc7fc6c2c90d
+              uri: 'internal:/sections/climate'
+          pb_content_title:
+            -
+              value: 'Where the flood money landed'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 0bf26274-b843-5fd5-9233-cf955ad61922
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>One house is left in a row of empty lots. Illustration, not a map.</p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d954b32f-6741-532b-bc7f-c10e9edc13d4
+          bundle: image_wide_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image_wide:
+            -
+              value: 'apex_publication:publication-listen-parcels-c2b898'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-image pb-sl-image--wide hx-sc-gallery-image-wide'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 4e662b2a-67cb-5e31-89b0-88de10a462bf
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c637f418-75cd-5bae-92b7-e1589b3b6a96
+                  bundle: link_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_title:
+                    -
+                      value: 'The numbers'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-where-the-landed-story-beside-the-facts-i1
+                  pb_link_section_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 7c22a68b-e6f7-55ac-a702-5e326e7ad0ff
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: '214 properties'
+                          pb_content_link_section_url:
+                            -
+                              title: 'Walked, one by one'
+                              options: {  }
+                              target_uuid: 21fab720-9af2-5489-be07-c52a34c00aac
+                              uri: 'internal:/stories/where-the-flood-money-landed'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-where-the-landed-story-beside-the-facts-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 9173f5bd-1aac-556e-bf20-77fca8f9cdd4
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: Dovebank
+                          pb_content_link_section_url:
+                            -
+                              title: 'The Climate desk'
+                              options: {  }
+                              target_uuid: 48fe888b-9b7f-5036-9551-dc7fc6c2c90d
+                              uri: 'internal:/sections/climate'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-where-the-landed-story-beside-the-facts-i1-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d9eb1b43-c0da-5e7c-b289-bb06576d5b56
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: '4,300 addresses'
+                          pb_content_link_section_url:
+                            -
+                              title: 'Who owns your building'
+                              options: {  }
+                              target_uuid: e2c76ea4-cf20-5f61-bf72-939145482f31
+                              uri: 'internal:/stories/who-owns-your-building'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-where-the-landed-story-beside-the-facts-i1-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: cd60113a-347c-5fc4-8993-ceae6223f8f7
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: '6 steps'
+                          pb_content_link_section_url:
+                            -
+                              title: 'Ask for the records yourself'
+                              options: {  }
+                              target_uuid: 51c5593b-c2f8-521e-a442-fac6df76435f
+                              uri: 'internal:/resources/records-request-checklist'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-where-the-landed-story-beside-the-facts-i1-i4
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: b5c0fa72-39e7-5a26-9995-cdeeb9851da5
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: Thursdays
+                          pb_content_link_section_url:
+                            -
+                              title: 'Bring a photograph, 4 to 6 p.m.'
+                              options: {  }
+                              target_uuid: 959f3484-d2e5-56ba-9635-33025775a0f3
+                              uri: 'internal:/events/newsroom-open-hours'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-where-the-landed-story-beside-the-facts-i1-i5
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3bee52a6-115f-537b-b773-307d20b5388b
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>After the 2023 flood, federal money bought homes that kept flooding so that no one would live in them again. The idea is simple. The paper trail after the sale is not. Nobody had to say what came next.</p><p>So we walked it. Over several weeks Ivy Sardar and Devin Cho visited all 214 properties, took a photograph of each lot and marked what stands there.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'A buyout, then a blank'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-where-the-landed-story-beside-the-facts-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 646d534b-ab68-574c-93c6-39462548ff1d
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Some lots are parks, with a bench and a sign. Most are grass behind a chain, mowed a few times a year. A handful have a fence and a notice about a future use that has not started. One house is still standing in a row of empty lots, and we do not know why.</p><p>The map shows each lot in one of three colors: park, fenced or empty. Open it and look up your own street.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'What we found on the lots'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-where-the-landed-story-beside-the-facts-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 505a27d7-21af-51f6-8c71-437883c2b4a4
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: "<p>A buyout takes a family's home and a block's tax base at the same time. What replaces them is a public choice, and the public can only weigh in on what it can see. This map is a first count, not a final one. If a lot is wrong, tell us.</p>"
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Why it matters'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-where-the-landed-story-beside-the-facts-i4
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 821946d0-8c14-5ea0-bea5-696148ff08f4
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<blockquote><p>They bought the houses. Nobody told us what would be built where the houses were.</p></blockquote><p>A Dovebank resident, at open hours</p>'
+              format: fw_basic
+          pb_content_title_tag:
+            -
+              value: div
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-pull-quote hx-sc-prose-simple-pull-quote'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c2eeabac-0073-5a3f-8ff3-b994ffeab232
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Note: how we counted. We visited all 214 properties on the buyout list and recorded what we saw on each lot on the day we saw it. Lots can change after our visit.</p><p>Found a mistake?</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'See how we handle corrections.'
+              options: {  }
+              target_uuid: eeaeed3c-574f-5654-a45e-4fa744d84868
+              uri: 'internal:/about/corrections'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--inset hx-sc-intro-simple-inset'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a59c5710-1189-57c0-b51a-0bd88d85c8cf
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>More from the desk</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All stories'
+              options: {  }
+              target_uuid: 14e327b1-0537-576e-bc5b-ce25e49db035
+              uri: 'internal:/stories'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a47f72d8-bcd7-572e-b9fd-d8c103d3c798
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 68f76517-d0df-5c5d-a8d4-34e374cc9450
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 7c7bd581-b1c4-53fb-95ac-ff5f3e9ef979
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_publication:publication-desk-transport-f057b6'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-where-the-landed-more-from-the-desk-2-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: efc67ba1-4e14-5c0a-bc70-5a8f56c7e38f
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3><a href="/stories/the-14-bus-and-the-garage">The 14 bus and the garage</a></h3><p>The last 14 leaves Mill End at 10:40 p.m. The late shift ends at 11.</p><p>August 12, 2027</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-where-the-landed-more-from-the-desk-2-i1-i2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-where-the-landed-more-from-the-desk-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d9016cfa-1065-569d-9723-a45c1428193e
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 7b268b20-6bba-56ca-bd4c-6d59fc89b663
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_publication:publication-owner-keys-275f75'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-where-the-landed-more-from-the-desk-2-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 47ff06aa-10bc-571e-8321-d1a8d52c18cb
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3><a href="/stories/who-owns-your-building">Who owns your building</a></h3><p>We traced 4,300 rental addresses to 61 owners.</p><p>August 4, 2027</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-where-the-landed-more-from-the-desk-2-i2-i2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-where-the-landed-more-from-the-desk-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e6bd1dd3-bf29-50b6-82a5-81c336dc83a7
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: aa1abeb5-8bc8-5c5f-b146-51a59cd97cbe
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_publication:publication-rent-report-521bc9'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-where-the-landed-more-from-the-desk-2-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: e301a1e2-2958-51d6-ab67-5c2f1ef785bd
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3><a href="/stories/the-rent-numbers-the-city-stopped-publishing">The rent numbers the city stopped publishing</a></h3><p>We rebuilt Clayfield''s missing report from 900 listings.</p><p>August 23, 2027</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-where-the-landed-more-from-the-desk-2-i3-i2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-where-the-landed-more-from-the-desk-2-i3
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--entries hx-sc-features-grid-entries'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__768
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 20
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fa5b3cd5-81b6-516d-84ea-d1597e8ad6ef
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_publication:publication-form-morning-4d19f9'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 82df47f2-ca6b-5b1d-8597-d141629e019f
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 06dc5559-8372-5e34-8354-5b29f51def81
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>Nobody pays us to look away.</h2><p>APEX Publication takes no money from developers. The Eastgate investigation cost $61,000 to report, and members covered all of it. Their money pays for:</p><ul><li>Four months of asking for public records</li><li>Two reporters on one story for half a year</li><li>Briefings where members ask the questions</li></ul>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Join from $8 a month'
+                      options: {  }
+                      target_uuid: 244bcc6c-78e5-5864-afa5-aa9e9875366f
+                      uri: 'internal:/subscribe'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-where-the-landed-email-2-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8c51ccd2-6505-593e-8632-f2a23725d4cd
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Everything Bellhaven needs to know, in your inbox by 6 a.m. on weekdays. Free, written by a person, and one click to leave.</p><ul><li>The main story, told in two minutes</li><li>Public meetings to attend that day</li><li>One public record worth reading</li><li>Corrections, if we made a mistake</li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'The Morning Cadd'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-where-the-landed-email-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 36470e55-0ea1-5322-bb79-d681f1e82df1
+                  bundle: webform_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_webform:
+                    -
+                      target_id: fw_email
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-where-the-landed-email-2-i3
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--signup hx-sc-features-two-columns-signup'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+  apex_summary:
+    -
+      value: 'Federal buyout money bought 214 flooded properties in Dovebank. We mapped what happened to the land afterward, which nobody was required to publish. Some lots are parks now. Most are grass behind a chain.'
+  field_meta_tags:
+    -
+      value: '{"description":"Federal money bought 214 flooded properties in Dovebank. We walked every lot and mapped what stands on the land today."}'

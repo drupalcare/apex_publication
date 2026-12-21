@@ -1,0 +1,60 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 07ccdba1-8350-53fc-a630-e391882ec8f4
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    d924e381-a977-5d05-8ad0-22d42c47b970: node
+    c182a725-503d-55b6-b204-2a9004cf9540: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The 41 times staff said no and lost'
+  created:
+    -
+      value: 1796130000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-41-times-staff-said-no-and-lost
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'The 41 times staff said no and lost'
+      options: {  }
+      target_uuid: d924e381-a977-5d05-8ad0-22d42c47b970
+      uri: 'internal:/sections/the-eastgate-files/the-41-times-staff-said-no-and-lost'
+  fw_row_facet:
+    -
+      value: the-eastgate-files
+  fw_row_kicker:
+    -
+      value: 'The Eastgate Files'
+  fw_row_label:
+    -
+      value: 'By Marta Oyelaran and Devin Cho. August 9, 2027'
+  fw_row_list:
+    -
+      entity: c182a725-503d-55b6-b204-2a9004cf9540
+  fw_row_text:
+    -
+      value: '<p>City planners advised against one firm 41 times. The council overruled them every time.</p>'
+      format: fw_basic

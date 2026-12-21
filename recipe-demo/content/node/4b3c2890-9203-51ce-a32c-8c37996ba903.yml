@@ -1,0 +1,60 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4b3c2890-9203-51ce-a32c-8c37996ba903
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    e2c76ea4-cf20-5f61-bf72-939145482f31: node
+    c182a725-503d-55b6-b204-2a9004cf9540: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Who owns your building'
+  created:
+    -
+      value: 1796126400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-who-owns-your-building
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Who owns your building'
+      options: {  }
+      target_uuid: e2c76ea4-cf20-5f61-bf72-939145482f31
+      uri: 'internal:/stories/who-owns-your-building'
+  fw_row_facet:
+    -
+      value: housing
+  fw_row_kicker:
+    -
+      value: Housing
+  fw_row_label:
+    -
+      value: 'By Marta Oyelaran. August 4, 2027'
+  fw_row_list:
+    -
+      entity: c182a725-503d-55b6-b204-2a9004cf9540
+  fw_row_text:
+    -
+      value: '<p>We traced 4,300 rental addresses, through layers of company names, to 61 owners.</p>'
+      format: fw_basic

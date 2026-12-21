@@ -1,0 +1,1115 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e2c76ea4-cf20-5f61-bf72-939145482f31
+  bundle: apex_article
+  default_langcode: en
+  depends:
+    2a823262-2fe6-583e-85d5-59b0ed1ecf2f: node
+    ffc82bee-6341-58e6-9520-0921cc6936ab: taxonomy_term
+    2e8a03e2-1fed-53c4-9cfc-068bf4d15abc: file
+    f4edab05-df2a-5687-b820-7f2eb533e109: node
+    c2692173-75f1-5a40-b1cd-518f66ceb0b5: node
+    51c5593b-c2f8-521e-a442-fac6df76435f: node
+    959f3484-d2e5-56ba-9635-33025775a0f3: node
+    eeaeed3c-574f-5654-a45e-4fa744d84868: node
+    14e327b1-0537-576e-bc5b-ce25e49db035: node
+    244bcc6c-78e5-5864-afa5-aa9e9875366f: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Who owns your building'
+  created:
+    -
+      value: 1797816379
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-who-owns-building
+  path:
+    -
+      alias: /stories/who-owns-your-building
+      langcode: en
+  apex_article_reading_time:
+    -
+      value: 2
+  apex_author:
+    -
+      entity: 2a823262-2fe6-583e-85d5-59b0ed1ecf2f
+  apex_body:
+    -
+      value: "<p>Most tenants know the name on the rent check. Few know who is behind it. We traced 4,300 rental addresses, through layers of company names, to 61 owners. Look up yours in the tracker.</p><h2>A name on a check</h2><p>A tenant pays rent to a company. The company is registered at a mailbox. Behind it is a second company, and behind that a third. By the time you reach a person, you have read four filings.</p><p>Each step is a filing, and together the steps are hard to follow. It also means a tenant who wants to know who decides about repairs, or about the next rent notice, cannot find out.</p><h2>How we traced it</h2><p>We started with 4,300 rental addresses from the city's public lists. For each address we looked up the company on the deed, and then the company behind it, until the name stopped changing.</p><p>At the end of the chains there were 61 owners. A few owned one building. Several owned dozens.</p><h2>Look up yours</h2><p>The tracker is open to everyone. Type your address and it shows the owner we found, the chain of companies, and what else that owner holds nearby. If we have it wrong, tell us, and we will fix it where it was made.</p><p>I paid rent for eleven years and never knew who to call. Now I have a name.</p><p>Note: how we counted. Marta Oyelaran and Devin Cho followed each address to the last company in its chain. We count owners by the people and firms at the end, not by the names on the door.</p>"
+      format: fw_basic
+  apex_category:
+    -
+      entity: ffc82bee-6341-58e6-9520-0921cc6936ab
+  apex_featured_image:
+    -
+      alt: 'Drawing of eight front doors and one ring holding the keys to all of them'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 2e8a03e2-1fed-53c4-9cfc-068bf4d15abc
+  apex_published_date:
+    -
+      value: '2027-08-04T17:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fbef1e9c-826a-5da2-ac6f-e084b3f8e4cd
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Most tenants know the name on the rent check. Few know who is behind it. We traced 4,300 rental addresses, through layers of company names, to 61 owners. Look up yours in the tracker.</p><p>By Marta Oyelaran</p><p>August 4, 2027</p><p>Reported over ten weeks, with data by Devin Cho.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Housing desk'
+              options: {  }
+              target_uuid: f4edab05-df2a-5687-b820-7f2eb533e109
+              uri: 'internal:/sections/housing'
+          pb_content_title:
+            -
+              value: 'Who owns your building'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c6295cb1-768c-52de-968c-5c5d643e4736
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Eight doors, one set of keys. Illustration, not a count.</p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e308026d-5f5d-5963-ad28-7ad104abe60f
+          bundle: image_wide_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image_wide:
+            -
+              value: 'apex_publication:publication-owner-keys-275f75'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-image pb-sl-image--wide hx-sc-gallery-image-wide'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: cd10e903-2c8a-5503-976a-41836014bde7
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0d945240-8d12-5a4f-a3a6-b4f6653eaf41
+                  bundle: link_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_title:
+                    -
+                      value: 'The numbers'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-who-owns-building-story-beside-the-facts-i1
+                  pb_link_section_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: a155e5e8-0131-53b9-a009-8aceef5fc585
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: '4,300 addresses'
+                          pb_content_link_section_url:
+                            -
+                              title: 'Rental buildings we traced'
+                              options: {  }
+                              target_uuid: e2c76ea4-cf20-5f61-bf72-939145482f31
+                              uri: 'internal:/stories/who-owns-your-building'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-who-owns-building-story-beside-the-facts-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 0f0acf28-1548-5683-bcf5-2323ed998119
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: '61 owners'
+                          pb_content_link_section_url:
+                            -
+                              title: 'At the end of the chains'
+                              options: {  }
+                              target_uuid: e2c76ea4-cf20-5f61-bf72-939145482f31
+                              uri: 'internal:/stories/who-owns-your-building'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-who-owns-building-story-beside-the-facts-i1-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f4bb83dc-cec4-54bb-b9e0-9ab049354da0
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: '1,412 pages'
+                          pb_content_link_section_url:
+                            -
+                              title: 'The Eastgate records'
+                              options: {  }
+                              target_uuid: c2692173-75f1-5a40-b1cd-518f66ceb0b5
+                              uri: 'internal:/sections/the-eastgate-files'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-who-owns-building-story-beside-the-facts-i1-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1a8adcec-f397-5a43-a8c6-a8e321ec24a2
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: '6 steps'
+                          pb_content_link_section_url:
+                            -
+                              title: 'Look up a filing yourself'
+                              options: {  }
+                              target_uuid: 51c5593b-c2f8-521e-a442-fac6df76435f
+                              uri: 'internal:/resources/records-request-checklist'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-who-owns-building-story-beside-the-facts-i1-i4
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 92d077e8-24b1-5bbc-96bb-cfa4c9a94bbf
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: Thursdays
+                          pb_content_link_section_url:
+                            -
+                              title: 'Ask us in person, 4 to 6 p.m.'
+                              options: {  }
+                              target_uuid: 959f3484-d2e5-56ba-9635-33025775a0f3
+                              uri: 'internal:/events/newsroom-open-hours'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-who-owns-building-story-beside-the-facts-i1-i5
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 23da7b29-c037-5b03-8c4d-7e3625caf827
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A tenant pays rent to a company. The company is registered at a mailbox. Behind it is a second company, and behind that a third. By the time you reach a person, you have read four filings.</p><p>Each step is a filing, and together the steps are hard to follow. It also means a tenant who wants to know who decides about repairs, or about the next rent notice, cannot find out.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'A name on a check'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-who-owns-building-story-beside-the-facts-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: df4d95fc-787b-59c5-9991-f03e9d72a780
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: "<p>We started with 4,300 rental addresses from the city's public lists. For each address we looked up the company on the deed, and then the company behind it, until the name stopped changing.</p><p>At the end of the chains there were 61 owners. A few owned one building. Several owned dozens.</p>"
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'How we traced it'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-who-owns-building-story-beside-the-facts-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a42f4e89-81ef-50fd-9965-a8691758a1d9
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The tracker is open to everyone. Type your address and it shows the owner we found, the chain of companies, and what else that owner holds nearby. If we have it wrong, tell us, and we will fix it where it was made.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Look up yours'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-who-owns-building-story-beside-the-facts-i4
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ccfab5f6-2420-5c7a-b508-d359b6429ecb
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<blockquote><p>I paid rent for eleven years and never knew who to call. Now I have a name.</p></blockquote><p>A tenant, at newsroom open hours</p>'
+              format: fw_basic
+          pb_content_title_tag:
+            -
+              value: div
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-pull-quote hx-sc-prose-simple-pull-quote'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1444d10e-ce6d-5a9e-8cc6-55ae87a2c1ed
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Note: how we counted. Marta Oyelaran and Devin Cho followed each address to the last company in its chain. We count owners by the people and firms at the end, not by the names on the door.</p><p>Found a mistake?</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'See how we handle corrections.'
+              options: {  }
+              target_uuid: eeaeed3c-574f-5654-a45e-4fa744d84868
+              uri: 'internal:/about/corrections'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--inset hx-sc-intro-simple-inset'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 84fbcd9e-90b1-56fd-9f38-76ac1a4df131
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>More from the desk</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All stories'
+              options: {  }
+              target_uuid: 14e327b1-0537-576e-bc5b-ce25e49db035
+              uri: 'internal:/stories'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7de8c959-0dec-5ad1-ba7b-5c4b9f03320e
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 14925166-53cc-5969-b766-68aa6ed2c886
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d27a6b27-3706-51cd-b15a-fc9a32e3aa87
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_publication:publication-desk-courts-acad88'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-who-owns-building-more-from-the-desk-2-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d4b859e4-212c-57ea-b42a-50a286f65c7b
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3><a href="/stories/eviction-court-from-the-back-row">Eviction court, from the back row</a></h3><p>38 cases, about four minutes each.</p><p>July 27, 2027</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-who-owns-building-more-from-the-desk-2-i1-i2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-who-owns-building-more-from-the-desk-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5f225250-8089-570f-870f-d8149b418c9d
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 98ee38d7-f700-5f97-a6c0-993ca8ebe0f9
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_publication:publication-eastgate-owned-e8c839'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-who-owns-building-more-from-the-desk-2-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 5e06aba6-188f-55a5-8f2a-0ab986c924f8
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3><a href="/sections/the-eastgate-files/the-developer-who-owns-half-of-eastgate">The developer who owns half of Eastgate</a></h3><p>How one family firm came to own every second building in a neighborhood.</p><p>August 2, 2027</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-who-owns-building-more-from-the-desk-2-i2-i2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-who-owns-building-more-from-the-desk-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: aabe18e3-c59c-54cc-ba09-0b75014189be
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 60467449-a708-5fe1-b36d-c905cf88cbf1
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_publication:publication-rent-report-521bc9'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-who-owns-building-more-from-the-desk-2-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: b0ca330b-7625-5f71-b89d-cfe1d0567404
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3><a href="/stories/the-rent-numbers-the-city-stopped-publishing">The rent numbers the city stopped publishing</a></h3><p>We rebuilt Clayfield''s missing report from 900 listings.</p><p>August 23, 2027</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-who-owns-building-more-from-the-desk-2-i3-i2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-who-owns-building-more-from-the-desk-2-i3
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--entries hx-sc-features-grid-entries'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__768
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 20
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1ac8aba1-c32c-5b6b-96bb-6d31c54fc626
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_publication:publication-form-morning-4d19f9'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 65214fbc-57ba-5e89-bbf0-96ef6b48f609
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0973d52b-3d5d-5f87-8bc8-61c5f42b2cec
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>Nobody pays us to look away.</h2><p>APEX Publication takes no money from developers. The Eastgate investigation cost $61,000 to report, and members covered all of it. Their money pays for:</p><ul><li>Four months of asking for public records</li><li>Two reporters on one story for half a year</li><li>Briefings where members ask the questions</li></ul>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Join from $8 a month'
+                      options: {  }
+                      target_uuid: 244bcc6c-78e5-5864-afa5-aa9e9875366f
+                      uri: 'internal:/subscribe'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-who-owns-building-email-2-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2602ddc7-3c0e-52cf-80eb-00ed002ebc22
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Everything Bellhaven needs to know, in your inbox by 6 a.m. on weekdays. Free, written by a person, and one click to leave.</p><ul><li>The main story, told in two minutes</li><li>Public meetings to attend that day</li><li>One public record worth reading</li><li>Corrections, if we made a mistake</li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'The Morning Cadd'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-who-owns-building-email-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6de4c33b-17ad-50a3-bce0-e53c35cff639
+                  bundle: webform_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_webform:
+                    -
+                      target_id: fw_email
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-who-owns-building-email-2-i3
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--signup hx-sc-features-two-columns-signup'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+  apex_summary:
+    -
+      value: 'Most tenants know the name on the rent check. Few know who is behind it. We traced 4,300 rental addresses, through layers of company names, to 61 owners. Look up yours in the tracker.'
+  field_meta_tags:
+    -
+      value: '{"description":"We traced 4,300 rental addresses, through layers of company names, to 61 owners. Here is how we did it, and how to look up your own building."}'

@@ -1,0 +1,625 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 809ab97b-82a4-5edf-8bda-54dec065c3f3
+  bundle: apex_person
+  default_langcode: en
+  depends:
+    b232791c-9310-53d1-88ee-a70aadb285d6: file
+    14e327b1-0537-576e-bc5b-ce25e49db035: node
+    f056ebd1-ca54-5fed-b50c-7dd0ec22d339: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Callum Rees'
+  created:
+    -
+      value: 1797816379
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-callum-rees
+  path:
+    -
+      alias: /about/staff/callum-rees
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Drawn portrait of Callum Rees on a courthouse bench, writing in a notebook, a watch on his wrist'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: b232791c-9310-53d1-88ee-a70aadb285d6
+  apex_person_role:
+    -
+      value: 'Courts reporter'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 689cb655-c1e1-55c5-b689-8c0531cbe0bd
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a7689525-e72e-5682-b2bd-36395e7d8735
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_publication:publication-person-rees-1c56be'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-callum-rees-portrait-and-bio-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 21893ab7-fdbb-5b75-a066-50092a72cd65
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Courts reporter</p><p>Callum Rees covers the county''s courts for APEX Publication. He sits in the back row, writes down what happens, and says what he could not see.</p><p>His story "Eviction court, from the back row" followed one morning in the busiest courtroom: 38 cases and an average hearing of four minutes. He wrote the guide that shows any reader how to do the same.</p><p>He is usually at a table near the front door on Thursdays, with a notebook and a watch.</p><dl><dt>Covers</dt><dd>Courts and evictions</dd><dt>Writes</dt><dd>The Courts desk</dd><dt>Desk</dt><dd>Courts</dd></dl>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Callum Rees'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-callum-rees-portrait-and-bio-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 4afd8a4f-a5ad-59d9-bd3a-f461b95880f1
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Recent work</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All stories'
+              options: {  }
+              target_uuid: 14e327b1-0537-576e-bc5b-ce25e49db035
+              uri: 'internal:/stories'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: eee3fff5-ade9-5586-85cb-91de41f20ff9
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: af22086b-7bed-512a-a1e8-69c80e17d3b0
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: c699550a-7358-53aa-bf59-a9b7560e786f
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_publication:publication-desk-courts-acad88'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-callum-rees-recent-work-2-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 59ddc1df-02f0-5c28-b095-cd29dce030aa
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3><a href="/stories/eviction-court-from-the-back-row">Eviction court, from the back row</a></h3><p>38 cases, about four minutes each.</p><p>July 27, 2027</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-callum-rees-recent-work-2-i1-i2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-callum-rees-recent-work-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2f446b01-ff30-5529-914b-7d0504bc01cd
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 7b832ca2-0841-5765-98eb-f96c66b6b24c
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_publication:publication-courts-docket-402763'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-callum-rees-recent-work-2-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8565672f-0e7e-55a6-8731-e5fce757bbdd
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3><a href="/resources/how-to-sit-in-on-eviction-court">How to sit in on eviction court</a></h3><p>What to bring, where to sit and what to write down.</p><p>Guide</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-callum-rees-recent-work-2-i2-i2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-callum-rees-recent-work-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 77b3ae4e-4802-515c-aea5-51785c543efd
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 87179346-137c-5001-bf39-2953013f22ee
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_publication:publication-courts-long-hearing-2568fb'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-callum-rees-recent-work-2-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 4ab8bcbd-8f25-57e2-a739-6fc0b8128e9b
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3><a href="/stories">The hearing that took nine minutes</a></h3><p>We followed the longest case to find out why it ran long.</p><p>August 3, 2027</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-callum-rees-recent-work-2-i3-i2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-callum-rees-recent-work-2-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ef20b079-0f0a-5eab-904e-d5177ddcfa9e
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: a3e35dad-9708-510e-b05b-8c5f57cb329a
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_publication:publication-courts-hall-8b470d'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-callum-rees-recent-work-2-i4-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 910093be-4f53-5874-bf50-042d8d9febb4
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3><a href="/sections/courts">Courts</a></h3><p>The whole desk, newest first.</p><p>Section</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-callum-rees-recent-work-2-i4-i2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-callum-rees-recent-work-2-i4
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--entries hx-sc-features-grid-entries'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__768
+          pb_display_grid_columns:
+            -
+              value: 4
+          pb_display_grid_gap:
+            -
+              value: 20
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 430ff4d7-aa86-5339-8ad7-7f298eb00ecf
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Know something Callum should look at? Write to hello@apex-publication.example and put his name in the subject line, call the newsroom at (555) 555-0148, or see every way to reach us.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'every way to reach us'
+              options: {  }
+              target_uuid: f056ebd1-ca54-5fed-b50c-7dd0ec22d339
+              uri: 'internal:/contact'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--inset hx-sc-intro-simple-inset'
+  apex_summary:
+    -
+      value: 'Callum Rees is the courts reporter at APEX Publication. He sits in eviction court so you can read what happens, and he covers the Courts desk.'
+  field_meta_tags:
+    -
+      value: '{"description":"Callum Rees is the courts reporter at APEX Publication. He sits in eviction court so you can read what happens, and he covers the Courts desk."}'

@@ -1,0 +1,1110 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e7a5ff20-ba2a-5e3c-bce8-fb30acd384e5
+  bundle: apex_article
+  default_langcode: en
+  depends:
+    782fc6d2-975e-51e7-95bc-1752973e1931: taxonomy_term
+    4b2b2f4d-2530-56bf-9563-3c9c4d235dbf: file
+    34e77bfc-80aa-5d63-897e-c0dbf3d37ad6: node
+    51c5593b-c2f8-521e-a442-fac6df76435f: node
+    959f3484-d2e5-56ba-9635-33025775a0f3: node
+    eeaeed3c-574f-5654-a45e-4fa744d84868: node
+    14e327b1-0537-576e-bc5b-ce25e49db035: node
+    244bcc6c-78e5-5864-afa5-aa9e9875366f: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Stop calling it a shipyard closure'
+  created:
+    -
+      value: 1797816379
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-stop-closure
+  path:
+    -
+      alias: /stories/stop-calling-it-a-shipyard-closure
+      langcode: en
+  apex_article_reading_time:
+    -
+      value: 2
+  apex_body:
+    -
+      value: "<p>Four hundred jobs went. Almost none of them were shipyard jobs, and the difference decided who qualified for retraining money. The welders got it. The cooks, cleaners and guards who worked beside them did not.</p><h2>One word on a notice</h2><p>When the yard closed, the notice on the gate said so in one line. The headlines said the same. It sounds like a small thing. The word shipyard has a meaning in the retraining rules, and we read them.</p><p>Four hundred jobs went. The people who held them did very different work: welding, cooking, cleaning, guarding the gate.</p><h2>Who got help</h2><p>The retraining money was open to people whose jobs the program counted as shipyard jobs. The welders were. The cooks, the cleaners and the guards worked at the yard, but their employers were other companies, and the program did not count them.</p><p>We spoke to people from both groups. They stood in the same line on the last day.</p><h2>Count the jobs first</h2><p>A closure is a story about a company. Retraining is a story about people. When a headline names only the company, it hides the second story. We think readers deserve both.</p><p>We stood in the same line on the last day. Only some of us got the notice.</p><p>Note: how we counted. Hugh Danvers sorted the 400 jobs by employer and by kind of work, using the yard's own list and what former workers told him. We read the retraining rules and checked each job against them.</p>"
+      format: fw_basic
+  apex_category:
+    -
+      entity: 782fc6d2-975e-51e7-95bc-1752973e1931
+  apex_featured_image:
+    -
+      alt: 'Drawing: workers in hard hats watching a ship and two cranes across the water'
+      title: ''
+      width: 1600
+      height: 800
+      entity: 4b2b2f4d-2530-56bf-9563-3c9c4d235dbf
+  apex_published_date:
+    -
+      value: '2027-08-17T17:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: cc491134-482d-57ee-a49a-df2991536267
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Four hundred jobs went. Almost none of them were shipyard jobs, and the difference decided who qualified for retraining money. The welders got it. The cooks, cleaners and guards who worked beside them did not.</p><p>By Hugh Danvers</p><p>August 17, 2027</p><p>Reported over three weeks, with interviews at the yard gate.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Business and Labor desk'
+              options: {  }
+              target_uuid: 34e77bfc-80aa-5d63-897e-c0dbf3d37ad6
+              uri: 'internal:/sections/business-and-labor'
+          pb_content_title:
+            -
+              value: 'Stop calling it a shipyard closure'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 611a9ae6-6bb7-5d33-9575-e5a91e7a7d91
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Workers watch the last ship leave. Illustration, not a photograph.</p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bd94b5a5-99af-5cb8-b97a-1a2fda65e793
+          bundle: image_wide_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image_wide:
+            -
+              value: 'apex_publication:publication-desk-business-75c723'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-image pb-sl-image--wide hx-sc-gallery-image-wide'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b41629ca-9c4c-5279-a039-70476eb7311b
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0e73b568-0bbe-5e0e-ad96-89ec4c656d21
+                  bundle: link_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_title:
+                    -
+                      value: 'The numbers'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-stop-closure-story-beside-the-facts-i1
+                  pb_link_section_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: b42b5ed1-f78d-562a-9151-b7b5b42eeef4
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: '400 jobs'
+                          pb_content_link_section_url:
+                            -
+                              title: 'Lost when the yard closed'
+                              options: {  }
+                              target_uuid: 34e77bfc-80aa-5d63-897e-c0dbf3d37ad6
+                              uri: 'internal:/sections/business-and-labor'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-stop-closure-story-beside-the-facts-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 6fef11f5-ca18-5312-b733-a0504b489377
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: Welders
+                          pb_content_link_section_url:
+                            -
+                              title: 'Counted as shipyard jobs'
+                              options: {  }
+                              target_uuid: e7a5ff20-ba2a-5e3c-bce8-fb30acd384e5
+                              uri: 'internal:/stories/stop-calling-it-a-shipyard-closure'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-stop-closure-story-beside-the-facts-i1-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 695d2ec0-af27-53c0-9368-02f9e0c1d850
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: 'Cooks, cleaners, guards'
+                          pb_content_link_section_url:
+                            -
+                              title: 'Not counted'
+                              options: {  }
+                              target_uuid: e7a5ff20-ba2a-5e3c-bce8-fb30acd384e5
+                              uri: 'internal:/stories/stop-calling-it-a-shipyard-closure'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-stop-closure-story-beside-the-facts-i1-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: cbae3a51-6097-514e-8d4c-bb256a286d09
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: '6 steps'
+                          pb_content_link_section_url:
+                            -
+                              title: 'Read the rules yourself'
+                              options: {  }
+                              target_uuid: 51c5593b-c2f8-521e-a442-fac6df76435f
+                              uri: 'internal:/resources/records-request-checklist'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-stop-closure-story-beside-the-facts-i1-i4
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f7de5891-2071-54a7-8fe2-24833f265d96
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: Thursdays
+                          pb_content_link_section_url:
+                            -
+                              title: 'Bring a notice, 4 to 6 p.m.'
+                              options: {  }
+                              target_uuid: 959f3484-d2e5-56ba-9635-33025775a0f3
+                              uri: 'internal:/events/newsroom-open-hours'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-stop-closure-story-beside-the-facts-i1-i5
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8c4676de-b130-5990-a5cc-4408bc89778c
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>When the yard closed, the notice on the gate said so in one line. The headlines said the same. It sounds like a small thing. The word shipyard has a meaning in the retraining rules, and we read them.</p><p>Four hundred jobs went. The people who held them did very different work: welding, cooking, cleaning, guarding the gate.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'One word on a notice'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-stop-closure-story-beside-the-facts-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3149292c-3d0a-59e0-8d7f-5fafdee621d2
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The retraining money was open to people whose jobs the program counted as shipyard jobs. The welders were. The cooks, the cleaners and the guards worked at the yard, but their employers were other companies, and the program did not count them.</p><p>We spoke to people from both groups. They stood in the same line on the last day.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Who got help'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-stop-closure-story-beside-the-facts-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e6000397-5daf-5b88-9bbe-c0d6bf8e36d7
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A closure is a story about a company. Retraining is a story about people. When a headline names only the company, it hides the second story. We think readers deserve both.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Count the jobs first'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-stop-closure-story-beside-the-facts-i4
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bd2c4e7c-a074-5cf2-a161-d6be613ec6ba
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<blockquote><p>We stood in the same line on the last day. Only some of us got the notice.</p></blockquote><p>A former cook at the yard, at open hours</p>'
+              format: fw_basic
+          pb_content_title_tag:
+            -
+              value: div
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-pull-quote hx-sc-prose-simple-pull-quote'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ef92b538-9671-5cc1-937a-9ce0e0f6d9ed
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: "<p>Note: how we counted. Hugh Danvers sorted the 400 jobs by employer and by kind of work, using the yard's own list and what former workers told him. We read the retraining rules and checked each job against them.</p><p>Found a mistake?</p>"
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'See how we handle corrections.'
+              options: {  }
+              target_uuid: eeaeed3c-574f-5654-a45e-4fa744d84868
+              uri: 'internal:/about/corrections'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--inset hx-sc-intro-simple-inset'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 160cfc0c-156d-55a4-9056-54bb6eb86bdc
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>More from the desk</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All stories'
+              options: {  }
+              target_uuid: 14e327b1-0537-576e-bc5b-ce25e49db035
+              uri: 'internal:/stories'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f7ac0aef-387f-5ec8-b328-beda2207a6c6
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ec4ee358-ba4c-50ec-88b0-8870b5160afa
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: e18d4591-a867-5d5a-8351-2d8130239c1c
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_publication:publication-desk-transport-f057b6'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-stop-closure-more-from-the-desk-2-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 39c8abe3-7832-50b1-8376-29910c052be7
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3><a href="/stories/the-14-bus-and-the-garage">The 14 bus and the garage</a></h3><p>The last 14 leaves Mill End at 10:40 p.m. The late shift ends at 11.</p><p>August 12, 2027</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-stop-closure-more-from-the-desk-2-i1-i2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-stop-closure-more-from-the-desk-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 00b51a8b-ddb7-5cc8-b5b9-42d227e99028
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d445015f-53f7-509d-8016-5e8614b98eeb
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_publication:publication-owner-keys-275f75'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-stop-closure-more-from-the-desk-2-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: ab42210a-4e62-53a2-818f-e1204db3686c
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3><a href="/stories/who-owns-your-building">Who owns your building</a></h3><p>We traced 4,300 rental addresses to 61 owners.</p><p>August 4, 2027</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-stop-closure-more-from-the-desk-2-i2-i2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-stop-closure-more-from-the-desk-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d652436e-895d-5c18-aaa9-f410d7437f14
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 158a4245-c0ce-52a9-b8b4-efc78fe6dd51
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_publication:publication-desk-climate-af1646'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-stop-closure-more-from-the-desk-2-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 3b1383f7-6712-5ed5-9173-344c28a499d2
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3><a href="/stories/where-the-flood-money-landed">Where the flood money landed</a></h3><p>Federal money bought 214 flooded properties in Dovebank.</p><p>August 19, 2027</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-stop-closure-more-from-the-desk-2-i3-i2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-stop-closure-more-from-the-desk-2-i3
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--entries hx-sc-features-grid-entries'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__768
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 20
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 137da40e-b609-5aa6-a595-51391a58af36
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_publication:publication-form-morning-4d19f9'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9f683377-5918-5999-a482-aa74ec2c7dfc
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bf850995-a03c-5f36-8102-a31d6c8f5646
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>Nobody pays us to look away.</h2><p>APEX Publication takes no money from developers. The Eastgate investigation cost $61,000 to report, and members covered all of it. Their money pays for:</p><ul><li>Four months of asking for public records</li><li>Two reporters on one story for half a year</li><li>Briefings where members ask the questions</li></ul>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Join from $8 a month'
+                      options: {  }
+                      target_uuid: 244bcc6c-78e5-5864-afa5-aa9e9875366f
+                      uri: 'internal:/subscribe'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-stop-closure-email-2-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a3975aa9-3c14-5e1b-b470-a9c7dc885a48
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Everything Bellhaven needs to know, in your inbox by 6 a.m. on weekdays. Free, written by a person, and one click to leave.</p><ul><li>The main story, told in two minutes</li><li>Public meetings to attend that day</li><li>One public record worth reading</li><li>Corrections, if we made a mistake</li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'The Morning Cadd'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-stop-closure-email-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b748bf08-59d2-50c1-9383-413258b5a127
+                  bundle: webform_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_webform:
+                    -
+                      target_id: fw_email
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-stop-closure-email-2-i3
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--signup hx-sc-features-two-columns-signup'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+  apex_summary:
+    -
+      value: 'Four hundred jobs went. Almost none of them were shipyard jobs, and the difference decided who qualified for retraining money. The welders got it. The cooks, cleaners and guards who worked beside them did not.'
+  field_meta_tags:
+    -
+      value: '{"description":"Four hundred jobs went. Almost none were shipyard jobs, and that word decided who got retraining money. Count the jobs before you name the closure."}'

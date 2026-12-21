@@ -1,0 +1,54 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8a6144db-15b4-5883-92b2-e8ca39ec1109
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    51c5593b-c2f8-521e-a442-fac6df76435f: node
+    3f5e46b8-5de4-5b3e-b671-8ffe5d2587c1: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Do it yourself'
+  created:
+    -
+      value: 1796007600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-do-it-yourself-3
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_link:
+    -
+      title: 'Records request checklist'
+      options: {  }
+      target_uuid: 51c5593b-c2f8-521e-a442-fac6df76435f
+      uri: 'internal:/resources/records-request-checklist'
+  fw_row_list:
+    -
+      entity: 3f5e46b8-5de4-5b3e-b671-8ffe5d2587c1
+  fw_row_tab:
+    -
+      value: 'Do it yourself'
+  fw_row_text:
+    -
+      value: '<h3>Ask for a schedule</h3><p>Route schedules, ridership counts and study reports can be requested. You can ask a city office for them in writing. Our checklist covers the six steps, and a workshop in September goes through them.</p><p><a href="/resources/how-to-read-a-planning-agenda">How to read a planning agenda</a></p><p><a href="/events/records-request-workshop">Records request workshop</a></p><p><a href="/resources">Do what our reporters do</a></p>'
+      format: fw_basic

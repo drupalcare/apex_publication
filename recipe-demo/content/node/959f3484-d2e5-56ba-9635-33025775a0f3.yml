@@ -1,0 +1,682 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 959f3484-d2e5-56ba-9635-33025775a0f3
+  bundle: apex_event
+  default_langcode: en
+  depends:
+    c3a0acc7-899b-5fbc-8427-d6bc21ef2299: file
+    f056ebd1-ca54-5fed-b50c-7dd0ec22d339: node
+    4210e6d8-43ef-5658-af76-b940117c4734: node
+    c83e09cc-9325-5a4b-8328-045ecfa5e8c5: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Newsroom open hours'
+  created:
+    -
+      value: 1797816379
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-event
+  path:
+    -
+      alias: /events/newsroom-open-hours
+      langcode: en
+  apex_event_attendance_mode:
+    -
+      value: offline
+  apex_event_end:
+    -
+      value: '2027-08-26T23:00:00'
+  apex_event_start:
+    -
+      value: '2027-08-26T21:00:00'
+  apex_event_status:
+    -
+      value: scheduled
+  apex_event_type:
+    -
+      value: meeting
+  apex_featured_image:
+    -
+      alt: 'Drawing of two readers arriving at the newsroom: its door is open and reporters sit in the window'
+      title: ''
+      width: 1600
+      height: 1600
+      entity: c3a0acc7-899b-5fbc-8427-d6bc21ef2299
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 022ca8a7-8732-5944-adec-43f320ef5fdc
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Come in on a Thursday and sit down with a reporter. Thursday, August 26, 4 to 6 p.m., at 118 Harbor Row.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Newsroom open hours'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--lede hx-sc-intro-simple-lede'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2a35e041-3adc-547a-afb4-054c29ec8e41
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a73f4561-fdd4-5bf4-bb63-955e5a0ad0ea
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>Next date</strong><br>Thursday, August 26, 2027</p><p><strong>Time</strong><br>4 to 6 p.m.</p><p><strong>Place</strong><br>118 Harbor Row, Bellhaven</p><p><strong>Who</strong><br>Anyone</p><p><strong>Cost</strong><br>Free, no appointment</p><p><strong>Questions</strong><br><a href="tel:+15555550148">(555) 555-0148</a></p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'The facts'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-event-prose-event-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f4a6443f-b93b-5268-adb9-2435ce5fff25
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The newsroom opens its door to the public for two hours on Thursdays. There is no stage and no program to sit through. You tell the person at the desk what brought you, and they find the reporter who knows the most about it.</p><p>People bring lease renewals, hearing notices, photographs of water in the basement and questions that start with “why does.” The Clayfield tenant quoted in our rent story came in with a folder and a pencil.</p><p>Bring copies if you can, and keep your originals. If you would rather not be seen coming in, call first and ask about meeting somewhere else.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Contact the newsroom'
+                      options: {  }
+                      target_uuid: f056ebd1-ca54-5fed-b50c-7dd0ec22d339
+                      uri: 'internal:/contact'
+                  pb_content_title:
+                    -
+                      value: 'What it is'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-event-prose-event-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e13633cf-2c96-5b4a-8348-35ff466759b9
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_publication:publication-event-open-hours-2e81c7'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-event-prose-event-i3
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 147f3dc1-bd2e-58e3-adbc-37fb224ced6c
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Come for ten minutes or stay for all of it.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'How the visit goes'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f32f456d-2ce8-56f0-b9db-9d4dbe006931
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 26bc604b-0df9-5cd1-8ea8-25f86f2fdda4
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_publication:publication-events-evening-59d57e'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-event-steps-evening-2-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0e941ad6-1f6e-5294-ae21-c61b9b686dc9
+                  bundle: accordion_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_section:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 761e1bc8-8325-5797-9024-3d4b1e4d6fa0
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: ca368566-8474-5b3c-96a2-2a5f7f932031
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Someone from the newsroom is at the front desk. Give a first name, or no name at all, and say in a sentence what you want to talk about.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-article-event-steps-evening-2-i2-i1-i1
+                          pb_content_accordion_title:
+                            -
+                              value: '4 p.m. The door opens'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 524b5d0d-e60f-5a8e-9729-4c59180b15d1
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: f1bc607f-52b6-5810-bf02-79328b49728f
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>You get a table and a person who covers your subject. Ask what can be printed and what stays private before you begin. They will ask too.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-article-event-steps-evening-2-i2-i2-i1
+                          pb_content_accordion_title:
+                            -
+                              value: '4:15 to 5:30 p.m. Sit down with a reporter'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 86919c3b-6ed2-50e8-ac85-594f54db62bc
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 951dcbec-b834-5c60-8988-97d945ace599
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>The last thirty minutes are for everyone in the room. Pull up a chair and ask how a story was made, or why we have not written yours.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-article-event-steps-evening-2-i2-i3-i1
+                          pb_content_accordion_title:
+                            -
+                              value: '5:30 p.m. Questions from everyone'
+                  pb_display_accor_animated:
+                    -
+                      value: pb__animate_opacity
+                  pb_display_accor_indicator:
+                    -
+                      value: true
+                  pb_display_accor_open_first:
+                    -
+                      value: true
+                  pb_display_accor_show_expand:
+                    -
+                      value: true
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-article-event-steps-evening-2-i2 pb-sl-accordion pb-sl-accordion--timeline'
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-two-columns
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 41be08e7-37ef-5602-8b0e-ae1bcfc428f5
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--more hx-sc-links-link-more'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 06c1bf10-9172-550d-913f-190cc930de67
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'See all events'
+                      options: {  }
+                      target_uuid: 4210e6d8-43ef-5658-af76-b940117c4734
+                      uri: 'internal:/events'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-event-links-more-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 94e45f0f-1041-5752-be0e-3c80749fc955
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Get the newsletters'
+                      options: {  }
+                      target_uuid: c83e09cc-9325-5a4b-8328-045ecfa5e8c5
+                      uri: 'internal:/newsletters'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-event-links-more-i2
+  apex_summary:
+    -
+      value: 'Come in on a Thursday and sit down with a reporter. Thursday, August 26, 4 to 6 p.m., at 118 Harbor Row.'
+  field_meta_tags:
+    -
+      value: '{"description":"Sit down with a reporter at 118 Harbor Row, Bellhaven, on Thursday, August 26, 2027, 4 to 6 p.m. Free, no appointment."}'

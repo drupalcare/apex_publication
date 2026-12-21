@@ -1,0 +1,1116 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 10c376a9-0080-5151-a269-135bf90f2274
+  bundle: apex_article
+  default_langcode: en
+  depends:
+    809ab97b-82a4-5edf-8bda-54dec065c3f3: node
+    71dd0b94-ef3e-57c2-8780-05c8067d3529: taxonomy_term
+    5f0773fb-1b9e-5aa4-8054-e4620edffcd1: file
+    563e472c-4653-5e1f-8ea7-b577d8fa0211: node
+    ac5b795f-8136-59bd-93df-a68eb2aad862: node
+    51c5593b-c2f8-521e-a442-fac6df76435f: node
+    f4edab05-df2a-5687-b820-7f2eb533e109: node
+    959f3484-d2e5-56ba-9635-33025775a0f3: node
+    eeaeed3c-574f-5654-a45e-4fa744d84868: node
+    14e327b1-0537-576e-bc5b-ce25e49db035: node
+    244bcc6c-78e5-5864-afa5-aa9e9875366f: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Eviction court, from the back row'
+  created:
+    -
+      value: 1797816379
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-eviction-court-row
+  path:
+    -
+      alias: /stories/eviction-court-from-the-back-row
+      langcode: en
+  apex_article_reading_time:
+    -
+      value: 2
+  apex_author:
+    -
+      entity: 809ab97b-82a4-5edf-8bda-54dec065c3f3
+  apex_body:
+    -
+      value: "<p>We sat through one morning in the county's busiest courtroom. There were 38 cases. The average hearing took four minutes, and most tenants were gone before the next name was called.</p><h2>A list on a door</h2><p>The courtroom opens at nine. By ten past, every bench in the back is full. Outside the door a printed list gives the names of the people due that morning. It runs to two pages, and nobody in the hallway seems to know whether they are early or late.</p><p>We counted 38 cases. We kept a watch and wrote down when each one started and ended.</p><h2>Four minutes</h2><p>The average hearing took four minutes. Some took one. The judge read a name, the people at the front table answered, and the next name was read. Many tenants stood up only once.</p><p>We cannot see what happened before a person walked in or after they left. Most tenants were gone before the next name was called, and we did not follow them out. We can only say what the room looked like.</p><h2>What we could not see</h2><p>Public court files tell more than a morning can. We have asked for the ones that match this day, and we will publish what we learn. If you were in that room, we would like to hear from you.</p><p>I did not know I could speak. The list on the door did not say.</p><p>Note: how we counted. Callum Rees timed each hearing with a watch and wrote down the start and the end. We counted 38 cases on one morning, so the four-minute average describes that morning, not every court day.</p>"
+      format: fw_basic
+  apex_category:
+    -
+      entity: 71dd0b94-ef3e-57c2-8780-05c8067d3529
+  apex_featured_image:
+    -
+      alt: 'Drawing: a courtroom seen over the heads of people in the back row'
+      title: ''
+      width: 1600
+      height: 800
+      entity: 5f0773fb-1b9e-5aa4-8054-e4620edffcd1
+  apex_published_date:
+    -
+      value: '2027-07-27T17:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7bd82a0f-5ea8-5142-9f1b-e15feee1fde8
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: "<p>We sat through one morning in the county's busiest courtroom. There were 38 cases. The average hearing took four minutes, and most tenants were gone before the next name was called.</p><p>By Callum Rees</p><p>July 27, 2027</p><p>Reported from the county courthouse over one morning.</p>"
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Courts desk'
+              options: {  }
+              target_uuid: 563e472c-4653-5e1f-8ea7-b577d8fa0211
+              uri: 'internal:/sections/courts'
+          pb_content_title:
+            -
+              value: 'Eviction court, from the back row'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 4b566e5d-fd00-579e-9cad-d6af67ce715d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>A courtroom, seen from where we sat. Illustration, not a floor plan.</p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d40a41a4-aeaf-5935-92fb-3635822bd69a
+          bundle: image_wide_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image_wide:
+            -
+              value: 'apex_publication:publication-desk-courts-acad88'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-image pb-sl-image--wide hx-sc-gallery-image-wide'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 674424e7-54b9-522e-a9e2-5a755786036d
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bf2beeb3-d858-5fbf-8ae2-3b34d912ecc9
+                  bundle: link_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_title:
+                    -
+                      value: 'The numbers'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-eviction-court-row-story-beside-the-facts-i1
+                  pb_link_section_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 55d26a83-b57d-5a7b-ab7f-d2b9796bff1a
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: '38 cases'
+                          pb_content_link_section_url:
+                            -
+                              title: 'One morning, one courtroom'
+                              options: {  }
+                              target_uuid: 563e472c-4653-5e1f-8ea7-b577d8fa0211
+                              uri: 'internal:/sections/courts'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-eviction-court-row-story-beside-the-facts-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 3eaf7a9d-0df9-5d96-8590-eaebca09d97f
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: '4 minutes'
+                          pb_content_link_section_url:
+                            -
+                              title: 'The average hearing'
+                              options: {  }
+                              target_uuid: ac5b795f-8136-59bd-93df-a68eb2aad862
+                              uri: 'internal:/resources/how-to-sit-in-on-eviction-court'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-eviction-court-row-story-beside-the-facts-i1-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: ff509797-c2f4-5c61-aab9-1c9e7145b03a
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: '6 steps'
+                          pb_content_link_section_url:
+                            -
+                              title: 'Ask for the court file yourself'
+                              options: {  }
+                              target_uuid: 51c5593b-c2f8-521e-a442-fac6df76435f
+                              uri: 'internal:/resources/records-request-checklist'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-eviction-court-row-story-beside-the-facts-i1-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 540ca346-c160-58f4-a32c-cb339f392a55
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: Housing
+                          pb_content_link_section_url:
+                            -
+                              title: 'Where evictions begin'
+                              options: {  }
+                              target_uuid: f4edab05-df2a-5687-b820-7f2eb533e109
+                              uri: 'internal:/sections/housing'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-eviction-court-row-story-beside-the-facts-i1-i4
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 704b9a77-4270-5df9-9648-8dc7b003e1e7
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: Thursdays
+                          pb_content_link_section_url:
+                            -
+                              title: 'Tell us what you saw, 4 to 6 p.m.'
+                              options: {  }
+                              target_uuid: 959f3484-d2e5-56ba-9635-33025775a0f3
+                              uri: 'internal:/events/newsroom-open-hours'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-eviction-court-row-story-beside-the-facts-i1-i5
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c45c8de3-369b-543f-a913-3dfc0e79a94a
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The courtroom opens at nine. By ten past, every bench in the back is full. Outside the door a printed list gives the names of the people due that morning. It runs to two pages, and nobody in the hallway seems to know whether they are early or late.</p><p>We counted 38 cases. We kept a watch and wrote down when each one started and ended.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'A list on a door'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-eviction-court-row-story-beside-the-facts-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1907b570-9ffd-5418-b198-05e69fe3d246
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The average hearing took four minutes. Some took one. The judge read a name, the people at the front table answered, and the next name was read. Many tenants stood up only once.</p><p>We cannot see what happened before a person walked in or after they left. Most tenants were gone before the next name was called, and we did not follow them out. We can only say what the room looked like.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Four minutes'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-eviction-court-row-story-beside-the-facts-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 776076d7-c05e-56d4-85a3-9f69a93f9918
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Public court files tell more than a morning can. We have asked for the ones that match this day, and we will publish what we learn. If you were in that room, we would like to hear from you.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'What we could not see'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-eviction-court-row-story-beside-the-facts-i4
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f85e6fe0-1c02-5eb3-adcd-65a1267c1044
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<blockquote><p>I did not know I could speak. The list on the door did not say.</p></blockquote><p>A tenant, outside the courtroom</p>'
+              format: fw_basic
+          pb_content_title_tag:
+            -
+              value: div
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-pull-quote hx-sc-prose-simple-pull-quote'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 699f623a-ba8d-5ebf-9f71-ab81eadcbb02
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Note: how we counted. Callum Rees timed each hearing with a watch and wrote down the start and the end. We counted 38 cases on one morning, so the four-minute average describes that morning, not every court day.</p><p>Found a mistake?</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'See how we handle corrections.'
+              options: {  }
+              target_uuid: eeaeed3c-574f-5654-a45e-4fa744d84868
+              uri: 'internal:/about/corrections'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--inset hx-sc-intro-simple-inset'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 47320d11-7e84-573d-aa67-7a19d9e241e5
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>More from the desk</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All stories'
+              options: {  }
+              target_uuid: 14e327b1-0537-576e-bc5b-ce25e49db035
+              uri: 'internal:/stories'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7315b478-9e74-5469-ae48-256d3e527eab
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2147bb69-9290-5080-92aa-1cee14d3d206
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 83831528-8a55-55db-bb02-93a3bbe140cd
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_publication:publication-owner-keys-275f75'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-eviction-court-row-more-from-the-desk-2-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 873c07b3-a81e-509a-87bf-586c0ee964d9
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3><a href="/stories/who-owns-your-building">Who owns your building</a></h3><p>We traced 4,300 rental addresses to 61 owners. Look up yours.</p><p>August 4, 2027</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-eviction-court-row-more-from-the-desk-2-i1-i2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-eviction-court-row-more-from-the-desk-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b01d3977-971a-57d4-a8fd-fc60114f6eb7
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8bef3a6a-670d-5757-b0b4-d27418d58911
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_publication:publication-rent-report-521bc9'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-eviction-court-row-more-from-the-desk-2-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f7cf11b6-2007-5cac-a8ff-0783560e3cc5
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3><a href="/stories/the-rent-numbers-the-city-stopped-publishing">The rent numbers the city stopped publishing</a></h3><p>We rebuilt Clayfield''s missing report from 900 listings.</p><p>August 23, 2027</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-eviction-court-row-more-from-the-desk-2-i2-i2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-eviction-court-row-more-from-the-desk-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9eb0a0d6-137b-51a2-b26a-37878590cb67
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: fde69b31-9993-5027-992e-7b4ab0807273
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_publication:publication-courts-docket-402763'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-eviction-court-row-more-from-the-desk-2-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: b660a969-4844-5d0b-8c01-ec9150e68af6
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3><a href="/resources/how-to-sit-in-on-eviction-court">How to sit in on eviction court</a></h3><p>What to bring, where to sit and what to write down.</p><p>Guide</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-eviction-court-row-more-from-the-desk-2-i3-i2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-eviction-court-row-more-from-the-desk-2-i3
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--entries hx-sc-features-grid-entries'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__768
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 20
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a7918521-60e2-52dc-bde7-4e2cca262c0a
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_publication:publication-form-morning-4d19f9'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 69dd3a00-1ba2-5234-ba22-f8bebbe6e0a5
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a0ec43e4-ef9b-59ec-8ccb-8d0316794953
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>Nobody pays us to look away.</h2><p>APEX Publication takes no money from developers. The Eastgate investigation cost $61,000 to report, and members covered all of it. Their money pays for:</p><ul><li>Four months of asking for public records</li><li>Two reporters on one story for half a year</li><li>Briefings where members ask the questions</li></ul>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Join from $8 a month'
+                      options: {  }
+                      target_uuid: 244bcc6c-78e5-5864-afa5-aa9e9875366f
+                      uri: 'internal:/subscribe'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-eviction-court-row-email-2-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ebdb6639-604e-5460-b852-87a4bc3497be
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Everything Bellhaven needs to know, in your inbox by 6 a.m. on weekdays. Free, written by a person, and one click to leave.</p><ul><li>The main story, told in two minutes</li><li>Public meetings to attend that day</li><li>One public record worth reading</li><li>Corrections, if we made a mistake</li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'The Morning Cadd'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-eviction-court-row-email-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9698a0aa-e2ec-5885-8a06-90227f9cf00c
+                  bundle: webform_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_webform:
+                    -
+                      target_id: fw_email
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-eviction-court-row-email-2-i3
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--signup hx-sc-features-two-columns-signup'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+  apex_summary:
+    -
+      value: "We sat through one morning in the county's busiest courtroom. There were 38 cases. The average hearing took four minutes, and most tenants were gone before the next name was called."
+  field_meta_tags:
+    -
+      value: '{"description":"One morning in the county\u0027s busiest courtroom: 38 eviction cases, about four minutes each. What we saw from the back row, and what we could not."}'

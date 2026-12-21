@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 8492021a-2f00-5ced-acb5-1addfc857a5e
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: publication-library-table-art.png
+  uri:
+    -
+      value: 'public://hatchout/publication-library-table-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 13949
+  status:
+    -
+      value: true

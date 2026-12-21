@@ -1,0 +1,21 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.fw_row_text
+    - node.type.fw_list_row
+  module:
+    - text
+id: node.fw_list_row.fw_row_text
+field_name: fw_row_text
+entity_type: node
+bundle: fw_list_row
+label: Text
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

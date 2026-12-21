@@ -1,0 +1,60 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c5d48773-a3af-59ee-bbe6-e5d2dc7942d9
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    9245f6e2-d932-58b1-99d7-6850fe1bee4c: node
+    b93f294d-984b-5293-a20d-ec935465025d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Read a planning agenda'
+  created:
+    -
+      value: 1796101200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-read-a-planning-agenda
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Read a planning agenda'
+      options: {  }
+      target_uuid: 9245f6e2-d932-58b1-99d7-6850fe1bee4c
+      uri: 'internal:/events/read-a-planning-agenda'
+  fw_row_figure:
+    -
+      value: '23'
+  fw_row_kicker:
+    -
+      value: Workshop
+  fw_row_label:
+    -
+      value: 'Sep 2027'
+  fw_row_list:
+    -
+      entity: b93f294d-984b-5293-a20d-ec935465025d
+  fw_row_text:
+    -
+      value: '<p>Clayfield Library, room B, 6 to 8 p.m. We mark up a real one together.</p>'
+      format: fw_basic

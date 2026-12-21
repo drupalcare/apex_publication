@@ -1,0 +1,73 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - apex_block
+    - system
+  theme:
+    - apex_publication
+third_party_settings:
+  apex_block:
+    block__classes: hx-sc-page-title
+id: apex_publication_page_title
+theme: apex_publication
+region: title
+weight: 0
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: |-
+      <front>
+      /about
+      /about-this-design
+      /about/corrections
+      /about/ethics-and-standards
+      /about/staff
+      /about/staff/callum-rees
+      /about/staff/devin-cho
+      /about/staff/marta-oyelaran
+      /contact
+      /events
+      /events/member-briefing-eastgate-audit
+      /events/newsroom-open-hours
+      /events/read-a-planning-agenda
+      /events/records-request-workshop
+      /faq
+      /newsletters
+      /not-found
+      /podcasts
+      /podcasts/bellhaven-daily
+      /podcasts/the-room-where-the-vote-changed
+      /podcasts/two-rivers-mill-end-food-issue
+      /resources
+      /resources/how-to-read-a-planning-agenda
+      /resources/how-to-sit-in-on-eviction-court
+      /resources/records-request-checklist
+      /search
+      /sections
+      /sections/business-and-labor
+      /sections/climate
+      /sections/courts
+      /sections/housing
+      /sections/the-eastgate-files
+      /sections/the-eastgate-files/the-41-times-staff-said-no-and-lost
+      /sections/the-eastgate-files/the-developer-who-owns-half-of-eastgate
+      /sections/the-eastgate-files/what-an-audit-can-and-cannot-find
+      /sections/transport
+      /sitemap
+      /stories/eviction-court-from-the-back-row
+      /stories/stop-calling-it-a-shipyard-closure
+      /stories/the-14-bus-and-the-garage
+      /stories/the-rent-numbers-the-city-stopped-publishing
+      /stories/where-the-flood-money-landed
+      /stories/who-owns-your-building
+      /subscribe
+      /user/login

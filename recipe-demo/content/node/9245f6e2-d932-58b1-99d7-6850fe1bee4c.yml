@@ -1,0 +1,682 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 9245f6e2-d932-58b1-99d7-6850fe1bee4c
+  bundle: apex_event
+  default_langcode: en
+  depends:
+    8492021a-2f00-5ced-acb5-1addfc857a5e: file
+    f056ebd1-ca54-5fed-b50c-7dd0ec22d339: node
+    4210e6d8-43ef-5658-af76-b940117c4734: node
+    23b3d76f-21ef-5f27-babf-2a0f102c5482: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Read a planning agenda'
+  created:
+    -
+      value: 1797816379
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-read-a-agenda
+  path:
+    -
+      alias: /events/read-a-planning-agenda
+      langcode: en
+  apex_event_attendance_mode:
+    -
+      value: offline
+  apex_event_end:
+    -
+      value: '2027-09-24T01:00:00'
+  apex_event_start:
+    -
+      value: '2027-09-23T23:00:00'
+  apex_event_status:
+    -
+      value: scheduled
+  apex_event_type:
+    -
+      value: workshop
+  apex_featured_image:
+    -
+      alt: 'Drawing of three readers at a library table, marking up the pages of a planning agenda'
+      title: ''
+      width: 1600
+      height: 1067
+      entity: 8492021a-2f00-5ced-acb5-1addfc857a5e
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1570d8eb-ac38-591e-a083-ccc87967626b
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Two hours at Clayfield Library with a real agenda and a pencil. We mark up the line that changes your street.</p><p>Workshop</p><p>Thursday, September 23, 2027, Clayfield Library, room B</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Read a planning agenda'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--lede hx-sc-intro-simple-lede'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: cce13523-a71c-5e93-a1f8-4bc692846e45
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: caa6938d-f80c-5101-a0cc-fa7192c3cfab
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>Next date</h2><p>Thursday, September 23, 2027</p><h2>Time</h2><p>6 to 8 p.m.</p><h2>Place</h2><p>Clayfield Library, room B</p><h2>Who</h2><p>Anyone</p><h2>Cost</h2><p>Free</p><h2>Questions</h2><p><a href="tel:+15555550148">(555) 555-0148</a> </p><p>Add to calendar</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'The facts'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-read-a-agenda-facts-beside-description-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c2c97682-6d86-510b-8f6c-e10976860dbc
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A planning agenda is public and often dull, and it is where most of what changes your street first appears. We show you where to look, which attachments matter, and how to tell what the staff advised.</p><p>Devin Cho leads the evening with a real agenda. You mark it up in pencil as we go, then pick the one meeting you would attend.</p><p>Nobody needs to have done it before. Bring a street you care about.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Contact the newsroom'
+                      options: {  }
+                      target_uuid: f056ebd1-ca54-5fed-b50c-7dd0ec22d339
+                      uri: 'internal:/contact'
+                  pb_content_title:
+                    -
+                      value: 'What it is'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-read-a-agenda-facts-beside-description-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 31b5a172-5c62-54b9-808c-efcb41717cb1
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_publication:publication-library-table-c183c0'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-read-a-agenda-facts-beside-description-i3
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 15ae2bf5-6919-5f6b-ae92-e9f5ccd70e6b
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Two hours, in three parts.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'How the evening goes'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e669f392-14e4-54df-9f89-adfece252bb2
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: cacdef48-e206-5c5b-84fd-9a2e639941d3
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_publication:publication-reported-records-c7ad7d'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-read-a-agenda-evening-plan-2-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d0f1dcd1-2f17-5702-95f5-269e05bfc442
+                  bundle: accordion_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_section:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 94e9b75d-c47c-59c6-a96b-1e6207dc7c0a
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 2aa1d673-d5e8-5f79-ad05-1646f35593fd
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>We find the lines on a real agenda that mention a street you know, and mark them.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-read-a-agenda-evening-plan-2-i2-i1-i1
+                          pb_content_accordion_title:
+                            -
+                              value: '6 p.m. Find your street'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 9830976b-aff9-5be6-aaae-db74ee998aa6
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 65ddebb1-a78c-52f7-85eb-1790e89d1cec
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>We open the attachments, read what staff advised, and note where the council may differ.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-read-a-agenda-evening-plan-2-i2-i2-i1
+                          pb_content_accordion_title:
+                            -
+                              value: '6:30 p.m. Read the staff advice'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: aedca5ef-f7ae-53bf-b176-0662f59dbc20
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 01e421d8-95f7-581a-ad60-0b8e672e20c6
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>You pick the night to turn up, and write down the one question you would ask.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-read-a-agenda-evening-plan-2-i2-i3-i1
+                          pb_content_accordion_title:
+                            -
+                              value: '7:15 p.m. Plan to attend'
+                  pb_display_accor_animated:
+                    -
+                      value: pb__animate_opacity
+                  pb_display_accor_indicator:
+                    -
+                      value: true
+                  pb_display_accor_open_first:
+                    -
+                      value: true
+                  pb_display_accor_show_expand:
+                    -
+                      value: true
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-page-read-a-agenda-evening-plan-2-i2 pb-sl-accordion pb-sl-accordion--timeline'
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-two-columns
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 47222e24-a10e-5fbf-b980-3a7a66757f95
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--more hx-sc-links-link-more'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5d9101dc-649d-5c53-8ea8-5a229e9a8bc7
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'See all events'
+                      options: {  }
+                      target_uuid: 4210e6d8-43ef-5658-af76-b940117c4734
+                      uri: 'internal:/events'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-read-a-agenda-other-dates-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 67ce5644-1541-518e-93a9-3a78a093b2b0
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Read the guide first'
+                      options: {  }
+                      target_uuid: 23b3d76f-21ef-5f27-babf-2a0f102c5482
+                      uri: 'internal:/resources/how-to-read-a-planning-agenda'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-read-a-agenda-other-dates-i2
+  apex_summary:
+    -
+      value: 'Two hours at Clayfield Library with a real agenda and a pencil. We mark up the line that changes your street.'
+  field_meta_tags:
+    -
+      value: '{"description":"A free evening at Clayfield Library on Thursday, September 23, 6 to 8 p.m. We mark up a real planning agenda together. No experience needed."}'

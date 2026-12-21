@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.fw_row_facet
+    - node.type.fw_list_row
+  module:
+    - options
+id: node.fw_list_row.fw_row_facet
+field_name: fw_row_facet
+entity_type: node
+bundle: fw_list_row
+label: 'Filter choices'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - apex_width
+id: apex_node_width.token
+label: Token
+description: null
+targetEntityType: apex_node_width
+cache: true

@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 2527c32b-920d-57a9-8c36-d2352dc454c9
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: publication-person-cho-art.png
+  uri:
+    -
+      value: 'public://hatchout/publication-person-cho-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 13179
+  status:
+    -
+      value: true

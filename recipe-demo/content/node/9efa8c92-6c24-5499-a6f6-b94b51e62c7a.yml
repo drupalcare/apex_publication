@@ -1,0 +1,54 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 9efa8c92-6c24-5499-a6f6-b94b51e62c7a
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    4fedb2d3-92fb-5e4b-9087-060bfd5c2c53: node
+    94dc13c1-5817-54f2-8f7a-186bc7a268f3: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'How we work'
+  created:
+    -
+      value: 1796014800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-how-we-work-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_link:
+    -
+      title: 'Ethics and editorial standards'
+      options: {  }
+      target_uuid: 4fedb2d3-92fb-5e4b-9087-060bfd5c2c53
+      uri: 'internal:/about/ethics-and-standards'
+  fw_row_list:
+    -
+      entity: 94dc13c1-5817-54f2-8f7a-186bc7a268f3
+  fw_row_tab:
+    -
+      value: 'How we work'
+  fw_row_text:
+    -
+      value: '<h3>We say what we saw</h3><p>We write down what happened in the room and say what we could not see. The story says when a name is left out.</p><p><a href="/about/corrections">Corrections and clarifications</a></p><p><a href="/subscribe">What members pay for</a></p><p><a href="/faq">Questions readers ask</a></p>'
+      format: fw_basic

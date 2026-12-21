@@ -1,0 +1,28 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.fw_row_list
+    - node.type.fw_list_row
+    - taxonomy.vocabulary.fw_lists
+id: node.fw_list_row.fw_row_list
+field_name: fw_row_list
+entity_type: node
+bundle: fw_list_row
+label: List
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      fw_lists: fw_lists
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

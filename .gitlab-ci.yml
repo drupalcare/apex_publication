@@ -26,6 +26,10 @@ include:
       - '/includes/include.drupalci.workflows.yml'
 
 variables:
+  # recipe/config holds configuration exported from the installed modules
+  # (Drupal core, Webform, Search API, Simple XML Sitemap, Paragraphs
+  # Bundles); its words belong to those modules. recipe-demo stays checked.
+  _CSPELL_IGNORE_PATHS: 'recipe/config/**'
   OPT_IN_TEST_PREVIOUS_MINOR: 1
   _AUTORUN_PREVIOUS_MINOR: 'all'
   OPT_IN_TEST_NEXT_MINOR: 1

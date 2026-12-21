@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 8e5e6849-611a-5e72-ba5d-f67d36f74654
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: publication-part-planner-art.png
+  uri:
+    -
+      value: 'public://hatchout/publication-part-planner-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 38892
+  status:
+    -
+      value: true

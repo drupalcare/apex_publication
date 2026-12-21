@@ -1,0 +1,54 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 854d2821-ff76-50d1-93ed-58a597701245
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    4fedb2d3-92fb-5e4b-9087-060bfd5c2c53: node
+    3f5e46b8-5de4-5b3e-b671-8ffe5d2587c1: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'How we work'
+  created:
+    -
+      value: 1796004000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-how-we-work-3
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_link:
+    -
+      title: 'Ethics and editorial standards'
+      options: {  }
+      target_uuid: 4fedb2d3-92fb-5e4b-9087-060bfd5c2c53
+      uri: 'internal:/about/ethics-and-standards'
+  fw_row_list:
+    -
+      entity: 3f5e46b8-5de4-5b3e-b671-8ffe5d2587c1
+  fw_row_tab:
+    -
+      value: 'How we work'
+  fw_row_text:
+    -
+      value: '<h3>We ride it first</h3><p>For the 14, a reporter rode the route at the hour in question and wrote down the time. We sign every story and fix mistakes in the place they were made.</p><p><a href="/about/corrections">Corrections and clarifications</a></p><p><a href="/about/staff">Staff and masthead</a></p><p><a href="/subscribe">What members pay for</a></p>'
+      format: fw_basic

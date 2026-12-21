@@ -1,0 +1,28 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:7c1bf7fb-ce52-51cb-aad5-b7215bdf693e'
+  module:
+    - apex_block
+    - block_content
+  theme:
+    - apex_publication
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-footer-block-block-socialicons-text
+id: apex_publication_socialicons_text
+theme: apex_publication
+region: footer_third
+weight: 1
+provider: null
+plugin: 'block_content:7c1bf7fb-ce52-51cb-aad5-b7215bdf693e'
+settings:
+  id: 'block_content:7c1bf7fb-ce52-51cb-aad5-b7215bdf693e'
+  label: 'Follow along: text'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility: {  }

@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies: {  }
+name: 'List row'
+type: fw_list_row
+description: 'One row of a list, shown only by that list.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

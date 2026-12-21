@@ -1,0 +1,1110 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d924e381-a977-5d05-8ad0-22d42c47b970
+  bundle: apex_article
+  default_langcode: en
+  depends:
+    40c535c4-53fe-5433-b685-ea8b6765ea14: taxonomy_term
+    8e5e6849-611a-5e72-ba5d-f67d36f74654: file
+    c2692173-75f1-5a40-b1cd-518f66ceb0b5: node
+    ae75b7df-a8da-5c28-bebb-a0ea3d2813c1: node
+    dc091f38-14e1-5641-bafc-c9bfdbe8b806: node
+    51c5593b-c2f8-521e-a442-fac6df76435f: node
+    eeaeed3c-574f-5654-a45e-4fa744d84868: node
+    244bcc6c-78e5-5864-afa5-aa9e9875366f: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The 41 times staff said no and lost'
+  created:
+    -
+      value: 1797816379
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-the-41-times-lost
+  path:
+    -
+      alias: /sections/the-eastgate-files/the-41-times-staff-said-no-and-lost
+      langcode: en
+  apex_article_reading_time:
+    -
+      value: 2
+  apex_body:
+    -
+      value: "<p>City planners advised against one firm 41 times. The council overruled them every time. This is part 4 of 8 in The Eastgate Files.</p><h2>What a staff memo is</h2><p>Before a rezoning reaches the council, a city planner writes a short memo. It says whether staff recommend approval, and why. The council does not have to agree. The memo is a public record.</p><p>In the 1,412 pages the city released, we found every memo that mentioned the firm.</p><h2>Forty-one times</h2><p>Planning staff advised against the firm's request 41 times. On each of those 41 nights the council voted the other way. We checked the minutes of every one.</p><p>The council's reasons are on the record, too. We read all 41, and the minutes show the vote each time.</p><h2>What it does not show</h2><p>A council may disagree with its staff, and sometimes it should. Staff advice is not the law. What we can say is that the disagreement ran in one direction, every time, for one firm. We do not say why, and the series does not claim to know.</p><p>The council did not discover a problem. It was handed one, 41 times.</p><p>Note: how we counted. We matched each staff memo to the minutes of the hearing where it was read. Two people recorded the staff advice and the council's vote for every one of the 340 requests, apart, and compared them.</p>"
+      format: fw_basic
+  apex_category:
+    -
+      entity: 40c535c4-53fe-5433-b685-ea8b6765ea14
+  apex_featured_image:
+    -
+      alt: "Drawing for part 4 of the series: the city planner's memos"
+      title: ''
+      width: 1600
+      height: 1760
+      entity: 8e5e6849-611a-5e72-ba5d-f67d36f74654
+  apex_published_date:
+    -
+      value: '2027-08-09T17:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 36ac8c33-5421-53f3-b3db-bb678c16ed4e
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>City planners advised against one firm 41 times. The council overruled them every time. This is part 4 of 8 in The Eastgate Files.</p><p>By Marta Oyelaran and Devin Cho</p><p>August 9, 2027</p><p>Six months of reporting. Edited by Arun Pellow.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'The Eastgate Files, part 4'
+              options: {  }
+              target_uuid: c2692173-75f1-5a40-b1cd-518f66ceb0b5
+              uri: 'internal:/sections/the-eastgate-files'
+          pb_content_title:
+            -
+              value: 'The 41 times staff said no and lost'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fb492ead-8427-5e19-87d5-16d2c6eb4bad
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Part 4 of the series. Illustration, not a scan of a memo.</p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b1e9691a-960f-524e-8bec-2646ef5dfcbc
+          bundle: image_wide_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image_wide:
+            -
+              value: 'apex_publication:publication-part-planner-4b8b29'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-image pb-sl-image--wide hx-sc-gallery-image-wide'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fef331a4-0c29-5576-a566-91bca6dd2673
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9fbcdd4d-3666-5a64-803b-d89476fdb54d
+                  bundle: link_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_title:
+                    -
+                      value: 'The numbers'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-the-41-times-lost-story-beside-the-facts-i1
+                  pb_link_section_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 833f3e55-833d-5897-bd6e-dfe525f975cc
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: '41 times'
+                          pb_content_link_section_url:
+                            -
+                              title: 'Staff advised against the firm'
+                              options: {  }
+                              target_uuid: c2692173-75f1-5a40-b1cd-518f66ceb0b5
+                              uri: 'internal:/sections/the-eastgate-files'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-the-41-times-lost-story-beside-the-facts-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 27b9299e-4884-52e9-8093-67ba09f4bc91
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: '41 times'
+                          pb_content_link_section_url:
+                            -
+                              title: 'The council overruled them'
+                              options: {  }
+                              target_uuid: c2692173-75f1-5a40-b1cd-518f66ceb0b5
+                              uri: 'internal:/sections/the-eastgate-files'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-the-41-times-lost-story-beside-the-facts-i1-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2aa50e43-7ded-5cd5-8787-42653130d8a8
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: 'Part 1'
+                          pb_content_link_section_url:
+                            -
+                              title: 'The developer who owns half of Eastgate'
+                              options: {  }
+                              target_uuid: ae75b7df-a8da-5c28-bebb-a0ea3d2813c1
+                              uri: 'internal:/sections/the-eastgate-files/the-developer-who-owns-half-of-eastgate'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-the-41-times-lost-story-beside-the-facts-i1-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 0f167833-8a95-5e2a-a766-ea2d5de10207
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: 'Part 8'
+                          pb_content_link_section_url:
+                            -
+                              title: 'What an audit can and cannot find'
+                              options: {  }
+                              target_uuid: dc091f38-14e1-5641-bafc-c9bfdbe8b806
+                              uri: 'internal:/sections/the-eastgate-files/what-an-audit-can-and-cannot-find'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-the-41-times-lost-story-beside-the-facts-i1-i4
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 0dce6616-7930-5f55-bd84-0c29a92991c7
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: '6 steps'
+                          pb_content_link_section_url:
+                            -
+                              title: 'Ask for memos yourself'
+                              options: {  }
+                              target_uuid: 51c5593b-c2f8-521e-a442-fac6df76435f
+                              uri: 'internal:/resources/records-request-checklist'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-the-41-times-lost-story-beside-the-facts-i1-i5
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d89e5bce-c38d-5281-89ce-5450485b413a
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Before a rezoning reaches the council, a city planner writes a short memo. It says whether staff recommend approval, and why. The council does not have to agree. The memo is a public record.</p><p>In the 1,412 pages the city released, we found every memo that mentioned the firm.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'What a staff memo is'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-the-41-times-lost-story-beside-the-facts-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a0b39ce5-5396-5fbe-98a7-0575c58f950f
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: "<p>Planning staff advised against the firm's request 41 times. On each of those 41 nights the council voted the other way. We checked the minutes of every one.</p><p>The council's reasons are on the record, too. We read all 41, and the minutes show the vote each time.</p>"
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Forty-one times'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-the-41-times-lost-story-beside-the-facts-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3418126f-68ff-5e97-8d58-ecf1b9f6da8b
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A council may disagree with its staff, and sometimes it should. Staff advice is not the law. What we can say is that the disagreement ran in one direction, every time, for one firm. We do not say why, and the series does not claim to know.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'What it does not show'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-the-41-times-lost-story-beside-the-facts-i4
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2d6c83e5-ceaa-53ff-8e7b-49e955b98ad1
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<blockquote><p>The council did not discover a problem. It was handed one, 41 times.</p></blockquote><p>Gideon Marsh, columnist</p>'
+              format: fw_basic
+          pb_content_title_tag:
+            -
+              value: div
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-pull-quote hx-sc-prose-simple-pull-quote'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 952ac854-85e6-5ee7-ac83-2c698b2be67d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: "<p>Note: how we counted. We matched each staff memo to the minutes of the hearing where it was read. Two people recorded the staff advice and the council's vote for every one of the 340 requests, apart, and compared them.</p><p>Found a mistake?</p>"
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'See how we handle corrections.'
+              options: {  }
+              target_uuid: eeaeed3c-574f-5654-a45e-4fa744d84868
+              uri: 'internal:/about/corrections'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--inset hx-sc-intro-simple-inset'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: efe93ebf-ed8b-5e2a-9e70-e70a4a9810cf
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>More from The Eastgate Files</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'The Eastgate Files'
+              options: {  }
+              target_uuid: c2692173-75f1-5a40-b1cd-518f66ceb0b5
+              uri: 'internal:/sections/the-eastgate-files'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b28085a7-86f4-5da6-a7b9-5cc4aaf1ea42
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: aca31cce-b65b-53db-83d0-04708521260b
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 777df658-2e1f-54a5-b76c-baffa1bc959a
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_publication:publication-eastgate-owned-e8c839'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-the-41-times-lost-more-from-the-desk-2-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: abaed047-cc24-5c9f-aaf9-26628ccca05d
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3><a href="/sections/the-eastgate-files/the-developer-who-owns-half-of-eastgate">The developer who owns half of Eastgate</a></h3><p>How one family firm came to own every second building.</p><p>August 2, 2027</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-the-41-times-lost-more-from-the-desk-2-i1-i2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-the-41-times-lost-more-from-the-desk-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a13ba7d2-d1d4-5da4-a4a4-281348c60e21
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 43ceb178-c712-527b-aa9c-f0da79f7cd0d
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_publication:publication-part-audit-0526fd'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-the-41-times-lost-more-from-the-desk-2-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d5cfb71f-bf2f-50a0-adff-3f89b1b9e4ff
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3><a href="/sections/the-eastgate-files/what-an-audit-can-and-cannot-find">What an audit can and cannot find</a></h3><p>The outside audit starts this fall.</p><p>August 23, 2027</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-the-41-times-lost-more-from-the-desk-2-i2-i2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-the-41-times-lost-more-from-the-desk-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7064324e-d674-5ed0-ab7b-5110abdb198d
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: cd8a174d-928f-5866-a31e-0dadc6275320
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_publication:publication-listen-room-d53d09'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-the-41-times-lost-more-from-the-desk-2-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: eaeea2c8-2b06-5f5b-a8b0-370a02e305cb
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3><a href="/podcasts/the-room-where-the-vote-changed">The Room Where the Vote Changed</a></h3><p>Nine members, one long evening, and the hour when the count moved.</p><p>August 19, 2027</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-the-41-times-lost-more-from-the-desk-2-i3-i2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-the-41-times-lost-more-from-the-desk-2-i3
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--entries hx-sc-features-grid-entries'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__768
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 20
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 4feac11f-b829-5a0e-84c7-9e9f88c329b6
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_publication:publication-form-morning-4d19f9'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b6b938e8-20ab-527a-a40d-b7dd55dcac70
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 39a64f7e-4ed1-5829-abe8-eac1f9f640e4
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>Nobody pays us to look away.</h2><p>APEX Publication takes no money from developers. The Eastgate investigation cost $61,000 to report, and members covered all of it. Their money pays for:</p><ul><li>Four months of asking for public records</li><li>Two reporters on one story for half a year</li><li>Briefings where members ask the questions</li></ul>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Join from $8 a month'
+                      options: {  }
+                      target_uuid: 244bcc6c-78e5-5864-afa5-aa9e9875366f
+                      uri: 'internal:/subscribe'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-the-41-times-lost-email-2-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7c66c7b6-162f-5eeb-980d-5ec5aa526775
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Everything Bellhaven needs to know, in your inbox by 6 a.m. on weekdays. Free, written by a person, and one click to leave.</p><ul><li>The main story, told in two minutes</li><li>Public meetings to attend that day</li><li>One public record worth reading</li><li>Corrections, if we made a mistake</li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'The Morning Cadd'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-the-41-times-lost-email-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 85230ed3-71f1-5ca0-9a99-f9004b9e0668
+                  bundle: webform_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_webform:
+                    -
+                      target_id: fw_email
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-the-41-times-lost-email-2-i3
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--signup hx-sc-features-two-columns-signup'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+  apex_summary:
+    -
+      value: 'City planners advised against one firm 41 times. The council overruled them every time. This is part 4 of 8 in The Eastgate Files.'
+  field_meta_tags:
+    -
+      value: '{"description":"City planners advised against one firm 41 times. The council overruled them every time. Part 4 of The Eastgate Files, with the memos behind it."}'

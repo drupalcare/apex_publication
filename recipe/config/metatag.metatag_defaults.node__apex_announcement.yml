@@ -1,0 +1,7 @@
+langcode: en
+status: true
+dependencies: {  }
+id: node__apex_announcement
+label: 'Apex Announcement'
+tags:
+  description: '[node:apex_meta_description]'

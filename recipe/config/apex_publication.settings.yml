@@ -1,0 +1,37 @@
+favicon:
+  use_default: true
+features:
+  comment_user_picture: true
+  comment_user_verification: true
+  favicon: true
+  logo: true
+  name: true
+  node_user_picture: true
+  slogan: true
+logo:
+  use_default: true
+a11y__skip_header_on: true
+a11y__skip_navigation_on: true
+a11y__skip_footer_on: true
+block__title_visibility_on: true
+breadcrumb__current_page_on: true
+breadcrumb__parents_on: true
+breadcrumb__scroll_on: true
+font__global_local_on: true
+font__heading_local_on: true
+font__site_name_local_on: true
+font__global: apex-source-sans-3
+font__heading: apex-fraunces
+font__site_name: null
+layout__footer_3col: apex-grid-1-1-1
+schemes__active: apex_publication_scheme
+schemes__mode: light
+typography__base_size_value: 18.0
+typography__base_size_unit: px
+typography__site_name_font_size_sm: 32.0
+typography__site_name_font_size_lg: 54.4
+typography__site_name_unit: px
+typography__site_name_auto_on: false
+width__global_value: 1440.0
+width__highlight_padding_block_off_on: true
+width__nav_primary_padding_inline_off_on: false

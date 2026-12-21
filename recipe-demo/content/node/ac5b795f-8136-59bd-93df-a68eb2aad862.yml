@@ -1,0 +1,702 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ac5b795f-8136-59bd-93df-a68eb2aad862
+  bundle: apex_resource
+  default_langcode: en
+  depends:
+    3f95ef45-3b8e-513a-9681-9ec6fcfbb3f2: file
+    f056ebd1-ca54-5fed-b50c-7dd0ec22d339: node
+    51c5593b-c2f8-521e-a442-fac6df76435f: node
+    23b3d76f-21ef-5f27-babf-2a0f102c5482: node
+    c557247d-1da9-51c6-a44e-2f89a9fdc775: node
+    4210e6d8-43ef-5658-af76-b940117c4734: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'How to sit in on eviction court'
+  created:
+    -
+      value: 1797816379
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-how-to-sit-in-court
+  path:
+    -
+      alias: /resources/how-to-sit-in-on-eviction-court
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Drawing of a court list pinned to a board, three cases ticked, with a pencil hanging on a string'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 3f95ef45-3b8e-513a-9681-9ec6fcfbb3f2
+  apex_resource_type:
+    -
+      value: guide
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a64eb100-bdf9-58f1-ad11-94108e925718
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>You can usually watch a hearing and take notes. You do not need to be a reporter. These are the six steps we followed to see 38 cases in one morning from the back row.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'How to sit in on eviction court'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--lede hx-sc-intro-simple-lede'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8cf53e56-489f-5309-99c7-0ba5720f20fb
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Pick a morning. Set aside the whole of it.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Six steps'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c0e37120-105a-5ebc-9cb9-80337a00f8ac
+          bundle: wg_steps_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-widget pb-sl-widget--steps hx-sc-facts-widget-steps'
+          wg_content_steps_items:
+            -
+              label: 'Find the courtroom'
+              uri: ''
+              note: 'Call the court clerk and ask which courtroom hears eviction cases, and on which mornings. Courtrooms change, so ask before you travel.'
+              tone: ''
+            -
+              label: 'Arrive before the start'
+              uri: ''
+              note: 'Come ten minutes early. The list of cases is posted outside the door, and it is the shortest guide to the day.'
+              tone: ''
+            -
+              label: 'Sit at the back'
+              uri: ''
+              note: 'Take a seat at the back, switch your phone off, and keep quiet. You are there to watch, not to take part.'
+              tone: ''
+            -
+              label: 'Write down the times'
+              uri: ''
+              note: 'Note when each case starts and ends. A watch is enough. One column for the time, one for what happened.'
+              tone: ''
+            -
+              label: 'Write down what you see'
+              uri: ''
+              note: 'Note who speaks, who does not, and what is said aloud. Mark what you could not hear, and do not guess.'
+              tone: ''
+            -
+              label: 'Check your notes after'
+              uri: ''
+              note: 'Read them that afternoon, while you still remember. Mark every line you are not sure of.'
+              tone: ''
+          wg_content_steps_layout:
+            -
+              value: connected
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2173d725-6588-5263-a40b-dcac88fb3e4c
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Four things people ask us.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'When it gets stuck'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 4bbdc47d-2f86-51e9-9981-0a0cea40df4f
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 370151dc-c422-5902-b447-1b2936d89866
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_publication:publication-courts-docket-402763'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-how-to-sit-in-court-tips-2-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: cae79e75-430b-5ca8-9c76-e627fb1c18a2
+                  bundle: accordion_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_section:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: cf1f64e0-7923-5a67-9904-6f87b5af8503
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 24a73853-9064-5b0e-83a4-f9cd2d44facb
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: "<p>We went in without an appointment and were not asked why. Rules differ by court, so call the clerk first. This page is a reporter's habit, not legal advice.</p>"
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-how-to-sit-in-court-tips-2-i2-i1-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'Do I need permission to sit in?'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 67e7a936-e5f1-5be4-829d-fe87b7cc47b9
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 2a2b5285-60c6-509f-ad2f-49efc774446f
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>We did, with a pen and paper. Ask the clerk about phones and cameras before you bring them. In many rooms they are not allowed.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-how-to-sit-in-court-tips-2-i2-i2-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'Can I take notes?'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 7317d6e7-7018-51ea-8613-0e0fd7e7f467
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 4d0d1480-036b-52f5-b46c-a873776f67ba
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Be gentle. Many of them are having a bad day. Ask before you quote anyone, and tell them what you are writing.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-how-to-sit-in-court-tips-2-i2-i3-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'Should I speak to the people there?'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 9ca81891-9797-5c77-97d8-ce84b1bf9a74
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: b0990109-9092-5cff-afc2-40d15c5fa1a2
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Bring your notes to the newsroom on a Thursday, or write to us. A reporter will sit down with you.</p>'
+                                      format: fw_basic
+                                  pb_content_link:
+                                    -
+                                      title: 'write to us'
+                                      options: {  }
+                                      target_uuid: f056ebd1-ca54-5fed-b50c-7dd0ec22d339
+                                      uri: 'internal:/contact'
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-how-to-sit-in-court-tips-2-i2-i4-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'Can you help me with mine?'
+                  pb_display_accor_animated:
+                    -
+                      value: pb__animate_opacity
+                  pb_display_accor_indicator:
+                    -
+                      value: true
+                  pb_display_accor_open_first:
+                    -
+                      value: true
+                  pb_display_accor_show_expand:
+                    -
+                      value: true
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-page-how-to-sit-in-court-tips-2-i2 pb-sl-accordion pb-sl-accordion--faq'
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-two-columns
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2f49e89c-edf9-57e0-977f-355e25444290
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Keep going'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--quick hx-sc-links-link-quick-links'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f8b05421-0a19-5dae-9d28-9c168056466d
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Records request checklist'
+                      options: {  }
+                      target_uuid: 51c5593b-c2f8-521e-a442-fac6df76435f
+                      uri: 'internal:/resources/records-request-checklist'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-how-to-sit-in-court-related-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7afd928d-400a-5ab5-8938-5eb47dde5889
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'How to read a planning agenda'
+                      options: {  }
+                      target_uuid: 23b3d76f-21ef-5f27-babf-2a0f102c5482
+                      uri: 'internal:/resources/how-to-read-a-planning-agenda'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-how-to-sit-in-court-related-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 46564ea3-bb1c-5cda-b053-e67cde3e2249
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'All our guides'
+                      options: {  }
+                      target_uuid: c557247d-1da9-51c6-a44e-2f89a9fdc775
+                      uri: 'internal:/resources'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-how-to-sit-in-court-related-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ef16be20-f198-5884-838d-fc67414a3cdc
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Ask us in person on Thursdays'
+                      options: {  }
+                      target_uuid: 4210e6d8-43ef-5658-af76-b940117c4734
+                      uri: 'internal:/events'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-how-to-sit-in-court-related-i4
+  apex_summary:
+    -
+      value: 'You can usually watch a hearing and take notes. You do not need to be a reporter. These are the six steps we followed to see 38 cases in one morning from the back row.'
+  field_meta_tags:
+    -
+      value: '{"description":"Six steps to watch a hearing and take useful notes: what to bring, where to sit and what to write down. We saw 38 cases in one morning."}'

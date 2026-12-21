@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: c3a0acc7-899b-5fbc-8427-d6bc21ef2299
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: publication-event-open-hours-art.png
+  uri:
+    -
+      value: 'public://hatchout/publication-event-open-hours-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 28644
+  status:
+    -
+      value: true

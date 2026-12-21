@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 9a244cb2-bcff-53c0-aaca-7349e0f2ae17
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'How do I send a tip?'
+  created:
+    -
+      value: 1796086800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-how-do-i-send-a-tip
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Use <a href="/contact">the contact form</a>, call (555) 555-0148, or come to 118 Harbor Row on a Thursday, 4 to 6 p.m. Use a phone or computer that is not your employer’s. A document says more than a theory, so bring one if you can.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'How do I send a tip?'

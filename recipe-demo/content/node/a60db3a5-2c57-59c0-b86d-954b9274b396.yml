@@ -1,0 +1,54 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a60db3a5-2c57-59c0-b86d-954b9274b396
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    51c5593b-c2f8-521e-a442-fac6df76435f: node
+    e67b1a4f-9ae8-5481-a8af-593230ee29ce: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Do it yourself'
+  created:
+    -
+      value: 1796029200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-do-it-yourself
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_link:
+    -
+      title: 'Records request checklist'
+      options: {  }
+      target_uuid: 51c5593b-c2f8-521e-a442-fac6df76435f
+      uri: 'internal:/resources/records-request-checklist'
+  fw_row_list:
+    -
+      entity: e67b1a4f-9ae8-5481-a8af-593230ee29ce
+  fw_row_tab:
+    -
+      value: 'Do it yourself'
+  fw_row_text:
+    -
+      value: '<h3>Check a public record</h3><p>Flood buyouts, repair grants and inspections all leave paper behind. You can ask for it, and the checklist shows you how. A workshop at Clayfield Library in September goes through it with a real record.</p><p><a href="/resources">Do what our reporters do</a></p><p><a href="/events/records-request-workshop">Records request workshop</a></p><p><a href="/events">Ask us in person on Thursdays</a></p>'
+      format: fw_basic

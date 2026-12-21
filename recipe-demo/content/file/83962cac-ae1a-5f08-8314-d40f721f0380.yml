@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 83962cac-ae1a-5f08-8314-d40f721f0380
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: publication-part-audit-art.png
+  uri:
+    -
+      value: 'public://hatchout/publication-part-audit-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 39276
+  status:
+    -
+      value: true

@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+id: media.pb_media_responsive_wide
+label: 'PB Media Responsive Wide'
+description: null
+targetEntityType: media
+cache: true

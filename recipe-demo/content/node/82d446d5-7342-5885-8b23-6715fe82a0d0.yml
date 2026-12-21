@@ -1,0 +1,54 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 82d446d5-7342-5885-8b23-6715fe82a0d0
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    4fedb2d3-92fb-5e4b-9087-060bfd5c2c53: node
+    72f5e208-bc4b-541c-9417-15af46c90f5d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'How we work'
+  created:
+    -
+      value: 1795993200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-how-we-work-4
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_link:
+    -
+      title: 'Ethics and editorial standards'
+      options: {  }
+      target_uuid: 4fedb2d3-92fb-5e4b-9087-060bfd5c2c53
+      uri: 'internal:/about/ethics-and-standards'
+  fw_row_list:
+    -
+      entity: 72f5e208-bc4b-541c-9417-15af46c90f5d
+  fw_row_tab:
+    -
+      value: 'How we work'
+  fw_row_text:
+    -
+      value: '<h3>We name the job, not just the employer</h3><p>A headline that says a company closed can hide who lost work. We count the jobs by kind and say how we counted. We sign every story and fix mistakes where they were made.</p><p><a href="/about/corrections">Corrections and clarifications</a></p><p><a href="/about/staff">Staff and masthead</a></p><p><a href="/subscribe">What members pay for</a></p>'
+      format: fw_basic

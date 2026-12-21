@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: a7361754-1ce4-5f0e-8040-f8a4cbb5ab24
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: publication-event-briefing-art.png
+  uri:
+    -
+      value: 'public://hatchout/publication-event-briefing-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 39494
+  status:
+    -
+      value: true

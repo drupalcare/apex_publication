@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 341d184f-6aee-5373-8c7e-b00599387a31
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    f4edab05-df2a-5687-b820-7f2eb533e109: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: Housing
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options:
+        apex_icon:
+          svg: '<svg fill="currentColor" aria-hidden="true" class="apex-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M80-120v-720h390v165h410v555H80Zm60-60h270v-105H140v105Zm0-165h270v-105H140v105Zm0-165h270v-105H140v105Zm0-165h270v-105H140v105Zm330 495h350v-435H470v435Zm80-270v-60h165v60H550Zm0 165v-60h165v60H550Z"/></svg>'
+          position: before
+      target_uuid: f4edab05-df2a-5687-b820-7f2eb533e109
+      uri: 'internal:/sections/housing'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 1
+  expanded:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true

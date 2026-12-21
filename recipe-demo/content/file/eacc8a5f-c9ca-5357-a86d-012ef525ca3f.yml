@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: eacc8a5f-c9ca-5357-a86d-012ef525ca3f
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: publication-desk-transport-art.png
+  uri:
+    -
+      value: 'public://hatchout/publication-desk-transport-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 11408
+  status:
+    -
+      value: true

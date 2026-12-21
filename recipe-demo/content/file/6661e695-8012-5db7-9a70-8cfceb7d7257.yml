@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 6661e695-8012-5db7-9a70-8cfceb7d7257
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: publication-podcast-two-rivers-art.png
+  uri:
+    -
+      value: 'public://hatchout/publication-podcast-two-rivers-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 13155
+  status:
+    -
+      value: true

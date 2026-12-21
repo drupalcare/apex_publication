@@ -1,0 +1,8 @@
+langcode: en
+status: true
+dependencies: {  }
+id: node__apex_location
+label: 'Apex Location'
+tags:
+  description: '[node:apex_meta_description]'
+  og_type: website

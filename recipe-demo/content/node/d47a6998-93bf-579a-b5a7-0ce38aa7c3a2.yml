@@ -1,0 +1,1557 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d47a6998-93bf-579a-b5a7-0ce38aa7c3a2
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    c2692173-75f1-5a40-b1cd-518f66ceb0b5: node
+    ae75b7df-a8da-5c28-bebb-a0ea3d2813c1: node
+    d924e381-a977-5d05-8ad0-22d42c47b970: node
+    dc091f38-14e1-5641-bafc-c9bfdbe8b806: node
+    e1d7d67b-ea70-5b3f-9f33-a429f61085e0: node
+    f4edab05-df2a-5687-b820-7f2eb533e109: node
+    48fe888b-9b7f-5036-9551-dc7fc6c2c90d: node
+    563e472c-4653-5e1f-8ea7-b577d8fa0211: node
+    06f46634-6b40-570a-8847-39a2af9d89f8: node
+    34e77bfc-80aa-5d63-897e-c0dbf3d37ad6: node
+    14e327b1-0537-576e-bc5b-ce25e49db035: node
+    5741166f-17e3-5f7d-bd83-588ccf7c152a: node
+    10c376a9-0080-5151-a269-135bf90f2274: node
+    21fab720-9af2-5489-be07-c52a34c00aac: node
+    aee92f40-3056-5aa3-8201-ac685ad4586a: node
+    e7a5ff20-ba2a-5e3c-bce8-fb30acd384e5: node
+    e2c76ea4-cf20-5f61-bf72-939145482f31: node
+    de4c80bc-cd99-5ebe-8fd0-d8f9c65573ab: node
+    ff8350e4-74fe-5ae6-99bb-238baeb71010: node
+    a2d32c01-b461-5366-9ea6-78a344ec15ce: node
+    6a1b9bc1-e538-5ac9-ab09-54fd7d36e42a: node
+    c83e09cc-9325-5a4b-8328-045ecfa5e8c5: node
+    244bcc6c-78e5-5864-afa5-aa9e9875366f: node
+    4210e6d8-43ef-5658-af76-b940117c4734: node
+    959f3484-d2e5-56ba-9635-33025775a0f3: node
+    9462d826-9b8b-57a9-9406-3cff393eb48a: node
+    4ae1f4d9-fa41-548d-a1b7-f1bb95c3e8c7: node
+    9245f6e2-d932-58b1-99d7-6850fe1bee4c: node
+    c557247d-1da9-51c6-a44e-2f89a9fdc775: node
+    51c5593b-c2f8-521e-a442-fac6df76435f: node
+    23b3d76f-21ef-5f27-babf-2a0f102c5482: node
+    ac5b795f-8136-59bd-93df-a68eb2aad862: node
+    8e2b9ec5-8cfa-5f15-8648-3d011523e618: node
+    4fedb2d3-92fb-5e4b-9087-060bfd5c2c53: node
+    eeaeed3c-574f-5654-a45e-4fa744d84868: node
+    56004f45-5f60-5c1d-ac05-e23906975a68: node
+    2a823262-2fe6-583e-85d5-59b0ed1ecf2f: node
+    2bc8ffdc-b6a0-5203-87ea-02fd229c1736: node
+    809ab97b-82a4-5edf-8bda-54dec065c3f3: node
+    6ed10743-ec4f-5b11-8719-b2e3e72db567: node
+    f056ebd1-ca54-5fed-b50c-7dd0ec22d339: node
+    065fe206-2e56-5b8f-baba-efa48b0c0c65: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Site map'
+  created:
+    -
+      value: 1797816379
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-sitemap
+  path:
+    -
+      alias: /sitemap
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Every page of APEX Publication in one list, grouped by section, with a link to each page of the site."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b7d60063-d132-502a-8aa7-39a33eda5159
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Every page of APEX Publication, by section.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Site map'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--intro hx-sc-intro-simple-intro'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6c4245b5-7b97-527e-a329-8f7e4219f5de
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'The Eastgate Files'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7feaf155-2b38-58f9-a114-a4115490338c
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'The Eastgate Files'
+                      options: {  }
+                      target_uuid: c2692173-75f1-5a40-b1cd-518f66ceb0b5
+                      uri: 'internal:/sections/the-eastgate-files'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-the-eastgate-files-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f28c2a88-5fa7-5a2e-8549-ea6d5966052d
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'The developer who owns half of Eastgate'
+                      options: {  }
+                      target_uuid: ae75b7df-a8da-5c28-bebb-a0ea3d2813c1
+                      uri: 'internal:/sections/the-eastgate-files/the-developer-who-owns-half-of-eastgate'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-the-eastgate-files-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c166459f-da13-5b08-8480-3a93bef89e07
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'The 41 times staff said no and lost'
+                      options: {  }
+                      target_uuid: d924e381-a977-5d05-8ad0-22d42c47b970
+                      uri: 'internal:/sections/the-eastgate-files/the-41-times-staff-said-no-and-lost'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-the-eastgate-files-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4485d793-f36b-5059-bfa9-de3cb20b3dfc
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'What an audit can and cannot find'
+                      options: {  }
+                      target_uuid: dc091f38-14e1-5641-bafc-c9bfdbe8b806
+                      uri: 'internal:/sections/the-eastgate-files/what-an-audit-can-and-cannot-find'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-the-eastgate-files-i4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 861e1596-604d-56d7-a605-309dedd5cb40
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Sections
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1a4ba0d0-04ed-5588-abc1-b35e57b54722
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'All sections'
+                      options: {  }
+                      target_uuid: e1d7d67b-ea70-5b3f-9f33-a429f61085e0
+                      uri: 'internal:/sections'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-sections-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: cfee3bb7-cd05-54a8-9b0b-704f52f1805d
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Housing
+                      options: {  }
+                      target_uuid: f4edab05-df2a-5687-b820-7f2eb533e109
+                      uri: 'internal:/sections/housing'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-sections-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3161f594-5d6d-574d-ae59-ea97e94942a4
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Climate
+                      options: {  }
+                      target_uuid: 48fe888b-9b7f-5036-9551-dc7fc6c2c90d
+                      uri: 'internal:/sections/climate'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-sections-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9715c5d1-e427-5a43-840e-d1190bb208de
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Courts
+                      options: {  }
+                      target_uuid: 563e472c-4653-5e1f-8ea7-b577d8fa0211
+                      uri: 'internal:/sections/courts'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-sections-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6e640364-0b0c-5cc2-b83c-eb827220be74
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Transport
+                      options: {  }
+                      target_uuid: 06f46634-6b40-570a-8847-39a2af9d89f8
+                      uri: 'internal:/sections/transport'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-sections-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: aa2baf60-731a-5db7-8e05-05c8ae7fcc7d
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Business and Labor'
+                      options: {  }
+                      target_uuid: 34e77bfc-80aa-5d63-897e-c0dbf3d37ad6
+                      uri: 'internal:/sections/business-and-labor'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-sections-i6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e4904a8e-4071-56a8-9bfe-ad4e4efc3964
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Stories
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: da2d3807-e666-5709-a5e3-e82bf0249fea
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'All stories'
+                      options: {  }
+                      target_uuid: 14e327b1-0537-576e-bc5b-ce25e49db035
+                      uri: 'internal:/stories'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-stories-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 34b844b4-5e19-56c9-a06b-3e210fe565c8
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'The rent numbers the city stopped publishing'
+                      options: {  }
+                      target_uuid: 5741166f-17e3-5f7d-bd83-588ccf7c152a
+                      uri: 'internal:/stories/the-rent-numbers-the-city-stopped-publishing'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-stories-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 17737715-fd40-52a9-a5fd-239d26b2e77f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Eviction court, from the back row'
+                      options: {  }
+                      target_uuid: 10c376a9-0080-5151-a269-135bf90f2274
+                      uri: 'internal:/stories/eviction-court-from-the-back-row'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-stories-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3b596521-445d-5d99-83a8-82eae1a63499
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Where the flood money landed'
+                      options: {  }
+                      target_uuid: 21fab720-9af2-5489-be07-c52a34c00aac
+                      uri: 'internal:/stories/where-the-flood-money-landed'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-stories-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e50a8289-d0c9-5441-9e4d-19930840087d
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'The 14 bus and the garage'
+                      options: {  }
+                      target_uuid: aee92f40-3056-5aa3-8201-ac685ad4586a
+                      uri: 'internal:/stories/the-14-bus-and-the-garage'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-stories-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c146441f-ec37-5f15-a517-63f2d1dc12de
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Stop calling it a shipyard closure'
+                      options: {  }
+                      target_uuid: e7a5ff20-ba2a-5e3c-bce8-fb30acd384e5
+                      uri: 'internal:/stories/stop-calling-it-a-shipyard-closure'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-stories-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9ddccb95-06fb-5ad6-911e-749e987935ed
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Who owns your building'
+                      options: {  }
+                      target_uuid: e2c76ea4-cf20-5f61-bf72-939145482f31
+                      uri: 'internal:/stories/who-owns-your-building'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-stories-i7
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 872a418b-468d-5c55-b8e5-8d6534bb4c91
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Listen and read'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c04e34f4-37f4-54b1-99e8-604a6ff2d012
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Podcasts
+                      options: {  }
+                      target_uuid: de4c80bc-cd99-5ebe-8fd0-d8f9c65573ab
+                      uri: 'internal:/podcasts'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-listen-and-read-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b254b2f0-be38-5963-9ad7-b500e2233edc
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'The Room Where the Vote Changed'
+                      options: {  }
+                      target_uuid: ff8350e4-74fe-5ae6-99bb-238baeb71010
+                      uri: 'internal:/podcasts/the-room-where-the-vote-changed'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-listen-and-read-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b640df37-223c-57f8-8005-c8934e72dc0e
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Bellhaven Daily'
+                      options: {  }
+                      target_uuid: a2d32c01-b461-5366-9ea6-78a344ec15ce
+                      uri: 'internal:/podcasts/bellhaven-daily'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-listen-and-read-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5d0c0f59-7966-5c6a-8005-fca8c0352dba
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Two Rivers: the Mill End food issue'
+                      options: {  }
+                      target_uuid: 6a1b9bc1-e538-5ac9-ab09-54fd7d36e42a
+                      uri: 'internal:/podcasts/two-rivers-mill-end-food-issue'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-listen-and-read-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 503c5948-94fe-51e3-99d8-dc8e400e5e44
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Newsletters
+                      options: {  }
+                      target_uuid: c83e09cc-9325-5a4b-8328-045ecfa5e8c5
+                      uri: 'internal:/newsletters'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-listen-and-read-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6bcf0c00-464d-5070-a544-1507579189d4
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Subscribe
+                      options: {  }
+                      target_uuid: 244bcc6c-78e5-5864-afa5-aa9e9875366f
+                      uri: 'internal:/subscribe'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-listen-and-read-i6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 36af51fb-5141-5048-ad7d-495fe0a9461d
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Events
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e35620b8-841f-564d-8662-32fa4b5cce5a
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Events
+                      options: {  }
+                      target_uuid: 4210e6d8-43ef-5658-af76-b940117c4734
+                      uri: 'internal:/events'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-events-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c236750b-3c65-5063-9dc9-da2637fd6e22
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Newsroom open hours'
+                      options: {  }
+                      target_uuid: 959f3484-d2e5-56ba-9635-33025775a0f3
+                      uri: 'internal:/events/newsroom-open-hours'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-events-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8d025e4b-ab0c-5e72-a462-caf234e00c57
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Member briefing: what the Eastgate audit can and cannot do'
+                      options: {  }
+                      target_uuid: 9462d826-9b8b-57a9-9406-3cff393eb48a
+                      uri: 'internal:/events/member-briefing-eastgate-audit'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-events-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4dd99ca5-2762-5f92-8701-33380528e531
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Records request workshop'
+                      options: {  }
+                      target_uuid: 4ae1f4d9-fa41-548d-a1b7-f1bb95c3e8c7
+                      uri: 'internal:/events/records-request-workshop'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-events-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bb068ad6-c731-5dea-90cb-14a5e55763ab
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Read a planning agenda'
+                      options: {  }
+                      target_uuid: 9245f6e2-d932-58b1-99d7-6850fe1bee4c
+                      uri: 'internal:/events/read-a-planning-agenda'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-events-i5
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6e02c4fc-abf0-5fbd-b167-6cab2844d3ad
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Report with us'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 58d0d826-a6b5-512b-9897-8860c7b0dcea
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Do what our reporters do'
+                      options: {  }
+                      target_uuid: c557247d-1da9-51c6-a44e-2f89a9fdc775
+                      uri: 'internal:/resources'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-report-with-us-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5b4df478-6a4d-5172-87af-ffb474a5164a
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Records request checklist'
+                      options: {  }
+                      target_uuid: 51c5593b-c2f8-521e-a442-fac6df76435f
+                      uri: 'internal:/resources/records-request-checklist'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-report-with-us-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5b22784e-a704-5f66-ac38-f3007dfded33
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'How to read a planning agenda'
+                      options: {  }
+                      target_uuid: 23b3d76f-21ef-5f27-babf-2a0f102c5482
+                      uri: 'internal:/resources/how-to-read-a-planning-agenda'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-report-with-us-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: adca69a1-f6e4-59b3-a6fa-32a521808692
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'How to sit in on eviction court'
+                      options: {  }
+                      target_uuid: ac5b795f-8136-59bd-93df-a68eb2aad862
+                      uri: 'internal:/resources/how-to-sit-in-on-eviction-court'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-report-with-us-i4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9e9870eb-1f8c-5fc3-b9a1-380f8e4fd4ac
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: About
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bbe058ac-6af8-5074-96ec-66983efa04c5
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'About APEX Publication'
+                      options: {  }
+                      target_uuid: 8e2b9ec5-8cfa-5f15-8648-3d011523e618
+                      uri: 'internal:/about'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c496b331-85ff-53ae-99fa-a207bad72b73
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Ethics and editorial standards'
+                      options: {  }
+                      target_uuid: 4fedb2d3-92fb-5e4b-9087-060bfd5c2c53
+                      uri: 'internal:/about/ethics-and-standards'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 654001c2-2f73-5cac-aeb3-55b29367438a
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Corrections and clarifications'
+                      options: {  }
+                      target_uuid: eeaeed3c-574f-5654-a45e-4fa744d84868
+                      uri: 'internal:/about/corrections'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f78a9c93-17d7-5b5b-ad16-332618b078bb
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Staff and masthead'
+                      options: {  }
+                      target_uuid: 56004f45-5f60-5c1d-ac05-e23906975a68
+                      uri: 'internal:/about/staff'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 53dcdfd5-980e-53b5-b60c-47b668a5c943
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Marta Oyelaran'
+                      options: {  }
+                      target_uuid: 2a823262-2fe6-583e-85d5-59b0ed1ecf2f
+                      uri: 'internal:/about/staff/marta-oyelaran'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 79bae207-a77a-5645-855e-cdafd22fde54
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Devin Cho'
+                      options: {  }
+                      target_uuid: 2bc8ffdc-b6a0-5203-87ea-02fd229c1736
+                      uri: 'internal:/about/staff/devin-cho'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c60f7863-fa93-54b5-bb0e-b76933a73db9
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Callum Rees'
+                      options: {  }
+                      target_uuid: 809ab97b-82a4-5edf-8bda-54dec065c3f3
+                      uri: 'internal:/about/staff/callum-rees'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i7
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e9b3a6c5-a05d-55ec-bb6e-c04f8bb7e01f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Questions readers ask'
+                      options: {  }
+                      target_uuid: 6ed10743-ec4f-5b11-8719-b2e3e72db567
+                      uri: 'internal:/faq'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i8
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6d28a036-e336-536d-8251-a7d995f6c6f8
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Contact the newsroom'
+                      options: {  }
+                      target_uuid: f056ebd1-ca54-5fed-b50c-7dd0ec22d339
+                      uri: 'internal:/contact'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e8cb291d-20b5-5719-bca6-10b7c96e7dc8
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'This site'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 440e50ce-796f-57f2-b169-feb884b5d5a3
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      uri: 'internal:/'
+                      title: Home
+                      options: {  }
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-this-site-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 730d4a3f-8716-5f8b-b486-46e784dd6754
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'About this design'
+                      options: {  }
+                      target_uuid: 065fe206-2e56-5b8f-baba-efa48b0c0c65
+                      uri: 'internal:/about-this-design'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-this-site-i2
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

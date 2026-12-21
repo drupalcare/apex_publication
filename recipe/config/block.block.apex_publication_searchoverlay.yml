@@ -1,0 +1,25 @@
+langcode: en
+status: false
+dependencies:
+  module:
+    - apex_block
+    - apex_search
+  theme:
+    - apex_publication
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-search
+id: apex_publication_searchoverlay
+theme: apex_publication
+region: overlay_search
+weight: 0
+provider: null
+plugin: apex_search_form
+settings:
+  id: apex_search_form
+  label: Search
+  label_display: '0'
+  provider: apex_search
+visibility: {  }

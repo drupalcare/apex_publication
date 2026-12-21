@@ -1,0 +1,819 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a2d32c01-b461-5366-9ea6-78a344ec15ce
+  bundle: apex_article
+  default_langcode: en
+  depends:
+    556ff629-de23-5b6f-903e-bfc4a211f02d: file
+    c2692173-75f1-5a40-b1cd-518f66ceb0b5: node
+    51c5593b-c2f8-521e-a442-fac6df76435f: node
+    de4c80bc-cd99-5ebe-8fd0-d8f9c65573ab: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Bellhaven Daily'
+  created:
+    -
+      value: 1797816379
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-bellhaven-daily
+  path:
+    -
+      alias: /podcasts/bellhaven-daily
+      langcode: en
+  apex_article_reading_time:
+    -
+      value: 2
+  apex_body:
+    -
+      value: "<p>The council votes on Eastgate today. Fifteen minutes on what is on the agenda, who will speak, and what to listen for.</p><h2>15 minutes, one morning</h2><p>Bellhaven Daily is local news you can hear before work. Today's episode is about the vote at the council and five things to listen for.</p><h2>Notes and transcript</h2><p>What we said, and how we know.</p><p>The council meets tonight on Eastgate. Today's episode names the vote, the people who will speak in the first ten minutes and the question that has been asked before.</p><p>We also read out the one number the city has not published: how many rezonings are waiting on this vote. We say where the number came from and what it leaves out.</p><p>Bellhaven Daily is short on purpose. It points you to the full story, and to the records, so you can check us.</p><p>Good morning. It is Monday, August 23. The council votes on Eastgate this evening.</p><p>Here is what is on the table. The council is asked whether to pause rezonings for one family firm until an outside audit ends. You can read the series behind it at our site, and you can come to the meeting.</p><p>The agenda is short. The first speaker is called at six. We will tell you what to listen for.</p><p>The agenda and the memo are public records. We also used our own count of 340 votes since 2019. See how to ask for records yourself.</p>"
+      format: fw_basic
+  apex_featured_image:
+    -
+      alt: 'Drawing of a radio, a steaming cup and a newspaper at a window at sunrise'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 556ff629-de23-5b6f-903e-bfc4a211f02d
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 23a78981-b3ad-5760-941e-7528563ad40d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The council votes on Eastgate today. Fifteen minutes on what is on the agenda, who will speak, and what to listen for.</p><p>Produced by Fen Adeyemi. August 23, 2027</p><p>15 minutes.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Read The Eastgate Files'
+              options: {  }
+              target_uuid: c2692173-75f1-5a40-b1cd-518f66ceb0b5
+              uri: 'internal:/sections/the-eastgate-files'
+          pb_content_title:
+            -
+              value: 'Bellhaven Daily: the council votes on Eastgate today'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 29cce344-4d59-5a6e-836c-be67599487fe
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 178448f8-a527-5721-912d-f22eb3027b19
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_publication:publication-podcast-daily-59bb6e'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-bellhaven-daily-audio-and-facts-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8b23b237-baa0-5429-8a74-9e079b1d3375
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: "<p>Bellhaven Daily is local news you can hear before work. Today's episode is about the vote at the council and five things to listen for.</p><dl><dt>Show</dt><dd>Bellhaven Daily</dd><dt>Length</dt><dd>15 minutes</dd><dt>Recorded</dt><dd>Before sunrise, 118 Harbor Row</dd></dl>"
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: '15 minutes, one morning'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-bellhaven-daily-audio-and-facts-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 02574469-5974-544a-92f2-a0cd34aa9259
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>What we said, and how we know.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Notes and transcript'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 916dcd32-e0bf-5c09-9347-454866efddf7
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c7f7483f-6285-5fdb-a1d2-8337a8672c30
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2c56d7fa-63fc-592c-8082-ca0148cdb1a7
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: "<p>The council meets tonight on Eastgate. Today's episode names the vote, the people who will speak in the first ten minutes and the question that has been asked before.</p><p>We also read out the one number the city has not published: how many rezonings are waiting on this vote. We say where the number came from and what it leaves out.</p><p>Bellhaven Daily is short on purpose. It points you to the full story, and to the records, so you can check us.</p>"
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Five things to listen for'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-bellhaven-daily-notes-and-transcript-2-i1-i1
+                  pb_content_tab_name:
+                    -
+                      value: Notes
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4559d901-188a-50a4-b6bd-f097e29fdb16
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 28d97977-d008-570a-93dc-420a7afcb6ad
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Good morning. It is Monday, August 23. The council votes on Eastgate this evening.</p><p>Here is what is on the table. The council is asked whether to pause rezonings for one family firm until an outside audit ends. You can read the series behind it at our site, and you can come to the meeting.</p><p>The agenda is short. The first speaker is called at six. We will tell you what to listen for.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'The first two minutes'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-bellhaven-daily-notes-and-transcript-2-i2-i1
+                  pb_content_tab_name:
+                    -
+                      value: Transcript
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3227731f-49dc-50a2-a905-a88e0e77b4f5
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: b5aab6f4-d4ee-50e1-b05e-1417f25dbbf7
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: "<ul><li>The council's agenda for August 23</li><li>The staff memo attached to the agenda</li></ul><p>The agenda and the memo are public records. We also used our own count of 340 votes since 2019. See how to ask for records yourself.</p>"
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'See how to ask for records yourself.'
+                              options: {  }
+                              target_uuid: 51c5593b-c2f8-521e-a442-fac6df76435f
+                              uri: 'internal:/resources/records-request-checklist'
+                          pb_content_title:
+                            -
+                              value: 'Records behind this episode'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-bellhaven-daily-notes-and-transcript-2-i3-i1
+                  pb_content_tab_name:
+                    -
+                      value: 'Records used'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--text pb-sl-tabs--vertical hx-sc-tabs-text-side'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_opacity
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e856fd72-18da-5905-bae7-6f897c24417f
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>More to hear</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All podcasts'
+              options: {  }
+              target_uuid: de4c80bc-cd99-5ebe-8fd0-d8f9c65573ab
+              uri: 'internal:/podcasts'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f4e78322-7e72-5db4-9691-86c614c4f434
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 13b1b74e-354c-5453-9419-79cd4f136433
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 5382ed23-5009-5590-9730-dba2fd1f99cb
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_publication:publication-listen-room-d53d09'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-bellhaven-daily-more-episodes-2-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: c49a9468-76a0-5b74-8f94-6fb9ea48f604
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3><a href="/podcasts/the-room-where-the-vote-changed">The Room Where the Vote Changed</a></h3><p>Nine council members, one long evening, and the hour when the count moved.</p><p>August 19, 2027</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-bellhaven-daily-more-episodes-2-i1-i2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-bellhaven-daily-more-episodes-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 59c89a18-83ab-5add-8b5e-114380876e51
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 6dd09733-3a02-55c1-9fd7-79e707e08847
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_publication:publication-podcast-two-rivers-59323f'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-bellhaven-daily-more-episodes-2-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8c56d15c-7cce-5708-ba5c-015d02a6ded3
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3><a href="/podcasts/two-rivers-mill-end-food-issue">Two Rivers: the Mill End food issue</a></h3><p>A Saturday at the market, and one question for every stall.</p><p>August 14, 2027</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-bellhaven-daily-more-episodes-2-i2-i2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-bellhaven-daily-more-episodes-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5b9d8463-fe84-5d9a-b373-b347f5e93a7f
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 5612d92c-7991-53ba-b483-098a680a1ce0
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_publication:publication-listen-series-350d0a'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-bellhaven-daily-more-episodes-2-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 315b5aef-daae-5684-b02d-1d69d177be93
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3><a href="/sections/the-eastgate-files">The Eastgate Files, in print</a></h3><p>All eight parts, with the dates and the records behind them.</p><p>August 2 to 23, 2027</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-bellhaven-daily-more-episodes-2-i3-i2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-bellhaven-daily-more-episodes-2-i3
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--entries hx-sc-features-grid-entries'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__768
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 20
+  apex_summary:
+    -
+      value: 'The council votes on Eastgate today. Fifteen minutes on what is on the agenda, who will speak, and what to listen for.'
+  field_meta_tags:
+    -
+      value: '{"description":"Bellhaven Daily, August 23, 2027: fifteen minutes on the day the council votes on Eastgate, and what to listen for in the room."}'

@@ -1,0 +1,314 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 14e327b1-0537-576e-bc5b-ce25e49db035
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    f4edab05-df2a-5687-b820-7f2eb533e109: node
+    48fe888b-9b7f-5036-9551-dc7fc6c2c90d: node
+    563e472c-4653-5e1f-8ea7-b577d8fa0211: node
+    06f46634-6b40-570a-8847-39a2af9d89f8: node
+    34e77bfc-80aa-5d63-897e-c0dbf3d37ad6: node
+    c2692173-75f1-5a40-b1cd-518f66ceb0b5: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'All stories'
+  created:
+    -
+      value: 1797816379
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-listing-stories
+  path:
+    -
+      alias: /stories
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"The latest APEX Publication stories, newest first: housing, climate, courts, transport, business and labor, and The Eastgate Files."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 68e5b4a8-bfcf-5701-93b1-9a2319cc233b
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The latest stories from all five desks and The Eastgate Files, newest first. Pick a desk to see only the beat you follow. We correct mistakes in the place they were made, and we sign everything we print.</p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--lede hx-sc-intro-simple-lede'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 314ee8a7-fb5e-5fd4-b6af-b18000708a42
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Latest first'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_content_views:
+            -
+              target_id: fw_rows_stories
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--gazette hx-sc-rows-views-gazette'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d49d1ae4-1d33-5747-8329-3e42b1b359b0
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Browse by desk'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--quick hx-sc-links-link-quick-links'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a0eb9c6a-53ef-5702-a054-5db0d1512d44
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Housing
+                      options: {  }
+                      target_uuid: f4edab05-df2a-5687-b820-7f2eb533e109
+                      uri: 'internal:/sections/housing'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-stories-links-desks-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 394444fe-3428-509d-8bd5-69151645fc65
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Climate
+                      options: {  }
+                      target_uuid: 48fe888b-9b7f-5036-9551-dc7fc6c2c90d
+                      uri: 'internal:/sections/climate'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-stories-links-desks-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6b7587df-44bd-59b1-b99e-9f39d64c82d2
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Courts
+                      options: {  }
+                      target_uuid: 563e472c-4653-5e1f-8ea7-b577d8fa0211
+                      uri: 'internal:/sections/courts'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-stories-links-desks-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c7bc57bc-e932-57ae-a018-4813f995aee3
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Transport
+                      options: {  }
+                      target_uuid: 06f46634-6b40-570a-8847-39a2af9d89f8
+                      uri: 'internal:/sections/transport'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-stories-links-desks-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 89b53a03-9a80-5d1e-b314-2c83fc3728f1
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Business and Labor'
+                      options: {  }
+                      target_uuid: 34e77bfc-80aa-5d63-897e-c0dbf3d37ad6
+                      uri: 'internal:/sections/business-and-labor'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-stories-links-desks-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: cc6b03ea-9878-50b0-ad2e-173b1571cf2c
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'The Eastgate Files'
+                      options: {  }
+                      target_uuid: c2692173-75f1-5a40-b1cd-518f66ceb0b5
+                      uri: 'internal:/sections/the-eastgate-files'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-stories-links-desks-i6
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

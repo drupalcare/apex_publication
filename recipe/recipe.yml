@@ -1,0 +1,167 @@
+name: 'APEX Publication'
+description: 'Sub-theme of APEX Theme for news and magazine publishers. <a href="https://docs.flashwebcenter.com/apex-publication">Documentation</a>, <a href="https://publication.flashwebcenter.com">Live demo</a>'
+type: Theme
+install:
+  - announcements_feed
+  - automated_cron
+  - big_pipe
+  - config
+  - dynamic_page_cache
+  - mysql
+  - page_cache
+  - robotstxt
+  - system
+  - user
+  - block
+  - filter
+  - views
+  - field
+  - text
+  - block_content
+  - breakpoint
+  - file
+  - editor
+  - ckeditor5
+  - image
+  - media
+  - node
+  - datetime
+  - datetime_range
+  - layout_discovery
+  - link
+  - media_library
+  - menu_link_content
+  - menu_ui
+  - path_alias
+  - path
+  - options
+  - responsive_image
+  - taxonomy
+  - token
+  - search_api
+  - apex
+  - apex_theme_settings
+  - apex_a11y
+  - apex_animation
+  - apex_back_to_top
+  - apex_block
+  - apex_blueprint
+  - apex_breadcrumb
+  - apex_color
+  - apex_color_editor
+  - apex_copyright
+  - apex_display
+  - apex_font
+  - apex_form
+  - entity_reference_revisions
+  - field_group
+  - paragraphs
+  - paragraphs_bundles
+  - apex_layout
+  - apex_menu
+  - apex_menu_icon
+  - apex_off_canvas
+  - apex_overlay_login
+  - apex_overlay_search
+  - apex_width
+  - apex_responsive_image
+  - paragraph_bundle_image
+  - paragraphs_bundles_apex
+  - apex_patterns
+  - apex_schemes
+  - apex_search
+  - apex_social
+  - apex_share
+  - apex_style
+  - apex_subtheme_helper
+  - apex_table
+  - apex_tabs
+  - apex_toast
+  - apex_typography
+  - apex_widgets
+  - apex_builder
+  - apex_builder_article
+  - apex_builder_event
+  - apex_builder_faq
+  - apex_builder_landing_page
+  - apex_builder_location
+  - apex_builder_person
+  - apex_builder_resource
+  - link_attributes
+  - metatag
+  - metatag_open_graph
+  - metatag_twitter_cards
+  - search_api_db
+  - paragraph_bundle_3d_carousel
+  - paragraph_bundle_3d_flip_box
+  - paragraph_bundle_accordion
+  - paragraph_bundle_alert
+  - paragraph_bundle_card
+  - paragraph_bundle_carousel
+  - paragraph_bundle_content
+  - paragraph_bundle_grid
+  - paragraph_bundle_hero
+  - paragraph_bundle_icon
+  - paragraph_bundle_layout
+  - paragraph_bundle_link
+  - paragraph_bundle_slideshow
+  - paragraph_bundle_tabs
+  - viewsreference
+  - paragraph_bundle_views
+  - webform
+  - paragraph_bundle_webform
+  - paragraphs_bundles_patterns
+  - schema_metatag
+  - schema_article
+  - schema_organization
+  - schema_qa_page
+  - schema_service
+  - schema_web_page
+  - schema_web_site
+  - selectify
+  - simple_sitemap
+  - utilikit
+  - vvj_core
+  - vvj_patterns
+  - vvja
+  - vvjb
+  - vvjt
+  - apex_theme
+  - apex_publication
+config:
+  strict: true
+  actions:
+    core.menu.static_menu_link_overrides:
+      simpleConfigUpdate:
+        definitions:
+          standard__front_page:
+            menu_name: main
+            parent: ''
+            weight: 0
+            expanded: false
+            enabled: false
+    system.site:
+      simpleConfigUpdate:
+        slogan: 'Independent, reader-funded reporting from Bellhaven.'
+    system.theme:
+      simpleConfigUpdate:
+        default: apex_publication
+    system.theme.global:
+      simpleConfigUpdate:
+        features:
+          comment_user_picture: true
+          comment_user_verification: true
+          favicon: true
+          node_user_picture: true
+    user.role.anonymous:
+      grantPermissions:
+        - 'access content'
+        - 'use text format restricted_html'
+        - 'view media'
+    user.role.authenticated:
+      grantPermissions:
+        - 'access content'
+        - 'delete own files'
+        - 'use text format basic_html'
+        - 'use text format webform_default'
+        - 'view media'

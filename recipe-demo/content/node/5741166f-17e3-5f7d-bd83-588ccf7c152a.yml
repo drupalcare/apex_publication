@@ -1,0 +1,952 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5741166f-17e3-5f7d-bd83-588ccf7c152a
+  bundle: apex_article
+  default_langcode: en
+  depends:
+    5b3999e4-829e-5d08-914f-704d56361506: file
+    f4edab05-df2a-5687-b820-7f2eb533e109: node
+    e2c76ea4-cf20-5f61-bf72-939145482f31: node
+    10c376a9-0080-5151-a269-135bf90f2274: node
+    c2692173-75f1-5a40-b1cd-518f66ceb0b5: node
+    51c5593b-c2f8-521e-a442-fac6df76435f: node
+    14e327b1-0537-576e-bc5b-ce25e49db035: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The rent numbers the city stopped publishing'
+  created:
+    -
+      value: 1797816379
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article
+  path:
+    -
+      alias: /stories/the-rent-numbers-the-city-stopped-publishing
+      langcode: en
+  apex_article_reading_time:
+    -
+      value: 3
+  apex_body:
+    -
+      value: '<p>Clayfield lost its quarterly rent report in spring. Nobody announced it. We rebuilt the number from 900 public listings, and it has gone up by a fifth.</p><p>By Marta Oyelaran. August 23, 2027</p><p>Reported from Clayfield over nine weeks, with data by Devin Cho.</p><h2>A page that went blank</h2><p>Until this spring, the city’s housing office printed a short report every three months. It gave one number for each neighborhood: what a two-room apartment rents for. Tenants took it to lease renewals. Landlords used it too, and so did council members, who quoted it in hearings about new buildings.</p><p>Then the Clayfield page went blank. There was no notice and no vote. The other neighborhoods stayed where they were, so the gap was easy to miss. We asked the housing office why. It said the Clayfield figures were under review and gave no date for their return.</p><h2>How we rebuilt it</h2><p>If the city would not count, we could. For nine weeks we saved every public rental listing we could find in Clayfield: on websites, in shop windows and on the corkboard at the library.</p><p>We took out the repeats, the short furnished stays and the ads with no address. That left 900. For each one we wrote down the street, the number of rooms, the asking rent and the date we saw it. Then a second person checked every line against the saved copy.</p><h2>What 900 listings say</h2><p>A two-room apartment in Clayfield now costs a fifth more than it did in the last report the city printed. The climb is not even. Streets near the library rose the most. The older blocks by the river rose the least.</p><p>An asking rent is not the same as a rent paid. People who have stayed in one place for years often pay less than the ads say, and our count cannot see them. What it shows is the price a person would find if they had to move this week.</p><h2>Why one number matters</h2><p>A tenant with the old report could put it on the table. Without it, the landlord’s figure is the only one in the room. The council has the same problem. Each time it weighs a new building, somebody asks what rents are nearby. For Clayfield, nobody at city hall can now say.</p><p>Today the only public count of Clayfield rents is the sheet behind this story. It has 900 rows, each with a street, a number of rooms, an asking rent and the date we saw it.</p><p>They took away the only number I could bring to the table. Now it is my word against his, and he owns the building.</p><p>We compared 900 listings posted from May to July 2027 with the city’s last report for Clayfield, using the same room sizes. Marta Oyelaran collected them and Devin Cho checked the math. We sent the housing office our method and asked for its own count.</p><p>Found a mistake? See how we handle corrections.</p>'
+      format: fw_basic
+  apex_featured_image:
+    -
+      alt: 'Drawing of four rent reports on a wall, an empty frame, and a reporter building the fifth from listing cards'
+      title: ''
+      width: 1600
+      height: 500
+      entity: 5b3999e4-829e-5d08-914f-704d56361506
+  apex_published_date:
+    -
+      value: '2027-08-23T17:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6f96a1b8-5aa7-54b1-b7f7-ec833c076b7b
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Clayfield lost its quarterly rent report in spring. Nobody announced it. We rebuilt the number from 900 public listings, and it has gone up by a fifth.</p><p><strong>By Marta Oyelaran.</strong> August 23, 2027</p><p>Reported from Clayfield over nine weeks, with data by Devin Cho.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'More from the Housing desk'
+              options: {  }
+              target_uuid: f4edab05-df2a-5687-b820-7f2eb533e109
+              uri: 'internal:/sections/housing'
+          pb_content_title:
+            -
+              value: 'The rent numbers the city stopped publishing'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bb5cf5b0-f51b-5a9d-aeee-659cf5a6f842
+          bundle: image_wide_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image_wide:
+            -
+              value: 'apex_publication:publication-rent-report-521bc9'
+          pb_content_title:
+            -
+              value: 'Four reports, one gap, and the count we made to fill it. Illustration, not a chart.'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_position:
+            -
+              value: above
+          pb_content_title_tag:
+            -
+              value: div
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-image pb-sl-image--wide hx-sc-gallery-image-wide'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 41a87a53-008c-5535-86ed-d869e930a785
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c29e4ae1-9e4d-5401-920d-f22990acb36f
+                  bundle: link_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_title:
+                    -
+                      value: 'The numbers'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-prose-story-i1
+                  pb_link_section_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 7812003f-587b-5698-b4ee-5853e75fd18a
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: '900 listings'
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#counted'
+                              title: 'How we counted them'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-prose-story-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2fc46202-7e40-59b5-b96e-e2dd28386068
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: '61 owners'
+                          pb_content_link_section_url:
+                            -
+                              title: 'Who owns your building'
+                              options: {  }
+                              target_uuid: e2c76ea4-cf20-5f61-bf72-939145482f31
+                              uri: 'internal:/stories/who-owns-your-building'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-prose-story-i1-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 610ac30f-726f-53a4-b301-976beaf51151
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: '38 cases'
+                          pb_content_link_section_url:
+                            -
+                              title: 'Eviction court, from the back row'
+                              options: {  }
+                              target_uuid: 10c376a9-0080-5151-a269-135bf90f2274
+                              uri: 'internal:/stories/eviction-court-from-the-back-row'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-prose-story-i1-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8058f320-21c0-53ad-8607-d5a6de5b8e28
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: '1,412 pages'
+                          pb_content_link_section_url:
+                            -
+                              title: 'The Eastgate Files'
+                              options: {  }
+                              target_uuid: c2692173-75f1-5a40-b1cd-518f66ceb0b5
+                              uri: 'internal:/sections/the-eastgate-files'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-prose-story-i1-i4
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 4daa2f86-d3ce-5ea5-8082-50c47e0e4ab6
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: '6 steps'
+                          pb_content_link_section_url:
+                            -
+                              title: 'Records request checklist'
+                              options: {  }
+                              target_uuid: 51c5593b-c2f8-521e-a442-fac6df76435f
+                              uri: 'internal:/resources/records-request-checklist'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-prose-story-i1-i5
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bfecf334-4836-5a20-a313-6c3db073b284
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Until this spring, the city’s housing office printed a short report every three months. It gave one number for each neighborhood: what a two-room apartment rents for. Tenants took it to lease renewals. Landlords used it too, and so did council members, who quoted it in hearings about new buildings.</p><p>Then the Clayfield page went blank. There was no notice and no vote. The other neighborhoods stayed where they were, so the gap was easy to miss. We asked the housing office why. It said the Clayfield figures were under review and gave no date for their return.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'A page that went blank'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-prose-story-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8487844c-1960-540a-9fe7-dca26e9f5d1c
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>If the city would not count, we could. For nine weeks we saved every public rental listing we could find in Clayfield: on websites, in shop windows and on the corkboard at the library.</p><p>We took out the repeats, the short furnished stays and the ads with no address. That left 900. For each one we wrote down the street, the number of rooms, the asking rent and the date we saw it. Then a second person checked every line against the saved copy.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'How we rebuilt it'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-prose-story-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6fe41e5f-4c5b-57c3-8158-77e7294f83df
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A two-room apartment in Clayfield now costs a fifth more than it did in the last report the city printed. The climb is not even. Streets near the library rose the most. The older blocks by the river rose the least.</p><p>An asking rent is not the same as a rent paid. People who have stayed in one place for years often pay less than the ads say, and our count cannot see them. What it shows is the price a person would find if they had to move this week.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'What 900 listings say'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-prose-story-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 588bea36-9ceb-5e71-8805-10fd5a3a9563
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A tenant with the old report could put it on the table. Without it, the landlord’s figure is the only one in the room. The council has the same problem. Each time it weighs a new building, somebody asks what rents are nearby. For Clayfield, nobody at city hall can now say.</p><p>Today the only public count of Clayfield rents is the sheet behind this story. It has 900 rows, each with a street, a number of rooms, an asking rent and the date we saw it.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Why one number matters'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-prose-story-i5
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 208e7c87-7f11-557a-a820-6a17e798fd6c
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>They took away the only number I could bring to the table. Now it is my word against his, and he owns the building.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'A Clayfield tenant, at newsroom open hours'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: div
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-pull-quote hx-sc-prose-simple-pull-quote'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1be3e0a0-3d6e-58a7-b2cf-4bd4f983578c
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p id="counted"><strong>Note: how we counted.</strong></p><p>We compared 900 listings posted from May to July 2027 with the city’s last report for Clayfield, using the same room sizes. Marta Oyelaran collected them and Devin Cho checked the math. We sent the housing office our method and asked for its own count.</p><p>Found a mistake? <a href="/about/corrections">See how we handle corrections</a>.</p>'
+              format: fw_full
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--inset hx-sc-intro-simple-inset'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2145873f-ca21-5ea4-84e4-bdfe82362905
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>More from the desk</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All stories'
+              options: {  }
+              target_uuid: 14e327b1-0537-576e-bc5b-ce25e49db035
+              uri: 'internal:/stories'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7578dfb6-14b5-5fdf-9474-b840ecb10dcc
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0987ced8-55a4-5bb5-a4af-6d814ac7f327
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/stories/eviction-court-from-the-back-row">Eviction court, from the back row</a></h3><p>One morning in the county’s busiest courtroom: 38 cases, about four minutes each.</p><p>July 27, 2027</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-links-more-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d7ee6440-dd78-5720-9a6b-8828a0cce5a1
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/stories/who-owns-your-building">Who owns your building</a></h3><p>We traced 4,300 rental addresses to 61 owners. Look up yours.</p><p>August 4, 2027</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-links-more-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e21e6b49-e319-551b-9d89-a488dc81f301
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/sections/the-eastgate-files/the-developer-who-owns-half-of-eastgate">The developer who owns half of Eastgate</a></h3><p>How one family firm came to own every second building in a neighborhood.</p><p>August 2, 2027</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-links-more-2-i3
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--entries hx-sc-features-grid-entries'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__768
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7cbff249-52c3-5011-8bcd-4e348dc5a069
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_publication:publication-form-morning-4d19f9'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 127bbbfa-c856-5048-b39d-31d54ad78cef
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ffde0a1e-05e2-5315-8e1a-2df9294b0e27
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>Nobody pays us to look away.</h2><p>APEX Publication takes no money from developers. The Eastgate investigation cost $61,000 to report, and members covered all of it. Their money pays for:</p><ul><li>Four months of asking for public records</li><li>Two reporters on one story for half a year</li><li>Briefings where members ask the questions</li></ul><p><a href="/subscribe">Join from $8 a month</a></p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-form-email-2-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: cfdb3c95-06ef-5d45-aadd-3aed24c801f1
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Everything Bellhaven needs to know, in your inbox by 6 a.m. on weekdays. Free, written by a person, and one click to leave.</p><ul><li>The main story, told in two minutes</li><li>Public meetings to attend that day</li><li>One public record worth reading</li><li>Corrections, if we made a mistake</li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'The Morning Cadd'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-form-email-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2844fef1-df50-56bc-952b-0839afc42563
+                  bundle: webform_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_webform:
+                    -
+                      target_id: fw_email
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-form-email-2-i3
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--signup hx-sc-features-two-columns-signup'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+  apex_summary:
+    -
+      value: 'Clayfield lost its quarterly rent report in spring. Nobody announced it. We rebuilt the number from 900 public listings, and it has gone up by a fifth.'
+  field_meta_tags:
+    -
+      value: '{"description":"Clayfield lost its quarterly rent report in spring. We rebuilt it from 900 public listings and found rents up by a fifth."}'

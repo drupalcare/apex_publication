@@ -1,0 +1,398 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2a823262-2fe6-583e-85d5-59b0ed1ecf2f
+  bundle: apex_person
+  default_langcode: en
+  depends:
+    20e10247-6473-55bf-b861-cdc86ace3670: file
+    14e327b1-0537-576e-bc5b-ce25e49db035: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Marta Oyelaran'
+  created:
+    -
+      value: 1797816379
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-about-person
+  path:
+    -
+      alias: /about/staff/marta-oyelaran
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Drawn portrait of Marta Oyelaran in the newsroom, in front of shelves of city files'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 20e10247-6473-55bf-b861-cdc86ace3670
+  apex_person_role:
+    -
+      value: 'Housing reporter'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 40730030-ccdc-5a17-b575-d66c86eea7ba
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4ecafa97-8986-5b75-ad47-c911331aa02b
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_publication:publication-person-oyelaran-796f72'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-person-team-bio-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ef32a200-d983-5238-9d2b-ba818ec25ec6
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>Housing reporter</strong></p><p>Marta Oyelaran covers rent, landlords and what the city lets get built. With Devin Cho she spent six months on The Eastgate Files, reading 1,412 pages of city records and counting every planning vote since 2019.</p><p>When the city stopped printing its Clayfield rent report this spring, she rebuilt the number from 900 public listings. She also traced 4,300 rental addresses back to the 61 owners behind them.</p><p>She writes Housing Watch, the newsletter that goes out every Thursday, and is usually at a table by the window during <a href="/events/newsroom-open-hours">open hours</a>.</p><table><tbody><tr><th scope="row">Covers</th><td>Rent, landlords and zoning</td></tr><tr><th scope="row">Writes</th><td>Housing Watch, every Thursday</td></tr><tr><th scope="row">Desk</th><td><a href="/sections/housing">Housing</a></td></tr></tbody></table>'
+                      format: fw_full
+                  pb_content_title:
+                    -
+                      value: 'Marta Oyelaran'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-person-team-bio-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: be746808-c5f3-5d19-9989-7b28310fef4c
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Recent work</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All stories'
+              options: {  }
+              target_uuid: 14e327b1-0537-576e-bc5b-ce25e49db035
+              uri: 'internal:/stories'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 089a4dd6-a9d1-5b34-9ce5-c10abfbc5d81
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 23ae38a7-2b0c-5847-9b66-37a52bcccc43
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/stories/the-rent-numbers-the-city-stopped-publishing">The rent numbers the city stopped publishing</a></h3><p>We rebuilt Clayfield’s missing report from 900 listings.</p><p>August 23, 2027</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-person-links-work-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 74d06f63-b6db-5b67-95d6-7608dd7519bb
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/sections/the-eastgate-files/the-41-times-staff-said-no-and-lost">The 41 times staff said no and lost</a></h3><p>City planners advised against one firm 41 times.</p><p>August 9, 2027. With Devin Cho</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-person-links-work-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3d77116f-3145-5c0e-9b1d-ef96a5d272e5
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/stories/who-owns-your-building">Who owns your building</a></h3><p>4,300 addresses, many company names, 61 owners.</p><p>August 4, 2027</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-person-links-work-2-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9af82c33-677f-5f5f-b0b4-d3c3d3b1d016
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/sections/the-eastgate-files/the-developer-who-owns-half-of-eastgate">The developer who owns half of Eastgate</a></h3><p>How one family firm won 311 of 340 votes.</p><p>August 2, 2027. With Devin Cho</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-person-links-work-2-i4
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--entries hx-sc-features-grid-entries'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__768
+          pb_display_grid_columns:
+            -
+              value: 4
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: be943239-974a-5b8e-8b0d-4b328204a394
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><strong>Know something Marta should look at?</strong></p><p>Write to <a href="mailto:hello@apex-publication.example">hello@apex-publication.example</a> and put her name in the subject line, call the newsroom at (555) 555-0148, or see <a href="/contact">every way to reach us</a>.</p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--inset hx-sc-intro-simple-inset'
+  apex_summary:
+    -
+      value: 'Marta Oyelaran covers rent, landlords and what the city lets get built. With Devin Cho she spent six months on The Eastgate Files, reading 1,412 pages of city records and counting every planning vote since 2019.'
+  field_meta_tags:
+    -
+      value: '{"description":"Marta Oyelaran reports on rent, landlords and planning for APEX Publication, and writes the Housing Watch newsletter."}'

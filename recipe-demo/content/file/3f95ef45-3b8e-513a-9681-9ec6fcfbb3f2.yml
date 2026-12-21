@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 3f95ef45-3b8e-513a-9681-9ec6fcfbb3f2
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: publication-courts-docket-art.png
+  uri:
+    -
+      value: 'public://hatchout/publication-courts-docket-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 14238
+  status:
+    -
+      value: true

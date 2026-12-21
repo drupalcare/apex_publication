@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 20e10247-6473-55bf-b861-cdc86ace3670
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: publication-person-oyelaran-art.png
+  uri:
+    -
+      value: 'public://hatchout/publication-person-oyelaran-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 13290
+  status:
+    -
+      value: true

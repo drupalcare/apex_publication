@@ -1,0 +1,56 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: be1021ba-bb0a-57f6-a554-b1c928475fb3
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    39b4598a-1b62-55fc-be2d-35c839870ab6: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Member briefing: what the Eastgate audit can and cannot do'
+  created:
+    -
+      value: 1796061600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-member-briefing-what-the-eastgate-audit-can-and-cannot-do-2
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"Member briefing: what the Eastgate audit can and cannot do"}'
+  fw_row_figure:
+    -
+      value: '7'
+  fw_row_kicker:
+    -
+      value: Members
+  fw_row_label:
+    -
+      value: 'Sep 2027'
+  fw_row_list:
+    -
+      entity: 39b4598a-1b62-55fc-be2d-35c839870ab6
+  fw_row_text:
+    -
+      value: '<p>Online, 7 p.m. Members get the live session.</p>'
+      format: fw_basic

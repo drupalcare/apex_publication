@@ -1,0 +1,695 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 51c5593b-c2f8-521e-a442-fac6df76435f
+  bundle: apex_resource
+  default_langcode: en
+  depends:
+    8aa036fb-5a1f-583d-969e-c0792a19a6a7: file
+    23b3d76f-21ef-5f27-babf-2a0f102c5482: node
+    ac5b795f-8136-59bd-93df-a68eb2aad862: node
+    c557247d-1da9-51c6-a44e-2f89a9fdc775: node
+    959f3484-d2e5-56ba-9635-33025775a0f3: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Records request checklist'
+  created:
+    -
+      value: 1797816379
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-guide-records-request
+  path:
+    -
+      alias: /resources/records-request-checklist
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Drawing of a records request with two of its three boxes ticked, beside an envelope and a calendar'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 8aa036fb-5a1f-583d-969e-c0792a19a6a7
+  apex_resource_type:
+    -
+      value: guide
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 967b7681-0960-5542-9b78-118334951e30
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Anyone can ask a city office for its papers. You do not need to be a reporter, and you do not need to say why. These are the six steps we follow, in the order we follow them.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Records request checklist'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--lede hx-sc-intro-simple-lede'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 81f3347a-7a37-53ea-b39e-f0a35fd03ce5
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Set aside one hour for the first three.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Six steps'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 21347c50-0de0-5ad3-9218-8ed32962fbf8
+          bundle: wg_steps_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-widget pb-sl-widget--steps hx-sc-facts-widget-steps'
+          wg_content_steps_items:
+            -
+              label: 'Write one question'
+              uri: ''
+              note: 'Say what you want to know in a sentence a neighbor would follow. “Who asked to rezone this block, and when?” can be answered. “Everything about Eastgate” cannot, and it will cost you weeks.'
+              tone: ''
+            -
+              label: 'Find the office that keeps it'
+              uri: ''
+              note: 'Records live where the work was done. Planning keeps applications and staff memos, the clerk keeps minutes, and the housing office keeps inspections. If you are unsure, call and ask who files it.'
+              tone: ''
+            -
+              label: 'Name the record and the dates'
+              uri: ''
+              note: 'Ask for a kind of document between two dates: “staff memos about 12 Harbor Row, January to June 2026.” Short spans come back sooner, and you can always ask for the next one.'
+              tone: ''
+            -
+              label: 'Send it in writing'
+              uri: ''
+              note: 'Use the city’s form or a plain email. Put your question in the subject line, ask for electronic copies, and ask to be told about any charge before work begins.'
+              tone: ''
+            -
+              label: 'Keep a log'
+              uri: ''
+              note: 'Write down the day you sent it, the name of each person who answers, and what they said. Two reporters kept one log for 31 requests. It is how we knew which office to call back.'
+              tone: ''
+            -
+              label: 'Read what comes back'
+              uri: ''
+              note: 'Check the dates against what you asked for. Note every page that is missing or blacked out, then ask in writing why. The gap is sometimes the story.'
+              tone: ''
+          wg_content_steps_layout:
+            -
+              value: connected
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8cc2e1c2-5884-5b9d-94c0-4f1ea273a89e
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Four things people ask us at the workshop.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'When it gets stuck'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8868e5aa-1d89-53cb-a5e6-6daf6887b0a3
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 40d6c40d-cf2d-59df-ba81-30392d8a70df
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_publication:publication-request-letter-c6c1f6'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-guide-records-request-faq-tips-2-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 591e804b-7f5e-5e5d-985b-e2cf04408a40
+                  bundle: accordion_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_section:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 6306705d-28b1-51d9-8e12-a177578e00a6
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 663d84d6-7673-5e81-84eb-cff914936399
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Describe what it would show, and ask the clerk what such a record is called there. Agendas help too: each item lists the papers the council was given, by name. <a href="/resources/how-to-read-a-planning-agenda">Read our guide to agendas</a>.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-guide-records-request-faq-tips-2-i2-i1-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'What if I do not know what the record is called?'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 69061b04-ab8f-5bbc-ab09-f1e5e00bcf13
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 042d6323-2778-5de7-8730-c0f7c9368368
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>It depends on the office and the size of the request. Ours took four months and a lawsuit, for 1,412 pages. A single set of minutes can come the same week. Ask the office for a date and write it in your log.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-guide-records-request-faq-tips-2-i2-i2-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'How long will it take?'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d61bf708-f03a-5134-beba-5b5399a2cccd
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: c4b743fe-8b71-5d21-a0f5-a8ced8ee5ca1
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Ask for the reason in writing, and ask whether part of the record can be released. Then ask for something smaller. This page is a reporter’s habit, not legal advice.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-guide-records-request-faq-tips-2-i2-i3-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'What if they say no?'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 6db21885-e586-5a45-878d-92545ec5bbaa
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 679a6822-8703-54ed-9828-b2d3f2178edc
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Bring it to the newsroom on a Thursday, or <a href="/contact">write to us</a>. A reporter will sit down with you and your draft. You send it yourself, in your own name.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-guide-records-request-faq-tips-2-i2-i4-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'Can you help me with mine?'
+                  pb_display_accor_animated:
+                    -
+                      value: pb__animate_opacity
+                  pb_display_accor_indicator:
+                    -
+                      value: true
+                  pb_display_accor_open_first:
+                    -
+                      value: true
+                  pb_display_accor_show_expand:
+                    -
+                      value: true
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-guide-records-request-faq-tips-2-i2 pb-sl-accordion pb-sl-accordion--faq'
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-two-columns
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 4df384fe-56b5-5133-9dda-2030cf9c6c78
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Keep going'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--quick hx-sc-links-link-quick-links'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7472fcd6-0a9a-5fb0-a71d-05c7e2d13d5b
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'How to read a planning agenda'
+                      options: {  }
+                      target_uuid: 23b3d76f-21ef-5f27-babf-2a0f102c5482
+                      uri: 'internal:/resources/how-to-read-a-planning-agenda'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-guide-records-request-links-guides-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 802cb3ef-dbd8-54a5-b8d4-a48a8c50cac6
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'How to sit in on eviction court'
+                      options: {  }
+                      target_uuid: ac5b795f-8136-59bd-93df-a68eb2aad862
+                      uri: 'internal:/resources/how-to-sit-in-on-eviction-court'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-guide-records-request-links-guides-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 540638de-57ce-5bab-a53f-fadf4aa9d500
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'All our guides'
+                      options: {  }
+                      target_uuid: c557247d-1da9-51c6-a44e-2f89a9fdc775
+                      uri: 'internal:/resources'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-guide-records-request-links-guides-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ebe39ef2-7243-516a-a402-9de7d6ae902c
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Ask us in person on Thursdays'
+                      options: {  }
+                      target_uuid: 959f3484-d2e5-56ba-9635-33025775a0f3
+                      uri: 'internal:/events/newsroom-open-hours'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-guide-records-request-links-guides-i4
+  apex_summary:
+    -
+      value: 'Anyone can ask a city office for its papers. You do not need to be a reporter, and you do not need to say why. These are the six steps we follow, in the order we follow them.'
+  field_meta_tags:
+    -
+      value: '{"description":"Six steps for asking a city office for public records in Bellhaven, from the first question to reading what comes back."}'

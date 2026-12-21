@@ -1,0 +1,31 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:71bc3a1f-861f-5969-af23-79d9d14a7510'
+  module:
+    - apex_block
+    - block_content
+    - system
+  theme:
+    - apex_publication
+third_party_settings:
+  apex_block:
+    block__classes: hx-sc-intro-block-above-search
+id: apex_publication_above_search
+theme: apex_publication
+region: content
+weight: -50
+provider: null
+plugin: 'block_content:71bc3a1f-861f-5969-af23-79d9d14a7510'
+settings:
+  id: 'block_content:71bc3a1f-861f-5969-af23-79d9d14a7510'
+  label: 'Above /search'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /search

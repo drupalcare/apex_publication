@@ -1,0 +1,294 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.fw_row_address
+    - field.storage.node.fw_row_figure
+    - field.storage.node.fw_row_kicker
+    - field.storage.node.fw_row_label
+    - field.storage.node.fw_row_link
+    - field.storage.node.fw_row_text
+    - node.type.fw_list_row
+    - taxonomy.vocabulary.fw_lists
+  module:
+    - link
+    - node
+    - taxonomy
+    - text
+    - user
+    - vvjb
+id: fw_timeline_events
+label: Ledger
+module: views
+description: ''
+tag: ''
+base_table: node_field_data
+base_field: nid
+display:
+  default:
+    id: default
+    display_title: Default
+    display_plugin: default
+    position: 0
+    display_options:
+      title: Ledger
+      fields:
+        kicker:
+          id: kicker
+          table: node__fw_row_kicker
+          field: fw_row_kicker
+          entity_type: node
+          entity_field: fw_row_kicker
+          plugin_id: field
+          label: ''
+          exclude: false
+          element_type: div
+          element_class: vvj-kicker
+          element_default_classes: false
+        figure:
+          id: figure
+          table: node__fw_row_figure
+          field: fw_row_figure
+          entity_type: node
+          entity_field: fw_row_figure
+          plugin_id: field
+          label: ''
+          exclude: true
+          element_default_classes: false
+        label:
+          id: label
+          table: node__fw_row_label
+          field: fw_row_label
+          entity_type: node
+          entity_field: fw_row_label
+          plugin_id: field
+          label: ''
+          exclude: true
+          element_default_classes: false
+        media:
+          id: media
+          table: views
+          field: nothing
+          plugin_id: custom
+          label: ''
+          exclude: false
+          alter:
+            alter_text: true
+            text: '<span>{{ figure }}</span> {{ label }}'
+          element_type: div
+          element_class: vvj-media
+          element_default_classes: false
+          hide_empty: false
+          empty_zero: false
+        address:
+          id: address
+          table: node__fw_row_address
+          field: fw_row_address
+          entity_type: node
+          entity_field: fw_row_address
+          plugin_id: field
+          label: ''
+          exclude: true
+          element_default_classes: false
+          type: link
+          settings:
+            trim_length: 0
+            url_only: true
+            url_plain: true
+            rel: ''
+            target: ''
+        title:
+          id: title
+          table: node_field_data
+          field: title
+          entity_type: node
+          entity_field: title
+          plugin_id: field
+          label: ''
+          exclude: false
+          alter:
+            make_link: true
+            path: '{{ address }}'
+          element_type: h3
+          element_class: vvj-title
+          element_default_classes: false
+          type: string
+          settings:
+            link_to_entity: false
+        summary:
+          id: summary
+          table: node__fw_row_text
+          field: fw_row_text
+          entity_type: node
+          entity_field: fw_row_text
+          plugin_id: field
+          label: ''
+          exclude: false
+          element_type: div
+          element_class: vvj-summary
+          element_default_classes: false
+        link:
+          id: link
+          table: node__fw_row_link
+          field: fw_row_link
+          entity_type: node
+          entity_field: fw_row_link
+          plugin_id: field
+          label: ''
+          exclude: false
+          element_type: div
+          element_class: vvj-link
+          element_default_classes: false
+      pager:
+        type: none
+        options:
+          offset: 0
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: tag
+        options: {  }
+      sorts:
+        created:
+          id: created
+          table: node_field_data
+          field: created
+          entity_type: node
+          entity_field: created
+          plugin_id: date
+          order: DESC
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          entity_type: node
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          entity_type: node
+          entity_field: type
+          plugin_id: bundle
+          value:
+            fw_list_row: fw_list_row
+          group: 1
+        langcode:
+          id: langcode
+          table: node_field_data
+          field: langcode
+          relationship: none
+          group_type: group
+          admin_label: ''
+          entity_type: node
+          entity_field: langcode
+          plugin_id: language
+          operator: in
+          value:
+            '***LANGUAGE_language_content***': '***LANGUAGE_language_content***'
+          group: 1
+          exposed: false
+        tid:
+          id: tid
+          table: taxonomy_term_data
+          field: uuid
+          relationship: hx_term_tid
+          group_type: group
+          admin_label: ''
+          plugin_id: string
+          operator: '='
+          value: b93f294d-984b-5293-a20d-ec935465025d
+          group: 1
+          exposed: false
+          is_grouped: false
+      style:
+        type: views_vvjb
+        options:
+          grouping: {  }
+          orientation: vertical
+          items_small: 2
+          items_big: 3
+          gap: 0
+          item_width: 0
+          looping: true
+          slide_time: 0
+          navigation: arrows
+          dot_style: circle
+          breakpoints: '576'
+          show_play_pause: true
+          show_progress_bar: true
+          show_page_counter: true
+          enable_keyboard_nav: true
+          enable_touch_swipe: true
+          enable_pause_on_hover: true
+          pause_on_reduced_motion: true
+          enable_deeplink: false
+          vvj_pattern: vvjb_ledger
+          scrollable_dots_width: 0
+      row:
+        type: fields
+        options:
+          default_field_elements: false
+          inline: {  }
+          separator: ''
+          hide_empty: false
+      query:
+        type: views_query
+        options: {  }
+      relationships:
+        hx_term_tid:
+          id: hx_term_tid
+          table: node_field_data
+          field: term_node_tid
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: node_term_data
+          required: true
+          vids:
+            fw_lists: fw_lists
+      display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:field.storage.node.fw_row_address'
+        - 'config:field.storage.node.fw_row_figure'
+        - 'config:field.storage.node.fw_row_kicker'
+        - 'config:field.storage.node.fw_row_label'
+        - 'config:field.storage.node.fw_row_link'
+        - 'config:field.storage.node.fw_row_text'
+  block_main:
+    id: block_main
+    display_title: Ledger
+    display_plugin: block
+    position: 1
+    display_options:
+      display_extenders: {  }
+      block_description: Ledger
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:field.storage.node.fw_row_address'
+        - 'config:field.storage.node.fw_row_figure'
+        - 'config:field.storage.node.fw_row_kicker'
+        - 'config:field.storage.node.fw_row_label'
+        - 'config:field.storage.node.fw_row_link'
+        - 'config:field.storage.node.fw_row_text'

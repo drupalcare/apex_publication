@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.fw_row_label
+    - node.type.fw_list_row
+id: node.fw_list_row.fw_row_label
+field_name: fw_row_label
+entity_type: node
+bundle: fw_list_row
+label: 'Second small label'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

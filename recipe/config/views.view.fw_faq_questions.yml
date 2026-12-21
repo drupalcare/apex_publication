@@ -1,0 +1,219 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.apex_faq_answer
+    - field.storage.node.apex_featured_image
+    - node.type.apex_faq
+  module:
+    - image
+    - node
+    - text
+    - user
+    - vvja
+id: fw_faq_questions
+label: Answers
+module: views
+description: ''
+tag: ''
+base_table: node_field_data
+base_field: nid
+display:
+  default:
+    id: default
+    display_title: Default
+    display_plugin: default
+    position: 0
+    display_options:
+      title: Answers
+      fields:
+        image:
+          id: image
+          table: node__apex_featured_image
+          field: apex_featured_image
+          entity_type: node
+          entity_field: apex_featured_image
+          plugin_id: field
+          label: ''
+          exclude: true
+          element_class: ''
+          element_default_classes: false
+        title:
+          id: title
+          table: node_field_data
+          field: title
+          entity_type: node
+          entity_field: title
+          plugin_id: field
+          label: ''
+          exclude: true
+          element_type: span
+          element_class: vvj-title
+          element_default_classes: false
+          type: string
+          settings:
+            link_to_entity: false
+        summary:
+          id: summary
+          table: node__apex_faq_answer
+          field: apex_faq_answer
+          entity_type: node
+          entity_field: apex_faq_answer
+          plugin_id: field
+          label: ''
+          exclude: true
+          element_type: div
+          element_class: vvj-summary
+          element_default_classes: false
+        counter:
+          id: counter
+          table: views
+          field: counter
+          plugin_id: counter
+          label: ''
+          exclude: true
+          counter_start: 1
+        nothing:
+          id: nothing
+          table: views
+          field: nothing
+          plugin_id: custom
+          label: ''
+          exclude: false
+          alter:
+            alter_text: true
+            text: '<span class="vvj-num">0{{ counter }}</span><span class="vvj-title">{{ title }}</span>'
+          element_class: ''
+          element_default_classes: false
+          hide_empty: false
+          empty_zero: false
+        nothing_1:
+          id: nothing_1
+          table: views
+          field: nothing
+          plugin_id: custom
+          label: ''
+          exclude: false
+          alter:
+            alter_text: true
+            text: '<div class="vvj-summary">{{ summary }}</div><p class="vvj-kicker"></p>'
+          element_class: ''
+          element_default_classes: false
+          hide_empty: false
+          empty_zero: false
+      pager:
+        type: none
+        options:
+          offset: 0
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: tag
+        options: {  }
+      sorts:
+        created:
+          id: created
+          table: node_field_data
+          field: created
+          entity_type: node
+          entity_field: created
+          plugin_id: date
+          order: DESC
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          entity_type: node
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          entity_type: node
+          entity_field: type
+          plugin_id: bundle
+          value:
+            apex_faq: apex_faq
+          group: 1
+        langcode:
+          id: langcode
+          table: node_field_data
+          field: langcode
+          relationship: none
+          group_type: group
+          admin_label: ''
+          entity_type: node
+          entity_field: langcode
+          plugin_id: language
+          operator: in
+          value:
+            '***LANGUAGE_language_content***': '***LANGUAGE_language_content***'
+          group: 1
+          exposed: false
+      style:
+        type: views_vvja
+        options:
+          single_toggle: true
+          global_toggle: false
+          expand_default: first
+          transition_speed: 0.4
+          animation: none
+          enable_css: false
+          exclusive_panel: false
+          accordion_item_width: 0
+          pane_padding: 0
+          panel_gap: 0
+          enable_deeplink: true
+          deeplink_identifier: faq
+          svg_expand_content: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="6 8.59 12 7.41" fill="currentColor" aria-hidden="true"><path d="M16.59 8.59 12 13.17 7.41 8.59 6 10l6 6 6-6z"/></svg>'
+          svg_collapse_content: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="6 8.59 12 7.41" fill="currentColor" aria-hidden="true"><path d="M16.59 8.59 12 13.17 7.41 8.59 6 10l6 6 6-6z"/></svg>'
+          svg_expand_all: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="7.41 3 9.17 18" fill="currentColor" aria-hidden="true"><path d="M12 5.83 15.17 9l1.41-1.41L12 3 7.41 7.59 8.83 9 12 5.83zm0 12.34L8.83 15l-1.41 1.41L12 21l4.59-4.59L15.17 15 12 18.17z"/></svg>'
+          svg_collapse_all: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="7.41 4 9.17 16" fill="currentColor" aria-hidden="true"><path d="M7.41 18.59 8.83 20 12 16.83 15.17 20l1.41-1.41L12 14l-4.59 4.59zm9.18-13.18L15.17 4 12 7.17 8.83 4 7.41 5.41 12 10l4.59-4.59z"/></svg>'
+          vvj_pattern: vvja_faq
+      row:
+        type: fields
+        options:
+          default_field_elements: false
+          inline: {  }
+          separator: ''
+          hide_empty: false
+      query:
+        type: views_query
+        options: {  }
+      display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:field.storage.node.apex_faq_answer'
+        - 'config:field.storage.node.apex_featured_image'
+  block_main:
+    id: block_main
+    display_title: Answers
+    display_plugin: block
+    position: 1
+    display_options:
+      display_extenders: {  }
+      block_description: Answers
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:field.storage.node.apex_faq_answer'
+        - 'config:field.storage.node.apex_featured_image'

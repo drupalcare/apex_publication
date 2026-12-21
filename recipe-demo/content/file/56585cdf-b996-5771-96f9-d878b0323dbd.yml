@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 56585cdf-b996-5771-96f9-d878b0323dbd
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: publication-listen-parcels-art.png
+  uri:
+    -
+      value: 'public://hatchout/publication-listen-parcels-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 17560
+  status:
+    -
+      value: true

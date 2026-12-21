@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f1e0e40a-4491-5bdf-940e-b350799abfb6
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'How do you count things?'
+  created:
+    -
+      value: 1796072400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-how-do-you-count-things
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Twice. Two people marked all 340 Eastgate votes without seeing each other’s sheet, then compared them line by line. When we publish a number, we say where it came from, so that you can check it. <a href="/resources">Learn to do it yourself</a>.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'How do you count things?'

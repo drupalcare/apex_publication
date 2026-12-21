@@ -1,0 +1,28 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:640ac720-1a8d-52b2-aae9-71630175561c'
+  module:
+    - apex_block
+    - block_content
+  theme:
+    - apex_publication
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-footer-block-block-footer-first-one
+id: apex_publication_footer_first_1
+theme: apex_publication
+region: footer_first
+weight: 0
+provider: null
+plugin: 'block_content:640ac720-1a8d-52b2-aae9-71630175561c'
+settings:
+  id: 'block_content:640ac720-1a8d-52b2-aae9-71630175561c'
+  label: 'The newsroom'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility: {  }

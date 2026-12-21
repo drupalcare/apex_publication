@@ -1,0 +1,60 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f17bb1c6-b5be-5b17-833b-821d44735923
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    959f3484-d2e5-56ba-9635-33025775a0f3: node
+    b93f294d-984b-5293-a20d-ec935465025d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Newsroom open hours'
+  created:
+    -
+      value: 1796108400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-newsroom-open-hours-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Newsroom open hours'
+      options: {  }
+      target_uuid: 959f3484-d2e5-56ba-9635-33025775a0f3
+      uri: 'internal:/events/newsroom-open-hours'
+  fw_row_figure:
+    -
+      value: '9'
+  fw_row_kicker:
+    -
+      value: 'At the newsroom'
+  fw_row_label:
+    -
+      value: 'Sep 2027'
+  fw_row_list:
+    -
+      entity: b93f294d-984b-5293-a20d-ec935465025d
+  fw_row_text:
+    -
+      value: '<p>118 Harbor Row, 4 to 6 p.m. Bring a question or a document.</p>'
+      format: fw_basic

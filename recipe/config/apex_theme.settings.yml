@@ -1,0 +1,213 @@
+favicon:
+  use_default: true
+features:
+  comment_user_picture: true
+  comment_user_verification: true
+  favicon: true
+  logo: true
+  name: true
+  node_user_picture: true
+  slogan: true
+logo:
+  use_default: true
+theme_settings__header_logo_alt: null
+theme_settings__front_site_name_h1_on: true
+a11y__aria_top_on: false
+a11y__aria_top_label: ''
+a11y__aria_bottom_on: false
+a11y__aria_bottom_label: ''
+a11y__aria_footer_on: false
+a11y__aria_footer_label: ''
+a11y__aria_hero_on: false
+a11y__aria_hero_label: ''
+a11y__aria_highlight_on: false
+a11y__aria_highlight_label: ''
+a11y__aria_header_on: false
+a11y__aria_header_label: ''
+a11y__aria_nav_primary_on: false
+a11y__aria_nav_primary_label: ''
+a11y__aria_nav_footer_on: false
+a11y__aria_nav_footer_label: ''
+a11y__aria_nav_offcanvas_on: false
+a11y__aria_nav_offcanvas_label: ''
+a11y__aria_copyright_on: false
+a11y__aria_copyright_label: ''
+a11y__aria_main_on: false
+a11y__aria_main_label: ''
+a11y__aria_sidebar_first_on: false
+a11y__aria_sidebar_first_label: ''
+a11y__aria_sidebar_second_on: false
+a11y__aria_sidebar_second_label: ''
+a11y__skip_header_on: true
+a11y__skip_navigation_on: true
+a11y__skip_main_on: true
+a11y__skip_footer_on: true
+back_to_top__progress_on: true
+back_to_top__disable_authenticated_on: false
+back_to_top__hide_below_width_value: 0
+back_to_top__scroll_threshold_value: 400
+back_to_top__position: bottom-right
+back_to_top__shape: circle
+back_to_top__style: solid
+back_to_top__icon: arrow-up
+back_to_top__margin_vertical_value: 24
+back_to_top__margin_horizontal_value: 24
+back_to_top__scroll_duration_value: 500
+back_to_top__button_size_value: 48
+back_to_top__border_size_value: 2
+back_to_top__icon_size_value: 24
+back_to_top__progress_size_value: 3
+back_to_top__background_color: '#1c1917'
+back_to_top__border_color: '#1c1917'
+back_to_top__icon_color: '#ffffff'
+back_to_top__progress_color: '#2563eb'
+back_to_top__hover_color: '#2563eb'
+breadcrumb__current_page_on: true
+breadcrumb__parents_on: false
+breadcrumb__scroll_on: true
+font__awesome: none
+font__awesome_local_on: false
+font__material_symbols: none
+font__material_symbols_local_on: false
+font__global_local_on: false
+font__heading_local_on: false
+font__global: null
+font__heading: null
+font__site_name: null
+font__title: null
+font__special: null
+font__import_url_1: null
+font__import_url_2: null
+font__import_url_3: null
+form__inline_field_types_list:
+  - entity_reference
+  - list_string
+  - list_integer
+  - list_float
+  - link
+  - email
+  - telephone
+  - string
+form__elements_auto_on: true
+form__border_width_value: 1.0
+form__border_width_unit: px
+form__border_style: solid
+form__border_radius_value: 4.0
+form__border_radius_unit: px
+form__padding_inline_value: 12.0
+form__padding_inline_unit: px
+form__padding_block_value: 8.0
+form__padding_block_unit: px
+layout__collapse_on: false
+layout__mobile_order: left_main_right
+layout__top_2col: apex-grid-1-1
+layout__top_3col: apex-grid-1-1-1
+layout__main_3col: apex-grid-1-2-1
+layout__bottom_2col: apex-grid-1-1
+layout__bottom_3col: apex-grid-1-1-1
+layout__bottom_4col: apex-grid-1-1-1-1
+layout__footer_2col: apex-grid-1-1
+layout__footer_3col: apex-grid-1-1-1
+off_canvas__position: right
+off_canvas__animation_speed: 400
+off_canvas__zindex: 5001
+off_canvas__width_sm_min: 288
+off_canvas__width_sm_max: 352
+off_canvas__width_lg_min: 400
+off_canvas__width_lg_max: 576
+off_canvas__trigger_svg: ''
+overlay_search__use_default_trigger: true
+overlay_search__custom_triggers: ''
+overlay_search__trigger_svg: ''
+overlay_search__animation_duration: 300
+overlay_search__close_on_escape: true
+overlay_search__close_on_outside_click: true
+overlay_search__focus_trap: true
+overlay_search__announce_to_screen_readers: true
+overlay_search__return_focus_on_close: true
+overlay_search__auto_focus_input: true
+overlay_search__content_max_width_value: 1100.0
+overlay_search__content_max_width_unit: px
+overlay_search__content_max_height_value: 500.0
+overlay_search__content_max_height_unit: px
+overlay_search__content_margin_top_value: 74.0
+overlay_search__content_margin_top_unit: px
+overlay_search__z_index: 5000
+overlay_search__background_opacity: 100
+schemes__category: enterprise
+schemes__active: enterprise-charcoal
+schemes__mode: light
+style__login_centered_on: true
+style__flip_header_menu_on: false
+style__breadcrumb_before_title_on: false
+style__title_align: left
+style__nav_sticky_on: true
+style__top_border_width: 1
+style__top_border_style: solid
+style__top_border_color: null
+style__top_border_radius: 0
+style__main_border_width: 1
+style__main_border_style: solid
+style__main_border_color: null
+style__main_border_radius: 0
+style__bottom_border_width: 1
+style__bottom_border_style: solid
+style__bottom_border_color: null
+style__bottom_border_radius: 0
+style__footer_border_width: 1
+style__footer_border_style: solid
+style__footer_border_color: null
+style__footer_border_radius: 0
+style__top_first_align: region-left
+style__top_second_align: region-left
+style__top_third_align: region-left
+style__sidebar_first_align: region-left
+style__content_align: region-left
+style__sidebar_second_align: region-left
+style__bottom_first_align: region-left
+style__bottom_second_align: region-left
+style__bottom_third_align: region-left
+style__bottom_fourth_align: region-left
+style__footer_first_align: region-left
+style__footer_second_align: region-left
+style__footer_third_align: region-left
+style__top_first_valign: start
+style__top_second_valign: start
+style__top_third_valign: start
+style__sidebar_first_valign: start
+style__content_valign: start
+style__sidebar_second_valign: start
+style__bottom_first_valign: start
+style__bottom_second_valign: start
+style__bottom_third_valign: start
+style__bottom_fourth_valign: start
+style__footer_first_valign: start
+style__footer_second_valign: start
+style__footer_third_valign: start
+typography__base_size_value: 16.0
+typography__base_size_unit: px
+typography__line_height: 1.5
+typography__site_name_font_size_sm: 24.0
+typography__site_name_font_size_lg: 36.0
+typography__site_name_unit: px
+typography__title_font_size_sm: 24.0
+typography__title_font_size_lg: 36.0
+typography__title_unit: px
+typography__fluid_auto_on: true
+typography__site_name_auto_on: true
+typography__title_auto_on: true
+typography__date_format: apex_date_l
+width__global_value: 1400.0
+width__global_unit: px
+width__region_padding_block_auto_on: true
+width__region_padding_block_value: 24.0
+width__region_padding_block_unit: px
+width__region_padding_inline_auto_on: true
+width__region_padding_inline_value: 16.0
+width__region_padding_inline_unit: px
+width__container_gap_auto_on: true
+width__container_gap_value: 24.0
+width__container_gap_unit: px
+width__per_type_on: false
+width__per_node_on: false
+color_editor__on: true

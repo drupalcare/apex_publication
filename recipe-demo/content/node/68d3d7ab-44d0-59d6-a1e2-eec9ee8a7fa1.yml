@@ -1,0 +1,54 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 68d3d7ab-44d0-59d6-a1e2-eec9ee8a7fa1
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    10c376a9-0080-5151-a269-135bf90f2274: node
+    94dc13c1-5817-54f2-8f7a-186bc7a268f3: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The courtroom'
+  created:
+    -
+      value: 1796022000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-courtroom
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_link:
+    -
+      title: 'Eviction court, from the back row'
+      options: {  }
+      target_uuid: 10c376a9-0080-5151-a269-135bf90f2274
+      uri: 'internal:/stories/eviction-court-from-the-back-row'
+  fw_row_list:
+    -
+      entity: 94dc13c1-5817-54f2-8f7a-186bc7a268f3
+  fw_row_tab:
+    -
+      value: 'The courtroom'
+  fw_row_text:
+    -
+      value: '<h3>One morning, 38 cases</h3><p>We sat in the back row of the county''s busiest courtroom and wrote down every case. The average hearing took four minutes, and most tenants were gone before the next name was called.</p><p><a href="/sections/housing">Housing, where evictions begin</a></p><p><a href="/about/staff">Staff and masthead</a></p><p><a href="/about/staff/callum-rees">Callum Rees</a></p>'
+      format: fw_basic

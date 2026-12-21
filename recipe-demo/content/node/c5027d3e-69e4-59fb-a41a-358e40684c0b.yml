@@ -1,0 +1,54 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c5027d3e-69e4-59fb-a41a-358e40684c0b
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    e7a5ff20-ba2a-5e3c-bce8-fb30acd384e5: node
+    72f5e208-bc4b-541c-9417-15af46c90f5d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The closure'
+  created:
+    -
+      value: 1796000400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-closure
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_link:
+    -
+      title: 'Stop calling it a shipyard closure'
+      options: {  }
+      target_uuid: e7a5ff20-ba2a-5e3c-bce8-fb30acd384e5
+      uri: 'internal:/stories/stop-calling-it-a-shipyard-closure'
+  fw_row_list:
+    -
+      entity: 72f5e208-bc4b-541c-9417-15af46c90f5d
+  fw_row_tab:
+    -
+      value: 'The closure'
+  fw_row_text:
+    -
+      value: '<h3>Four hundred jobs</h3><p>Four hundred jobs went when the yard closed, and almost none were shipyard jobs. That one word decided who qualified for retraining money. Begin here.</p><p><a href="/sections/transport">Transport, where the late shift gets home</a></p><p><a href="/about/staff">Hugh Danvers</a></p><p><a href="/subscribe">Subscribe</a></p>'
+      format: fw_basic

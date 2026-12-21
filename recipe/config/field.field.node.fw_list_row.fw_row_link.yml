@@ -1,0 +1,22 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.fw_row_link
+    - node.type.fw_list_row
+  module:
+    - link
+id: node.fw_list_row.fw_row_link
+field_name: fw_row_link
+entity_type: node
+bundle: fw_list_row
+label: Link
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 17
+field_type: link

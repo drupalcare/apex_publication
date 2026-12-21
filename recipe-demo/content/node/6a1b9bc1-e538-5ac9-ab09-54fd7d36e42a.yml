@@ -1,0 +1,818 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6a1b9bc1-e538-5ac9-ab09-54fd7d36e42a
+  bundle: apex_article
+  default_langcode: en
+  depends:
+    6661e695-8012-5db7-9a70-8cfceb7d7257: file
+    de4c80bc-cd99-5ebe-8fd0-d8f9c65573ab: node
+    4fedb2d3-92fb-5e4b-9087-060bfd5c2c53: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Two Rivers: the Mill End food issue'
+  created:
+    -
+      value: 1797816379
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-two-rivers-issue
+  path:
+    -
+      alias: /podcasts/two-rivers-mill-end-food-issue
+      langcode: en
+  apex_article_reading_time:
+    -
+      value: 2
+  apex_body:
+    -
+      value: '<p>Fen Adeyemi spends a Saturday at the market and asks every stall the same question: who still grows this here?</p><h2>48 minutes, one market</h2><p>A Saturday, many stalls and one question. Fen Adeyemi walks the market from the first table to the last and listens to the answers, and to the noise between them.</p><h2>Notes and transcript</h2><p>What we said, and how we know.</p><p>Two Rivers follows what Bellhaven grows, cooks and sells, one neighborhood at a time. This issue stays at the Mill End market for a whole morning.</p><p>At each stall Fen asks the same question: who still grows this here? Some answers are a farm name, some are a shrug, and one is a very long story about a pear tree.</p><p>Nothing in the episode is a recommendation or a rating. It is a record of one Saturday.</p><p>Fen Adeyemi: It is seven in the morning and the bread table is already out. I am going to ask everyone the same thing.</p><p>Baker: Go on.</p><p>Fen Adeyemi: Who grew the wheat?</p><p>Baker: The wheat is not from here. The apples are. Ask me about the apples.</p><p>Where a seller named a farm, we looked for it on a map. Where we could not find it, the episode says so.</p>'
+      format: fw_basic
+  apex_featured_image:
+    -
+      alt: 'Drawing of two sellers at a market stall with bread, apples and fish'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 6661e695-8012-5db7-9a70-8cfceb7d7257
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a9a9b133-ebcc-5f5f-90b0-663dd84e4533
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Fen Adeyemi spends a Saturday at the market and asks every stall the same question: who still grows this here?</p><p>Hosted by Fen Adeyemi. August 14, 2027</p><p>Recorded at the Mill End market. 48 minutes.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'See all podcasts'
+              options: {  }
+              target_uuid: de4c80bc-cd99-5ebe-8fd0-d8f9c65573ab
+              uri: 'internal:/podcasts'
+          pb_content_title:
+            -
+              value: 'Two Rivers: the Mill End food issue'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9f6753b2-3c02-5ded-9753-98661aa2df93
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4e52f25c-554f-54f0-8f57-6f68391bb258
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_publication:publication-podcast-two-rivers-59323f'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-two-rivers-issue-audio-and-facts-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 847ddc02-c19a-5a63-b21f-67d9ed2ae3ab
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A Saturday, many stalls and one question. Fen Adeyemi walks the market from the first table to the last and listens to the answers, and to the noise between them.</p><dl><dt>Show</dt><dd>Two Rivers</dd><dt>Host</dt><dd>Fen Adeyemi</dd><dt>Length</dt><dd>48 minutes</dd><dt>Recorded</dt><dd>The Mill End market, a Saturday morning</dd></dl>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: '48 minutes, one market'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-two-rivers-issue-audio-and-facts-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 94ba0653-ad45-5108-b400-afb4004acd12
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>What we said, and how we know.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Notes and transcript'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7f1db0d9-d34f-5bd8-ba7b-bd6451d8d16e
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b1767737-5851-58b5-9947-aea861d74226
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f8a742da-9b0d-5559-aae0-02cd265209f2
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Two Rivers follows what Bellhaven grows, cooks and sells, one neighborhood at a time. This issue stays at the Mill End market for a whole morning.</p><p>At each stall Fen asks the same question: who still grows this here? Some answers are a farm name, some are a shrug, and one is a very long story about a pear tree.</p><p>Nothing in the episode is a recommendation or a rating. It is a record of one Saturday.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'One question at every stall'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-two-rivers-issue-notes-and-transcript-2-i1-i1
+                  pb_content_tab_name:
+                    -
+                      value: Notes
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 69c80d89-2a6c-5722-a849-223c71844ea1
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f9ae6b04-ac8a-5d71-9366-5398c6f61542
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Fen Adeyemi: It is seven in the morning and the bread table is already out. I am going to ask everyone the same thing.</p><p>Baker: Go on.</p><p>Fen Adeyemi: Who grew the wheat?</p><p>Baker: The wheat is not from here. The apples are. Ask me about the apples.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'The first two minutes'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-two-rivers-issue-notes-and-transcript-2-i2-i1
+                  pb_content_tab_name:
+                    -
+                      value: Transcript
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b58d4888-b995-54d6-b2ff-8cb19a7fcefa
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: c64a76dd-de23-51fe-9ab3-06b5e9facae2
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: "<ul><li>The market's list of stall holders</li><li>Each seller's own answer, recorded</li><li>Maps of the farms they named</li></ul><p>Where a seller named a farm, we looked for it on a map. Where we could not find it, the episode says so.</p>"
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Read how we check what we hear.'
+                              options: {  }
+                              target_uuid: 4fedb2d3-92fb-5e4b-9087-060bfd5c2c53
+                              uri: 'internal:/about/ethics-and-standards'
+                          pb_content_title:
+                            -
+                              value: 'What we checked'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-two-rivers-issue-notes-and-transcript-2-i3-i1
+                  pb_content_tab_name:
+                    -
+                      value: 'Records used'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--text pb-sl-tabs--vertical hx-sc-tabs-text-side'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_opacity
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 627f0ab7-81d3-522c-9682-adad74235102
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>More to hear</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All podcasts'
+              options: {  }
+              target_uuid: de4c80bc-cd99-5ebe-8fd0-d8f9c65573ab
+              uri: 'internal:/podcasts'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d379422b-c920-5912-9acf-77b148e809dc
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8af1057b-f391-51c4-ac85-ceeba114fe8c
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: dc367cd3-af52-5ecd-9b86-9a7724ed0fe8
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_publication:publication-podcast-daily-59bb6e'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-two-rivers-issue-more-episodes-2-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f7898eae-1af4-50f9-9f92-b82eb5164125
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3><a href="/podcasts/bellhaven-daily">Bellhaven Daily</a></h3><p>Fifteen minutes of local news, ready when your coffee is.</p><p>August 23, 2027</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-two-rivers-issue-more-episodes-2-i1-i2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-two-rivers-issue-more-episodes-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: df3d3b39-a74e-5219-b227-e0cd2b306a81
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 9bb483ac-dd17-5fb3-be64-85266fa9199b
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_publication:publication-listen-room-d53d09'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-two-rivers-issue-more-episodes-2-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1dd6a6f3-298e-5e96-be8f-3ad93559e297
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3><a href="/podcasts/the-room-where-the-vote-changed">The Room Where the Vote Changed</a></h3><p>Nine council members, one long evening, and the hour when the count moved.</p><p>August 19, 2027</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-two-rivers-issue-more-episodes-2-i2-i2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-two-rivers-issue-more-episodes-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2c10d7b3-936c-5f4f-918b-e271fe1a70be
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d30a32f4-fee4-5327-89be-2f35c6f46adc
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_publication:publication-listen-series-350d0a'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-two-rivers-issue-more-episodes-2-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 14d7b123-2f02-5b76-90d3-67252ea10ea2
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3><a href="/sections/the-eastgate-files">The Eastgate Files, in print</a></h3><p>All eight parts, with the dates and the records behind them.</p><p>August 2 to 23, 2027</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-two-rivers-issue-more-episodes-2-i3-i2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-two-rivers-issue-more-episodes-2-i3
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--entries hx-sc-features-grid-entries'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__768
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 20
+  apex_summary:
+    -
+      value: 'Fen Adeyemi spends a Saturday at the market and asks every stall the same question: who still grows this here?'
+  field_meta_tags:
+    -
+      value: '{"description":"Two Rivers, August 14, 2027: Fen Adeyemi spends a Saturday at the Mill End market and asks every stall the same question. 48 minutes."}'

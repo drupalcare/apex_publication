@@ -1,0 +1,60 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 84482215-506b-5d14-b304-d79b7b5afc70
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    e7a5ff20-ba2a-5e3c-bce8-fb30acd384e5: node
+    c182a725-503d-55b6-b204-2a9004cf9540: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Stop calling it a shipyard closure'
+  created:
+    -
+      value: 1796137200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-stop-calling-it-a-shipyard-closure
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Stop calling it a shipyard closure'
+      options: {  }
+      target_uuid: e7a5ff20-ba2a-5e3c-bce8-fb30acd384e5
+      uri: 'internal:/stories/stop-calling-it-a-shipyard-closure'
+  fw_row_facet:
+    -
+      value: business-and-labor
+  fw_row_kicker:
+    -
+      value: 'Business and Labor'
+  fw_row_label:
+    -
+      value: 'By Hugh Danvers. August 17, 2027'
+  fw_row_list:
+    -
+      entity: c182a725-503d-55b6-b204-2a9004cf9540
+  fw_row_text:
+    -
+      value: '<p>Four hundred jobs went. Almost none were shipyard jobs, and that decided who got help.</p>'
+      format: fw_basic

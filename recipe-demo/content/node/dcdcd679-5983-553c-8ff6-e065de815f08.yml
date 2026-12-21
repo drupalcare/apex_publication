@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: dcdcd679-5983-553c-8ff6-e065de815f08
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    39b4598a-1b62-55fc-be2d-35c839870ab6: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Records request workshop'
+  created:
+    -
+      value: 1796054400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-records-request-workshop-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '16'
+  fw_row_kicker:
+    -
+      value: Workshop
+  fw_row_label:
+    -
+      value: 'Sep 2027'
+  fw_row_list:
+    -
+      entity: 39b4598a-1b62-55fc-be2d-35c839870ab6
+  fw_row_text:
+    -
+      value: '<p>Clayfield Library, room B, 6 to 8 p.m. Free.</p>'
+      format: fw_basic

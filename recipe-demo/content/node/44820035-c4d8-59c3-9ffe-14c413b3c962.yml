@@ -1,0 +1,57 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 44820035-c4d8-59c3-9ffe-14c413b3c962
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    c2692173-75f1-5a40-b1cd-518f66ceb0b5: node
+    2c2c778e-bc0b-5934-8328-6c83b26e5d38: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'One firm, 340 votes'
+  created:
+    -
+      value: 1796043600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-one-firm-340-votes
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: 'Eight parts'
+  fw_row_link:
+    -
+      title: 'Open the Eastgate Files'
+      options: {  }
+      target_uuid: c2692173-75f1-5a40-b1cd-518f66ceb0b5
+      uri: 'internal:/sections/the-eastgate-files'
+  fw_row_list:
+    -
+      entity: 2c2c778e-bc0b-5934-8328-6c83b26e5d38
+  fw_row_tab:
+    -
+      value: 'The investigation'
+  fw_row_text:
+    -
+      value: '<ul><li><a href="/sections/the-eastgate-files">The Eastgate Files, from the start</a></li><li><a href="/sections/the-eastgate-files#parts">Nine acres and the map that changed four times</a></li><li><a href="/sections/the-eastgate-files#reported">How we counted 340 votes</a></li><li><a href="/sections/the-eastgate-files#impact">What has changed since</a></li></ul><p>Two reporters spent six months on one question a reader asked at a library: why does everything get approved? Begin here if you are new to the story.</p>'
+      format: fw_basic

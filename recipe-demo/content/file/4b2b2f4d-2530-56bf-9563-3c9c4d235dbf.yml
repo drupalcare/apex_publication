@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 4b2b2f4d-2530-56bf-9563-3c9c4d235dbf
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: publication-desk-business-art.png
+  uri:
+    -
+      value: 'public://hatchout/publication-desk-business-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 21882
+  status:
+    -
+      value: true

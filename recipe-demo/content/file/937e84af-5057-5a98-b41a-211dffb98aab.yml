@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 937e84af-5057-5a98-b41a-211dffb98aab
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: publication-podcast-episode-art.png
+  uri:
+    -
+      value: 'public://hatchout/publication-podcast-episode-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 26137
+  status:
+    -
+      value: true

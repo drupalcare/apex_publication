@@ -1,0 +1,68 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7ebd12bc-de3a-54fa-abd9-0853c3b9ad36
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    5741166f-17e3-5f7d-bd83-588ccf7c152a: node
+    5b3999e4-829e-5d08-914f-704d56361506: file
+    c182a725-503d-55b6-b204-2a9004cf9540: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The rent numbers the city stopped publishing'
+  created:
+    -
+      value: 1796148000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-rent-numbers-the-city-stopped-publishing
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'The rent numbers the city stopped publishing'
+      options: {  }
+      target_uuid: 5741166f-17e3-5f7d-bd83-588ccf7c152a
+      uri: 'internal:/stories/the-rent-numbers-the-city-stopped-publishing'
+  fw_row_facet:
+    -
+      value: housing
+  fw_row_image:
+    -
+      alt: 'Drawing of four rent reports on a wall, an empty frame, and a reporter building the fifth from listing cards'
+      title: ''
+      width: 1600
+      height: 500
+      entity: 5b3999e4-829e-5d08-914f-704d56361506
+  fw_row_kicker:
+    -
+      value: Housing
+  fw_row_label:
+    -
+      value: 'By Marta Oyelaran. August 23, 2027'
+  fw_row_list:
+    -
+      entity: c182a725-503d-55b6-b204-2a9004cf9540
+  fw_row_text:
+    -
+      value: '<p>Clayfield lost its quarterly rent report in spring. We rebuilt it from 900 public listings, and rents are up by a fifth.</p>'
+      format: fw_basic

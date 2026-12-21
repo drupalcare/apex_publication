@@ -1,0 +1,278 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.fw_row_address
+    - field.storage.node.fw_row_image
+    - field.storage.node.fw_row_kicker
+    - field.storage.node.fw_row_label
+    - field.storage.node.fw_row_text
+    - node.type.fw_list_row
+    - taxonomy.vocabulary.fw_lists
+  module:
+    - image
+    - link
+    - node
+    - options
+    - taxonomy
+    - text
+    - user
+id: fw_rows_stories
+label: 'Rows stories'
+module: views
+description: ''
+tag: ''
+base_table: node_field_data
+base_field: nid
+display:
+  default:
+    id: default
+    display_title: Default
+    display_plugin: default
+    position: 0
+    display_options:
+      title: ''
+      fields:
+        fw_row_image:
+          id: fw_row_image
+          table: node__fw_row_image
+          field: fw_row_image
+          entity_type: node
+          entity_field: fw_row_image
+          plugin_id: field
+          label: ''
+          exclude: false
+          element_label_colon: false
+          element_wrapper_class: views-field-apex-featured-image
+          element_default_classes: true
+          type: image
+          settings:
+            image_link: ''
+            image_style: ''
+            image_loading:
+              attribute: lazy
+        fw_row_kicker:
+          id: fw_row_kicker
+          table: node__fw_row_kicker
+          field: fw_row_kicker
+          entity_type: node
+          entity_field: fw_row_kicker
+          plugin_id: field
+          label: ''
+          exclude: false
+          element_label_colon: false
+          element_wrapper_class: views-field-apex-announcement-type
+          element_default_classes: true
+        address:
+          id: address
+          table: node__fw_row_address
+          field: fw_row_address
+          entity_type: node
+          entity_field: fw_row_address
+          plugin_id: field
+          label: ''
+          exclude: true
+          element_default_classes: false
+          type: link
+          settings:
+            trim_length: 0
+            url_only: true
+            url_plain: true
+            rel: ''
+            target: ''
+        title:
+          id: title
+          table: node_field_data
+          field: title
+          entity_type: node
+          entity_field: title
+          plugin_id: field
+          label: ''
+          exclude: false
+          alter:
+            make_link: true
+            path: '{{ address }}'
+          element_type: h3
+          element_label_colon: false
+          element_default_classes: true
+          type: string
+          settings:
+            link_to_entity: false
+        fw_row_text:
+          id: fw_row_text
+          table: node__fw_row_text
+          field: fw_row_text
+          entity_type: node
+          entity_field: fw_row_text
+          plugin_id: field
+          label: ''
+          exclude: false
+          element_label_colon: false
+          element_wrapper_class: views-field-apex-summary
+          element_default_classes: true
+        fw_row_label:
+          id: fw_row_label
+          table: node__fw_row_label
+          field: fw_row_label
+          entity_type: node
+          entity_field: fw_row_label
+          plugin_id: field
+          label: ''
+          exclude: false
+          element_label_colon: false
+          element_wrapper_class: views-field-apex-published-date
+          element_default_classes: true
+      pager:
+        type: some
+        options:
+          offset: 0
+          items_per_page: 9
+      exposed_form:
+        type: basic
+        options:
+          submit_button: 'Show stories'
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: tag
+        options: {  }
+      sorts:
+        created:
+          id: created
+          table: node_field_data
+          field: created
+          entity_type: node
+          entity_field: created
+          plugin_id: date
+          order: DESC
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          entity_type: node
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          entity_type: node
+          entity_field: type
+          plugin_id: bundle
+          value:
+            fw_list_row: fw_list_row
+          group: 1
+        langcode:
+          id: langcode
+          table: node_field_data
+          field: langcode
+          entity_type: node
+          entity_field: langcode
+          plugin_id: language
+          operator: in
+          value:
+            '***LANGUAGE_language_content***': '***LANGUAGE_language_content***'
+          group: 1
+          exposed: false
+        tid:
+          id: tid
+          table: taxonomy_term_data
+          field: uuid
+          relationship: hx_term_tid
+          group_type: group
+          admin_label: ''
+          plugin_id: string
+          operator: '='
+          value: c182a725-503d-55b6-b204-2a9004cf9540
+          group: 1
+          exposed: false
+          is_grouped: false
+        choice_0:
+          id: choice_0
+          table: node__fw_row_facet
+          field: fw_row_facet_value
+          plugin_id: list_field
+          operator: or
+          value:
+            housing: housing
+            climate: climate
+            courts: courts
+            transport: transport
+            business-and-labor: business-and-labor
+            the-eastgate-files: the-eastgate-files
+          group: 1
+          exposed: true
+          expose:
+            operator_id: ''
+            label: 'Desk (optional)'
+            identifier: desk
+            required: false
+            remember: false
+            multiple: false
+            reduce: true
+      style:
+        type: default
+        options: {  }
+      row:
+        type: fields
+        options: {  }
+      query:
+        type: views_query
+        options: {  }
+      relationships:
+        hx_term_tid:
+          id: hx_term_tid
+          table: node_field_data
+          field: term_node_tid
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: node_term_data
+          required: true
+          vids:
+            fw_lists: fw_lists
+      use_ajax: true
+      display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - url
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:field.storage.node.fw_row_address'
+        - 'config:field.storage.node.fw_row_image'
+        - 'config:field.storage.node.fw_row_kicker'
+        - 'config:field.storage.node.fw_row_label'
+        - 'config:field.storage.node.fw_row_text'
+  block_1:
+    id: block_1
+    display_title: 'Rows stories'
+    display_plugin: block
+    position: 1
+    display_options:
+      display_extenders: {  }
+      block_description: 'Rows stories'
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - url
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:field.storage.node.fw_row_address'
+        - 'config:field.storage.node.fw_row_image'
+        - 'config:field.storage.node.fw_row_kicker'
+        - 'config:field.storage.node.fw_row_label'
+        - 'config:field.storage.node.fw_row_text'

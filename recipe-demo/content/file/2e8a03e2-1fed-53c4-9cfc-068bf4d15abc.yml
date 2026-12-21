@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 2e8a03e2-1fed-53c4-9cfc-068bf4d15abc
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: publication-owner-keys-art.png
+  uri:
+    -
+      value: 'public://hatchout/publication-owner-keys-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 16510
+  status:
+    -
+      value: true

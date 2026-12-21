@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 456f64f2-c57a-531c-b56a-1fe28198eb6a
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What can I read without paying?'
+  created:
+    -
+      value: 1796076000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-can-i-read-without-paying
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>The newsletters, the podcasts and most events are free. Live briefings are for members. <a href="/newsletters">Pick a newsletter</a>, or <a href="/events">see the next event</a>.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'What can I read without paying?'

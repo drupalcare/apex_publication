@@ -1,0 +1,54 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 52cec134-9b87-5539-9a3b-4039f8aa6748
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    21fab720-9af2-5489-be07-c52a34c00aac: node
+    e67b1a4f-9ae8-5481-a8af-593230ee29ce: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The buyouts'
+  created:
+    -
+      value: 1796032800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-buyouts
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_link:
+    -
+      title: 'Where the flood money landed'
+      options: {  }
+      target_uuid: 21fab720-9af2-5489-be07-c52a34c00aac
+      uri: 'internal:/stories/where-the-flood-money-landed'
+  fw_row_list:
+    -
+      entity: e67b1a4f-9ae8-5481-a8af-593230ee29ce
+  fw_row_tab:
+    -
+      value: 'The buyouts'
+  fw_row_text:
+    -
+      value: '<h3>Where the flood money landed</h3><p>Federal money bought 214 flooded properties in Dovebank. Nobody was required to say what came next, so we walked the land and mapped it. Begin here if you are new to the desk.</p><p><a href="/stories/where-the-flood-money-landed">The 214 flood-buyout parcels</a></p><p><a href="/sections/housing">Housing, where the same streets appear</a></p><p><a href="/events">Events</a></p>'
+      format: fw_basic

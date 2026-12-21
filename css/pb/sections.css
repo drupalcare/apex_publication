@@ -4666,3 +4666,15 @@ body .apex-page .apex-main .hx-pg-home .vvj-pattern.vvjb.vvj-pattern--vvjb-ledge
     margin-block-end: 0.2rem;
   }
 }
+
+/* Round 70, no empty gaps */
+/* Phone: the event facts section closes 36px under its picture, as in the mockup; the about hero picture is sized to its frame so the whole scene shows. */
+@media (max-width: 47.9375rem) {
+  body.hx-pg-article-event:not(.hx-pg-home) .apex-page .apex-main .apex-ct-sections > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+    padding-block-end: 2.25rem;
+  }
+
+  .apex-page .apex-main .hx-pg-about-publication .hx-sc-hero-masthead.hx-sc-hero-masthead .pb-u-image-full .pb-svg--art {
+    block-size: 100%;
+  }
+}

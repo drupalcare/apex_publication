@@ -1,0 +1,1082 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: de4c80bc-cd99-5ebe-8fd0-d8f9c65573ab
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    ff8350e4-74fe-5ae6-99bb-238baeb71010: node
+    a2d32c01-b461-5366-9ea6-78a344ec15ce: node
+    6a1b9bc1-e538-5ac9-ab09-54fd7d36e42a: node
+    dc091f38-14e1-5641-bafc-c9bfdbe8b806: node
+    d924e381-a977-5d05-8ad0-22d42c47b970: node
+    ae75b7df-a8da-5c28-bebb-a0ea3d2813c1: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Podcasts
+  created:
+    -
+      value: 1797816379
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-landing-podcasts
+  path:
+    -
+      alias: /podcasts
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Three podcasts from APEX Publication: The Eastgate Files, Bellhaven Daily and Two Rivers, with notes and transcripts."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c9ad7efe-aa07-53fd-bfe2-9f2a16643d34
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Three shows made in Bellhaven: the story behind a vote, the news before work, and a long lunch by the river.</p>'
+              format: fw_basic
+          pb_content_image_link:
+            -
+              uri: 'internal:#shows'
+              title: null
+              options: {  }
+          pb_content_image_link_title:
+            -
+              value: 'Choose a show'
+          pb_content_svg_hero:
+            -
+              value: 'apex_publication:publication-podcasts-hero-e74acc'
+          pb_content_title:
+            -
+              value: Podcasts
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-mist hx-sc-hero-mist'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5cc5a638-dc25-5497-b132-8b74645aa933
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2 id="shows">Three shows</h2><p>One investigation, one morning briefing, one long lunch.</p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 49ad0c32-8271-509c-8483-52c7906623a7
+          bundle: slideshow_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_slideshow_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7ae21e13-e709-50cd-bf54-23cb6648ef9b
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 7a75338e-d57f-5999-8167-89b5b3b83fea
+                          bundle: hero_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>One firm, 340 planning votes, and the reporters who counted them. Start with the night the count moved.</p>'
+                              format: fw_basic
+                          pb_content_image_link:
+                            -
+                              title: null
+                              options: {  }
+                              target_uuid: ff8350e4-74fe-5ae6-99bb-238baeb71010
+                              uri: 'internal:/podcasts/the-room-where-the-vote-changed'
+                          pb_content_image_link_title:
+                            -
+                              value: 'Open episode 6'
+                          pb_content_kicker:
+                            -
+                              value: 'Investigation, about 35 minutes'
+                          pb_content_svg_hero:
+                            -
+                              value: 'apex_publication:publication-listen-series-350d0a'
+                          pb_content_title:
+                            -
+                              value: 'The Eastgate Files'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-podcasts-features-shows-2-i1-i1
+                          pb_display_hero:
+                            -
+                              value: pb__ds_middle
+                  pb_content_slideshow_title:
+                    -
+                      value: 'The Eastgate Files'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 531bb7bd-a4b0-5bfb-b787-d2f68feebe62
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 21ebdfdf-4da0-5e9c-be52-1af83aa3eb92
+                          bundle: hero_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Fifteen minutes of local news, recorded before sunrise, so it is ready when your coffee is.</p>'
+                              format: fw_basic
+                          pb_content_image_link:
+                            -
+                              title: null
+                              options: {  }
+                              target_uuid: a2d32c01-b461-5366-9ea6-78a344ec15ce
+                              uri: 'internal:/podcasts/bellhaven-daily'
+                          pb_content_image_link_title:
+                            -
+                              value: 'Open the morning show'
+                          pb_content_kicker:
+                            -
+                              value: 'Every weekday, 15 minutes'
+                          pb_content_svg_hero:
+                            -
+                              value: 'apex_publication:publication-listen-morning-59bb6e'
+                          pb_content_title:
+                            -
+                              value: 'Bellhaven Daily'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-podcasts-features-shows-2-i2-i1
+                          pb_display_hero:
+                            -
+                              value: pb__ds_middle
+                  pb_content_slideshow_title:
+                    -
+                      value: 'Bellhaven Daily'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 27df2524-0ce5-5893-b636-aebec4c12373
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 700c2bab-f0da-5011-b2fc-f8dedda69c32
+                          bundle: hero_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Fen Adeyemi follows what Bellhaven grows, cooks and sells, one neighborhood at a time.</p>'
+                              format: fw_basic
+                          pb_content_image_link:
+                            -
+                              title: null
+                              options: {  }
+                              target_uuid: 6a1b9bc1-e538-5ac9-ab09-54fd7d36e42a
+                              uri: 'internal:/podcasts/two-rivers-mill-end-food-issue'
+                          pb_content_image_link_title:
+                            -
+                              value: 'Open the food issue'
+                          pb_content_kicker:
+                            -
+                              value: 'Food, about 50 minutes'
+                          pb_content_svg_hero:
+                            -
+                              value: 'apex_publication:publication-listen-market-0d7167'
+                          pb_content_title:
+                            -
+                              value: 'Two Rivers'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-podcasts-features-shows-2-i3-i1
+                          pb_display_hero:
+                            -
+                              value: pb__ds_middle
+                  pb_content_slideshow_title:
+                    -
+                      value: 'Two Rivers'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_bottom_navigation:
+            -
+              value: nav
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--slideshow-shuffle hx-sc-band-slideshow-shuffle'
+          pb_display_slide_animated_slides:
+            -
+              value: pb__animate_opacity
+          pb_display_slide_play_label:
+            -
+              value: false
+          pb_display_slide_prev_next:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5897d67d-9e29-56c5-a6ad-10262a26fb9a
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Newest first.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Episodes, and the stories behind them'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1a526b62-6d5d-5195-8fca-1ecd2abe43dc
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d54cac54-f9cb-5ea4-a207-b97379fb4451
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/podcasts/bellhaven-daily">Bellhaven Daily</a></h3><p><strong>August 23, 2027. 15 minutes</strong></p><p>The council votes on Eastgate today. What to listen for.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: a2d32c01-b461-5366-9ea6-78a344ec15ce
+                      uri: 'internal:/podcasts/bellhaven-daily'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_publication:publication-podcast-daily'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-podcasts-cards-episodes-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5ef535cb-4193-56ac-bd23-4bb6604d07cd
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/sections/the-eastgate-files/what-an-audit-can-and-cannot-find">What an audit can and cannot find</a></h3><p><strong>August 23, 2027. Read part 8</strong></p><p>The outside audit starts this fall. Here is what it may open.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: dc091f38-14e1-5641-bafc-c9bfdbe8b806
+                      uri: 'internal:/sections/the-eastgate-files/what-an-audit-can-and-cannot-find'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_publication:publication-episode-audit'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-podcasts-cards-episodes-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5e9be88f-3ab7-59e1-be47-0ccb0857d93e
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/podcasts/the-room-where-the-vote-changed">The Room Where the Vote Changed</a></h3><p><strong>August 19, 2027. 34 minutes</strong></p><p>Nine council members, one long evening, one hour nobody recorded.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: ff8350e4-74fe-5ae6-99bb-238baeb71010
+                      uri: 'internal:/podcasts/the-room-where-the-vote-changed'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_publication:publication-podcast-episode'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-podcasts-cards-episodes-2-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f00554e1-1b47-5a48-b1cf-bc1b19ed75e6
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/podcasts/two-rivers-mill-end-food-issue">Two Rivers: the Mill End food issue</a></h3><p><strong>August 14, 2027. 48 minutes</strong></p><p>Every stall at the market gets one question: who grew this?</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 6a1b9bc1-e538-5ac9-ab09-54fd7d36e42a
+                      uri: 'internal:/podcasts/two-rivers-mill-end-food-issue'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_publication:publication-podcast-two-rivers'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-podcasts-cards-episodes-2-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8ce26180-7b59-5e4a-a3be-cfdb0d98add5
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/sections/the-eastgate-files/the-41-times-staff-said-no-and-lost">The 41 times staff said no and lost</a></h3><p><strong>August 9, 2027. Read part 4</strong></p><p>City planners advised against the firm. The council overruled them.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: d924e381-a977-5d05-8ad0-22d42c47b970
+                      uri: 'internal:/sections/the-eastgate-files/the-41-times-staff-said-no-and-lost'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_publication:publication-episode-memos'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-podcasts-cards-episodes-2-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ce8dfcb6-5e33-525d-9942-79e76e2b0516
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/sections/the-eastgate-files/the-developer-who-owns-half-of-eastgate">The developer who owns half of Eastgate</a></h3><p><strong>August 2, 2027. Read part 1</strong></p><p>How one family firm came to own every second building.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: ae75b7df-a8da-5c28-bebb-a0ea3d2813c1
+                      uri: 'internal:/sections/the-eastgate-files/the-developer-who-owns-half-of-eastgate'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_publication:publication-episode-owner'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-podcasts-cards-episodes-2-i6
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--media-cards hx-sc-features-grid-media-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bf7f61cd-d4e1-5660-ade3-534255e9bab7
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Something else? <a href="/contact">Ask the newsroom</a></p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Listening questions'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 0d4c0e0d-3391-59cc-9972-f377316ef3e0
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 801f3893-385f-5681-b230-e52ddc4861c2
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_publication:publication-reported-people-8de91e'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-podcasts-faq-listening-2-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: cc9c6230-93b4-5dc5-ad0c-89a55ac6a27c
+                  bundle: accordion_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_section:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: b7010ff2-711e-55f5-9ee6-ad2aab73dcdf
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 9b066e56-0d8d-50a3-8e17-8a33cb338c7b
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>No. All three shows are free to hear. Members pay for the reporting behind them.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-podcasts-faq-listening-2-i2-i1-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'Do I have to be a member?'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 01d16a78-e193-544c-940a-969435e386a0
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 913c7e31-3214-5af8-ae0c-2a5b784815ac
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Bellhaven Daily runs 15 minutes. The Eastgate Files runs about 35, and Two Rivers about 50.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-podcasts-faq-listening-2-i2-i2-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'How long is an episode?'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d0cc9a8f-4b3d-5212-a4ea-259484c3cbba
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 80a22ae8-636b-547d-ab05-e0cea4be0054
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Yes. An episode page has three tabs: notes, the transcript, and the records we used.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-podcasts-faq-listening-2-i2-i3-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'Can I read an episode instead?'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: b3a8eccd-ab0f-57f0-b53b-71c929271fe7
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: d9e92e8d-24b8-5151-b874-c0059757d3fb
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Yes. Call (555) 555-0148, or come to 118 Harbor Row on a Thursday, 4 to 6 p.m.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-podcasts-faq-listening-2-i2-i4-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'Can I suggest a story?'
+                  pb_display_accor_animated:
+                    -
+                      value: pb__animate_opacity
+                  pb_display_accor_indicator:
+                    -
+                      value: true
+                  pb_display_accor_open_first:
+                    -
+                      value: true
+                  pb_display_accor_show_expand:
+                    -
+                      value: true
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-landing-podcasts-faq-listening-2-i2 pb-sl-accordion pb-sl-accordion--faq'
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-two-columns
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

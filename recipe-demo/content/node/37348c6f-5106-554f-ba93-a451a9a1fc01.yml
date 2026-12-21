@@ -1,0 +1,60 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 37348c6f-5106-554f-ba93-a451a9a1fc01
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    aee92f40-3056-5aa3-8201-ac685ad4586a: node
+    c182a725-503d-55b6-b204-2a9004cf9540: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The 14 bus and the garage'
+  created:
+    -
+      value: 1796133600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-14-bus-and-the-garage
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'The 14 bus and the garage'
+      options: {  }
+      target_uuid: aee92f40-3056-5aa3-8201-ac685ad4586a
+      uri: 'internal:/stories/the-14-bus-and-the-garage'
+  fw_row_facet:
+    -
+      value: transport
+  fw_row_kicker:
+    -
+      value: Transport
+  fw_row_label:
+    -
+      value: 'By Tomas Berki. August 12, 2027'
+  fw_row_list:
+    -
+      entity: c182a725-503d-55b6-b204-2a9004cf9540
+  fw_row_text:
+    -
+      value: '<p>The last 14 leaves Mill End at 10:40 p.m. The late shift at the garage ends at 11.</p>'
+      format: fw_basic

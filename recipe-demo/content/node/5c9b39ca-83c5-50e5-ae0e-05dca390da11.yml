@@ -1,0 +1,55 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5c9b39ca-83c5-50e5-ae0e-05dca390da11
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    2c2c778e-bc0b-5934-8328-6c83b26e5d38: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Do what our reporters do'
+  created:
+    -
+      value: 1796040000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-do-what-our-reporters-do
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: 'For readers'
+  fw_row_link:
+    -
+      uri: 'internal:/#events'
+      title: 'See the workshops'
+      options: {  }
+  fw_row_list:
+    -
+      entity: 2c2c778e-bc0b-5934-8328-6c83b26e5d38
+  fw_row_tab:
+    -
+      value: 'Do it yourself'
+  fw_row_text:
+    -
+      value: '<ul><li><a href="/#events">File a public records request</a></li><li><a href="/#events">Read a planning agenda</a></li><li><a href="/#data">Find out who owns your building</a></li><li><a href="/#desks">Sit in on eviction court</a></li></ul><p>Most of what we know comes from records anyone can ask for and meetings anyone can attend. Two free evenings at Clayfield Library this September show you how.</p>'
+      format: fw_basic

@@ -1,0 +1,14 @@
+langcode: en
+status: true
+dependencies: {  }
+id: front
+label: 'Front page'
+tags:
+  canonical_url: '[site:url]'
+  og_type: website
+  schema_organization_id: 'https://flashwebcenter.com/#organization'
+  schema_organization_name: '[site:name]'
+  schema_organization_type: Organization
+  schema_organization_url: '[site:url]'
+  schema_web_site_publisher: 'a:2:{s:5:"@type";s:12:"Organization";s:3:"@id";s:40:"https://flashwebcenter.com/#organization";}'
+  shortlink: '[site:url]'

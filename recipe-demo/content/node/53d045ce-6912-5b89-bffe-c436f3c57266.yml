@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 53d045ce-6912-5b89-bffe-c436f3c57266
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Do you answer corrections?'
+  created:
+    -
+      value: 1796090400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-do-you-answer-corrections
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Yes. Tell us the page and what is wrong. A mistake is fixed in the place it was made, with a line that says what changed. They are all listed under <a href="/about/corrections">corrections and clarifications</a>.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Do you answer corrections?'

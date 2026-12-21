@@ -1,0 +1,7 @@
+langcode: en
+status: true
+dependencies: {  }
+id: node__apex_event
+label: 'Content: apex_event'
+tags:
+  schema_web_page_type: WebPage

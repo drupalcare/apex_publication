@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e60d00da-048b-5c79-9900-e6d155157259
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    39b4598a-1b62-55fc-be2d-35c839870ab6: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Newsroom open hours'
+  created:
+    -
+      value: 1796065200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-newsroom-open-hours-4
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '26'
+  fw_row_kicker:
+    -
+      value: 'At the newsroom'
+  fw_row_label:
+    -
+      value: 'Aug 2027'
+  fw_row_list:
+    -
+      entity: 39b4598a-1b62-55fc-be2d-35c839870ab6
+  fw_row_text:
+    -
+      value: '<p>118 Harbor Row, 4 to 6 p.m. No appointment. Free.</p>'
+      format: fw_basic

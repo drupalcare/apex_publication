@@ -1,0 +1,60 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2a1bb787-de6d-5734-b9ab-42b6fc3ef602
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    10c376a9-0080-5151-a269-135bf90f2274: node
+    c182a725-503d-55b6-b204-2a9004cf9540: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Eviction court, from the back row'
+  created:
+    -
+      value: 1796119200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-eviction-court-from-the-back-row
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Eviction court, from the back row'
+      options: {  }
+      target_uuid: 10c376a9-0080-5151-a269-135bf90f2274
+      uri: 'internal:/stories/eviction-court-from-the-back-row'
+  fw_row_facet:
+    -
+      value: courts
+  fw_row_kicker:
+    -
+      value: Courts
+  fw_row_label:
+    -
+      value: 'By Callum Rees. July 27, 2027'
+  fw_row_list:
+    -
+      entity: c182a725-503d-55b6-b204-2a9004cf9540
+  fw_row_text:
+    -
+      value: '<p>One morning in the county’s busiest courtroom: 38 cases, about four minutes each.</p>'
+      format: fw_basic

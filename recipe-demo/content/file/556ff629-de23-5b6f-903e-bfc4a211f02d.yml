@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 556ff629-de23-5b6f-903e-bfc4a211f02d
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: publication-podcast-daily-drawing-art.png
+  uri:
+    -
+      value: 'public://hatchout/publication-podcast-daily-drawing-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 16445
+  status:
+    -
+      value: true

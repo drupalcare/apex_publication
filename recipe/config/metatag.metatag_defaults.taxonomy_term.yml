@@ -1,0 +1,13 @@
+langcode: en
+status: true
+dependencies: {  }
+id: taxonomy_term
+label: 'Taxonomy term'
+tags:
+  canonical_url: '[term:url]'
+  description: '[term:description]'
+  schema_web_page_breadcrumb: 'Yes'
+  schema_web_page_description: '[term:description]'
+  schema_web_page_id: '[term:url]#webpage'
+  schema_web_page_type: CollectionPage
+  title: '[term:name] | [site:name]'

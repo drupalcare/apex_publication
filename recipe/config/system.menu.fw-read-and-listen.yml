@@ -1,0 +1,7 @@
+langcode: en
+status: true
+dependencies: {  }
+id: fw-read-and-listen
+label: 'Read and listen'
+description: null
+locked: false

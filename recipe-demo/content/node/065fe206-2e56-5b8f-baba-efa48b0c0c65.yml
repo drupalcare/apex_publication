@@ -1,0 +1,225 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 065fe206-2e56-5b8f-baba-efa48b0c0c65
+  bundle: pb_content
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'About this design'
+  created:
+    -
+      value: 1797816379
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-about-design
+  path:
+    -
+      alias: /about-this-design
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"APEX Publication is a free Drupal theme for newspapers and magazines, shown here on a made-up newsroom in Bellhaven."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 33eab90f-9346-505e-9821-564c5b31d530
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b279efaf-26f4-5855-ba7e-32a0670de865
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_publication:publication-design-page-9c2922'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-design-intro-design-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d64efb86-3a8c-5b84-88d6-b1301e878d12
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A real theme, set on an invented newsroom. APEX Publication is a free Drupal theme for newspapers, magazines and blogs.</p><p>To show it with real pages instead of filler, we made up a paper in a town called Bellhaven, gave it eight staff and one long investigation, and built its website.</p><p>The newsroom, its people, its prices and its results are invented. Nothing here is an offer, and no form sends or keeps your data.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      uri: 'https://www.drupal.org/project/apex_publication'
+                      title: 'APEX Publication, free on Drupal.org'
+                      options: {  }
+                  pb_content_title:
+                    -
+                      value: 'About this design'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-design-intro-design-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6322011d-4942-588e-a6f2-2f6f8b85d087
+          bundle: wg_spec_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-widget pb-sl-widget--spec hx-sc-facts-widget-spec'
+          wg_content_spec_items:
+            -
+              term: Theme
+              description: 'APEX Publication, a sub-theme of APEX Theme for newspapers, magazines and blogs'
+            -
+              term: 'Runs on'
+              description: 'Drupal 11.3 or later, or Drupal 12, with PHP 8.3'
+            -
+              term: 'Colors on this site'
+              description: 'Walnut brown, deep teal and plum, the three colors of the logo'
+            -
+              term: 'Letters on this site'
+              description: 'Source Serif 4 for headings, Source Sans 3 for everything else'
+            -
+              term: 'Page regions'
+              description: '28, the same as APEX Theme'
+          wg_content_spec_title:
+            -
+              value: 'What the site is made of'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

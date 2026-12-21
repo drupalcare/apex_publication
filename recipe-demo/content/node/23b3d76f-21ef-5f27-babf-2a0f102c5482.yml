@@ -1,0 +1,702 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 23b3d76f-21ef-5f27-babf-2a0f102c5482
+  bundle: apex_resource
+  default_langcode: en
+  depends:
+    8492021a-2f00-5ced-acb5-1addfc857a5e: file
+    f056ebd1-ca54-5fed-b50c-7dd0ec22d339: node
+    51c5593b-c2f8-521e-a442-fac6df76435f: node
+    ac5b795f-8136-59bd-93df-a68eb2aad862: node
+    c557247d-1da9-51c6-a44e-2f89a9fdc775: node
+    4210e6d8-43ef-5658-af76-b940117c4734: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'How to read a planning agenda'
+  created:
+    -
+      value: 1797816379
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-how-to-read-a-agenda
+  path:
+    -
+      alias: /resources/how-to-read-a-planning-agenda
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Drawing of three readers at a library table, marking up the pages of a planning agenda'
+      title: ''
+      width: 1600
+      height: 1067
+      entity: 8492021a-2f00-5ced-acb5-1addfc857a5e
+  apex_resource_type:
+    -
+      value: guide
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 02608efe-6a6c-5dc3-a223-23ec903c48a4
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>A planning agenda is public, short and easy to skip. It is also where most changes to your street show up first. These are the six steps we follow, in order.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'How to read a planning agenda'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--lede hx-sc-intro-simple-lede'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: adbef4c9-30d1-50c4-86b0-4957fd7d9f0f
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Set aside twenty minutes for the first three.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Six steps'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e238c32f-d24d-5291-a60a-cf6a5a2bf9ea
+          bundle: wg_steps_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-widget pb-sl-widget--steps hx-sc-facts-widget-steps'
+          wg_content_steps_items:
+            -
+              label: 'Find the agenda'
+              uri: ''
+              note: 'The planning office posts each agenda before the meeting. If you cannot find it, call and ask where it is posted.'
+              tone: ''
+            -
+              label: 'Look for your street'
+              uri: ''
+              note: 'Scan the list of items for a street name or a lot number. An item often has a short title and a long attachment.'
+              tone: ''
+            -
+              label: 'Open the attachment'
+              uri: ''
+              note: 'The attachment holds the application and the staff memo. It is the longest part, and the only part that says what is proposed.'
+              tone: ''
+            -
+              label: 'Read the staff advice'
+              uri: ''
+              note: 'Staff say whether they recommend approval and why. Note it. The council can disagree, and sometimes it does.'
+              tone: ''
+            -
+              label: 'Check who asked'
+              uri: ''
+              note: "The applicant's name is on the first page. Search it, and look for other items from the same name."
+              tone: ''
+            -
+              label: 'Plan your night'
+              uri: ''
+              note: 'Note the date and the item number. If you want to speak, find out how to sign up before the meeting begins.'
+              tone: ''
+          wg_content_steps_layout:
+            -
+              value: connected
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5cac99a1-a592-5fa2-99b8-ef0e7619cb88
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Four things people ask us at the workshop.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'When it gets stuck'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 81e10bb6-dd10-5b97-8251-ce383dae3032
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 83e6e743-5397-5e6f-a1be-3a367999c060
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_publication:publication-library-table-c183c0'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-how-to-read-a-agenda-tips-2-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 21283da3-acb9-5c54-8dbf-f8b27a2bb41d
+                  bundle: accordion_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_section:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 075b99c1-b5d9-5b77-a14b-1044557e4cc8
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: cb2c59cf-20c4-563b-89d6-0a518540dbc3
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Search for a nearby cross street or the lot number. If the item lists only a parcel number, the county map site will tell you where it is.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-how-to-read-a-agenda-tips-2-i2-i1-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'What if I cannot find my street?'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 441071cc-9546-5c0d-b532-61f88754e2e9
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 1bee075f-341a-5b63-b0fb-3243686cf836
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>A consent item is voted on in one motion with the others. It still appears on the agenda, and it can be pulled out for a separate vote. Ask the clerk how.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-how-to-read-a-agenda-tips-2-i2-i2-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'What does consent mean?'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 26a5371c-598b-55a6-830f-6b7a91157306
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 90052199-d7b1-5741-bb89-fae18d4dd014
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: "<p>Most councils let residents speak. Ask the clerk how to sign up before the meeting starts. This page is a reporter's habit, not legal advice.</p>"
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-how-to-read-a-agenda-tips-2-i2-i3-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'Can I speak at the meeting?'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: a388cdc9-74a2-5efd-942a-1438e8b38b32
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 239ad727-6ced-5d83-8dc2-87670878ca5b
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Bring it to the newsroom on a Thursday, or write to us. A reporter will sit down with you and your agenda.</p>'
+                                      format: fw_basic
+                                  pb_content_link:
+                                    -
+                                      title: 'write to us'
+                                      options: {  }
+                                      target_uuid: f056ebd1-ca54-5fed-b50c-7dd0ec22d339
+                                      uri: 'internal:/contact'
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-how-to-read-a-agenda-tips-2-i2-i4-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'Can you help me with mine?'
+                  pb_display_accor_animated:
+                    -
+                      value: pb__animate_opacity
+                  pb_display_accor_indicator:
+                    -
+                      value: true
+                  pb_display_accor_open_first:
+                    -
+                      value: true
+                  pb_display_accor_show_expand:
+                    -
+                      value: true
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-page-how-to-read-a-agenda-tips-2-i2 pb-sl-accordion pb-sl-accordion--faq'
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-two-columns
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: eab4e4d6-3687-59fe-8384-220a631c4323
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Keep going'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--quick hx-sc-links-link-quick-links'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 711a4b5b-7d78-5fb3-bb91-54f7ce739930
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Records request checklist'
+                      options: {  }
+                      target_uuid: 51c5593b-c2f8-521e-a442-fac6df76435f
+                      uri: 'internal:/resources/records-request-checklist'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-how-to-read-a-agenda-related-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1fd98fbe-5e8a-5ebb-911b-97a4fae3df5f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'How to sit in on eviction court'
+                      options: {  }
+                      target_uuid: ac5b795f-8136-59bd-93df-a68eb2aad862
+                      uri: 'internal:/resources/how-to-sit-in-on-eviction-court'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-how-to-read-a-agenda-related-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 55c6a531-7e8c-5505-be18-e2b49455723a
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'All our guides'
+                      options: {  }
+                      target_uuid: c557247d-1da9-51c6-a44e-2f89a9fdc775
+                      uri: 'internal:/resources'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-how-to-read-a-agenda-related-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b4373efa-452f-5abc-9312-c7eb1f871aaf
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Ask us in person on Thursdays'
+                      options: {  }
+                      target_uuid: 4210e6d8-43ef-5658-af76-b940117c4734
+                      uri: 'internal:/events'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-how-to-read-a-agenda-related-i4
+  apex_summary:
+    -
+      value: 'A planning agenda is public, short and easy to skip. It is also where most changes to your street show up first. These are the six steps we follow, in order.'
+  field_meta_tags:
+    -
+      value: '{"description":"Six steps to read a city planning agenda: find the line that changes your street, see what staff advised, and know which night to turn up."}'

@@ -1,0 +1,8 @@
+default_position: before
+default_size: 16
+icon_gap: 6
+enable_transitions: true
+enabled_menus:
+  - footer
+  - fw-read-and-listen
+  - main

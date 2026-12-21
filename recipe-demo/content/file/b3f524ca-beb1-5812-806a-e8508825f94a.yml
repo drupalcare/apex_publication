@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: b3f524ca-beb1-5812-806a-e8508825f94a
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: publication-eastgate-owned-art.png
+  uri:
+    -
+      value: 'public://hatchout/publication-eastgate-owned-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 25962
+  status:
+    -
+      value: true

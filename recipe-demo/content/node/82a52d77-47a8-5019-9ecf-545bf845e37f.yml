@@ -1,0 +1,60 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 82a52d77-47a8-5019-9ecf-545bf845e37f
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    dc091f38-14e1-5641-bafc-c9bfdbe8b806: node
+    c182a725-503d-55b6-b204-2a9004cf9540: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What an audit can and cannot find'
+  created:
+    -
+      value: 1796144400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-an-audit-can-and-cannot-find
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'What an audit can and cannot find'
+      options: {  }
+      target_uuid: dc091f38-14e1-5641-bafc-c9bfdbe8b806
+      uri: 'internal:/sections/the-eastgate-files/what-an-audit-can-and-cannot-find'
+  fw_row_facet:
+    -
+      value: the-eastgate-files
+  fw_row_kicker:
+    -
+      value: 'The Eastgate Files'
+  fw_row_label:
+    -
+      value: 'By Marta Oyelaran and Devin Cho. August 23, 2027'
+  fw_row_list:
+    -
+      entity: c182a725-503d-55b6-b204-2a9004cf9540
+  fw_row_text:
+    -
+      value: '<p>The outside audit starts this fall. Here is what it is allowed to open, and what stays shut.</p>'
+      format: fw_basic

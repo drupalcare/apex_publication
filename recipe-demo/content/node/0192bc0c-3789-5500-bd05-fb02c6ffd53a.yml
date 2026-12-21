@@ -1,0 +1,54 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0192bc0c-3789-5500-bd05-fb02c6ffd53a
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    aee92f40-3056-5aa3-8201-ac685ad4586a: node
+    3f5e46b8-5de4-5b3e-b671-8ffe5d2587c1: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The late bus'
+  created:
+    -
+      value: 1796011200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-late-bus
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_link:
+    -
+      title: 'The 14 bus and the garage'
+      options: {  }
+      target_uuid: aee92f40-3056-5aa3-8201-ac685ad4586a
+      uri: 'internal:/stories/the-14-bus-and-the-garage'
+  fw_row_list:
+    -
+      entity: 3f5e46b8-5de4-5b3e-b671-8ffe5d2587c1
+  fw_row_tab:
+    -
+      value: 'The late bus'
+  fw_row_text:
+    -
+      value: '<h3>Twenty more minutes</h3><p>The last 14 leaves Mill End before the late shift ends. For two years riders have asked for twenty more minutes, and for two years the answer has been a study. Begin here.</p><p><a href="/sections/business-and-labor">Business and Labor, where the shifts are</a></p><p><a href="/about/staff">Tomas Berki</a></p><p><a href="/subscribe">Subscribe</a></p>'
+      format: fw_basic

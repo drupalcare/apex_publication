@@ -1,0 +1,55 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8b1c7724-890f-52bf-badf-6cfe9f6f3158
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    2c2c778e-bc0b-5934-8328-6c83b26e5d38: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Show the work, sign the work'
+  created:
+    -
+      value: 1796036400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-show-the-work-sign-the-work
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: 'Our standards'
+  fw_row_link:
+    -
+      uri: 'internal:/#support'
+      title: 'Read how we are funded'
+      options: {  }
+  fw_row_list:
+    -
+      entity: 2c2c778e-bc0b-5934-8328-6c83b26e5d38
+  fw_row_tab:
+    -
+      value: 'How we work'
+  fw_row_text:
+    -
+      value: '<ul><li><a href="/sections/the-eastgate-files#reported">How we got 1,412 pages</a></li><li><a href="/sections/the-eastgate-files#reported">Who reports and who checks</a></li><li><a href="/#support">What members pay for</a></li><li><a href="/#events">Ask us in person on Thursdays</a></li></ul><p>We name our writers, publish how we counted, and correct mistakes in the place they were made. No developer has ever paid for a story here.</p>'
+      format: fw_basic

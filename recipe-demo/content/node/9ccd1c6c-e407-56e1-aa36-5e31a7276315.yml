@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 9ccd1c6c-e407-56e1-aa36-5e31a7276315
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Who pays for APEX Publication?'
+  created:
+    -
+      value: 1796094000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-who-pays-for-apex-publication
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Readers do. Membership starts at $8 a month, and it paid for all $61,000 of the Eastgate investigation. We take no money from developers. <a href="/subscribe">See what members pay for</a>.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Who pays for APEX Publication?'

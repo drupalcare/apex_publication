@@ -1,0 +1,650 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ff8350e4-74fe-5ae6-99bb-238baeb71010
+  bundle: apex_article
+  default_langcode: en
+  depends:
+    937e84af-5057-5a98-b41a-211dffb98aab: file
+    c2692173-75f1-5a40-b1cd-518f66ceb0b5: node
+    de4c80bc-cd99-5ebe-8fd0-d8f9c65573ab: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The Room Where the Vote Changed'
+  created:
+    -
+      value: 1797816379
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-podcast-episode
+  path:
+    -
+      alias: /podcasts/the-room-where-the-vote-changed
+      langcode: en
+  apex_article_reading_time:
+    -
+      value: 2
+  apex_body:
+    -
+      value: '<p>Nine council members, one long evening, and the hour when the count moved. Episode 6 of The Eastgate Files.</p><p>Hosted by Fen Adeyemi. August 19, 2027</p><p>Reported by Marta Oyelaran and Devin Cho. 34 minutes.</p><h2>34 minutes, one evening</h2><p>The drawing is the episode: one bar for each minute. The color changes at minute 22, when the members come back from a break and the numbers are not the same.</p><h2>Notes and transcript</h2><p>What we said, and how we know.</p><h2>One vote, taken twice</h2><p>The meeting began at 6 p.m. with 11 items. Eastgate was the last. Around 9:30 the members took a first, informal count, and five of nine were against the plan.</p><p>Then they took a break. The room’s recorder was switched off for an hour, which the rules allowed. When it came back on, two members had changed their minds, and the plan passed 6 to 3.</p><p>We spoke to seven of the nine. They gave four different reasons. A changed vote is not proof of wrongdoing, and the episode does not claim that it is.</p><h2>The first two minutes</h2><p>Fen Adeyemi: It is twenty to eleven on a Tuesday. There are nine people at a curved table, and about six of us left in the chairs.</p><p>Marta Oyelaran: The heating had gone off. People had their coats on.</p><p>Fen Adeyemi: And you had a tally in your notebook.</p><p>Marta Oyelaran: Five against, four for. I had written it in pen. I was already thinking about the bus home.</p><p>Devin Cho: The minutes say “recess” and then they say “approved.” There is one line between them. This episode is about that line.</p><h2>Three records anyone can ask for</h2><p>The minutes of the meeting, four pages</p><p>The staff memo that advised against the plan</p><p>The sign-in sheet from the lobby</p><p>They are part of the 1,412 pages the city released in June 2027. We also used our own count of 340 votes since 2019. See how to ask for records yourself.</p>'
+      format: fw_basic
+  apex_featured_image:
+    -
+      alt: 'Drawing of a sound wave over nine council members; its bars change color where the count moves'
+      title: ''
+      width: 1600
+      height: 1000
+      entity: 937e84af-5057-5a98-b41a-211dffb98aab
+  apex_published_date:
+    -
+      value: '2027-08-19T17:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 516fd5bf-8363-5a26-aa3c-a01ff88e62f7
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Nine council members, one long evening, and the hour when the count moved. Episode 6 of The Eastgate Files.</p><p><strong>Hosted by Fen Adeyemi.</strong> August 19, 2027</p><p>Reported by Marta Oyelaran and Devin Cho. 34 minutes.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Read The Eastgate Files'
+              options: {  }
+              target_uuid: c2692173-75f1-5a40-b1cd-518f66ceb0b5
+              uri: 'internal:/sections/the-eastgate-files'
+          pb_content_title:
+            -
+              value: 'The Room Where the Vote Changed'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 59a11e0a-0d05-5135-b3fa-179fdaf50fee
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 83ec7712-9120-58c0-8f06-911e32d2e4d6
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_publication:publication-podcast-episode-66806e'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-podcast-episode-intro-audio-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: cd5557db-6940-551d-948b-c8ba300c1014
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The drawing is the episode: one bar for each minute. The color changes at minute 22, when the members come back from a break and the numbers are not the same.</p><table><tbody><tr><th scope="row">Show</th><td>The Eastgate Files, episode 6</td></tr><tr><th scope="row">Host</th><td>Fen Adeyemi</td></tr><tr><th scope="row">Length</th><td>34 minutes</td></tr><tr><th scope="row">Recorded</th><td>118 Harbor Row and the council room</td></tr></tbody></table>'
+                      format: fw_full
+                  pb_content_title:
+                    -
+                      value: '34 minutes, one evening'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-podcast-episode-intro-audio-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bdb9684a-ca93-5e0c-9b8f-b0b314b28da7
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>What we said, and how we know.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Notes and transcript'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 99811a51-e725-5ec2-865a-82559b083670
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6889ded2-5278-5d94-b316-bf03161288e8
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 60f2de18-084f-5416-9842-97eb3ec8f5d8
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The meeting began at 6 p.m. with 11 items. Eastgate was the last. Around 9:30 the members took a first, informal count, and five of nine were against the plan.</p><p>Then they took a break. The room’s recorder was switched off for an hour, which the rules allowed. When it came back on, two members had changed their minds, and the plan passed 6 to 3.</p><p>We spoke to seven of the nine. They gave four different reasons. A changed vote is not proof of wrongdoing, and the episode does not claim that it is.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'One vote, taken twice'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-podcast-episode-tabs-notes-2-i1-i1
+                  pb_content_tab_name:
+                    -
+                      value: Notes
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5a5993ec-d069-5256-af05-4fa03c9add8f
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: a47dad45-0c39-5df5-a8cf-acce47429418
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><strong>Fen Adeyemi:</strong> It is twenty to eleven on a Tuesday. There are nine people at a curved table, and about six of us left in the chairs.</p><p><strong>Marta Oyelaran:</strong> The heating had gone off. People had their coats on.</p><p><strong>Fen Adeyemi:</strong> And you had a tally in your notebook.</p><p><strong>Marta Oyelaran:</strong> Five against, four for. I had written it in pen. I was already thinking about the bus home.</p><p><strong>Devin Cho:</strong> The minutes say “recess” and then they say “approved.” There is one line between them. This episode is about that line.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'The first two minutes'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-podcast-episode-tabs-notes-2-i2-i1
+                  pb_content_tab_name:
+                    -
+                      value: Transcript
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d78418e8-0b34-5c1e-a7c3-378e99789ee7
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 06030a66-b8b3-54de-a48d-55380c780c40
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<ul><li>The minutes of the meeting, four pages</li><li>The staff memo that advised against the plan</li><li>The sign-in sheet from the lobby</li></ul><p>They are part of the 1,412 pages the city released in June 2027. We also used our own count of 340 votes since 2019. <a href="/resources/records-request-checklist">See how to ask for records yourself</a>.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Three records anyone can ask for'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-podcast-episode-tabs-notes-2-i3-i1
+                  pb_content_tab_name:
+                    -
+                      value: 'Records used'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--text pb-sl-tabs--vertical hx-sc-tabs-text-side'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_opacity
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 64b41b28-61c1-5cb2-9667-dd59e7e7f34c
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>More to hear</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All podcasts'
+              options: {  }
+              target_uuid: de4c80bc-cd99-5ebe-8fd0-d8f9c65573ab
+              uri: 'internal:/podcasts'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2f508657-1203-55c9-b2a7-c5cd49a734e3
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: cb614221-b81f-5b5a-9236-5b75127c4296
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/podcasts/bellhaven-daily">Bellhaven Daily</a></h3><p>Fifteen minutes of local news, ready when your coffee is.</p><p>August 23, 2027</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-podcast-episode-links-more-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1fe63e96-9294-5242-8143-10c8f0ca613b
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/podcasts/two-rivers-mill-end-food-issue">Two Rivers: the Mill End food issue</a></h3><p>A Saturday at the market, and one question for every stall.</p><p>August 14, 2027</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-podcast-episode-links-more-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 299ac4d2-b06e-5c58-876a-1431487b8333
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/sections/the-eastgate-files">The Eastgate Files, in print</a></h3><p>All eight parts, with the dates and the records behind them.</p><p>August 2 to 23, 2027</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-podcast-episode-links-more-2-i3
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--entries hx-sc-features-grid-entries'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__768
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 16
+  apex_summary:
+    -
+      value: 'Nine council members, one long evening, and the hour when the count moved. Episode 6 of The Eastgate Files.'
+  field_meta_tags:
+    -
+      value: '{"description":"Episode 6 of The Eastgate Files podcast: nine council members, one long evening, and the hour when the count moved."}'

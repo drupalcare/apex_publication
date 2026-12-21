@@ -1,0 +1,16 @@
+langcode: en
+status: true
+dependencies: {  }
+name: 'Full text (needs a reason)'
+format: fw_full
+weight: 0
+filters:
+  filter_html:
+    id: filter_html
+    provider: filter
+    status: true
+    weight: -10
+    settings:
+      allowed_html: '<p class id aria-hidden data-field data-widget> <br> <h1 id class data-field> <h2 id class> <h3 id class> <h4 id class> <h5 id class> <h6 id class> <strong> <em> <cite> <code class> <blockquote cite class> <a href hreflang class rel id target title type data-widget role aria-label> <ul type class role aria-label data-field> <ol start type class aria-label> <li class data-n data-list-item-id> <dl class data-widget> <dt id class> <dd class> <span class id aria-label aria-hidden data-field> <div class id role aria-label aria-hidden> <img src alt width height loading class srcset sizes> <figure> <figcaption> <table class id> <caption class> <thead> <tbody> <tfoot> <tr class> <th scope colspan rowspan> <td colspan rowspan class data-th data-label> <hr> <sub> <sup> <s> <small> <b class aria-hidden> <u> <abbr title> <aside class aria-labelledby data-widget> <i> <nav class aria-label aria-labelledby data-apex-wg-toc> <button type class> <pre class aria-label tabindex> <kbd> <label class for> <input type="text checkbox radio search" class id name placeholder aria-label checked autocomplete> <form action method="get" class role aria-label> <select class aria-label> <option> <iframe src title width height allow allowfullscreen loading> <details class> <summary> <header class id> <section class id aria-label aria-labelledby> <strong class> <vvjs-slideshow class id> <vvjt-tabs class id>'
+      filter_html_help: true
+      filter_html_nofollow: false

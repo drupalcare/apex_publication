@@ -1,0 +1,54 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b9364e07-d91d-5bd6-a8e7-23d158b0f1c1
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    51c5593b-c2f8-521e-a442-fac6df76435f: node
+    72f5e208-bc4b-541c-9417-15af46c90f5d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Do it yourself'
+  created:
+    -
+      value: 1795996800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-do-it-yourself-4
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_link:
+    -
+      title: 'Records request checklist'
+      options: {  }
+      target_uuid: 51c5593b-c2f8-521e-a442-fac6df76435f
+      uri: 'internal:/resources/records-request-checklist'
+  fw_row_list:
+    -
+      entity: 72f5e208-bc4b-541c-9417-15af46c90f5d
+  fw_row_tab:
+    -
+      value: 'Do it yourself'
+  fw_row_text:
+    -
+      value: '<h3>Read the public paper trail</h3><p>Business licenses, permits and closure notices are filed with city offices. You can ask for them in writing. The checklist shows the six steps, and the agenda guide shows where a closure first appears.</p><p><a href="/resources/how-to-read-a-planning-agenda">How to read a planning agenda</a></p><p><a href="/resources">Do what our reporters do</a></p><p><a href="/events/read-a-planning-agenda">Read a planning agenda workshop</a></p>'
+      format: fw_basic

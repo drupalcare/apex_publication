@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c43fb80f-3634-56ad-8986-8e632e3ede22
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Can I talk to a reporter without being named?'
+  created:
+    -
+      value: 1796083200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-can-i-talk-to-a-reporter-without-being-named
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Ask before you begin, and agree what can be printed. We protect our sources, and we say plainly what we cannot guarantee. When a story leaves a name out, the story says why. <a href="/about/ethics-and-standards">Read the rules we work by</a>.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Can I talk to a reporter without being named?'
