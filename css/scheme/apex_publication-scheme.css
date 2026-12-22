@@ -329,7 +329,6 @@ body.hx-pg-landing-eastgate .apex-main .paragraphs-bundles.pb-3d-carousel.pb-pat
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .apex-page .hx-pg-about-design .hx-sc-facts-widget-spec,
@@ -380,7 +379,6 @@ body.hx-pg-landing-eastgate .apex-main .paragraphs-bundles.pb-3d-carousel.pb-pat
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .apex-page .hx-pg-about-publication .hx-sc-prose-simple:nth-child(3),
@@ -397,7 +395,6 @@ body.hx-pg-landing-eastgate .apex-main .paragraphs-bundles.pb-3d-carousel.pb-pat
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .apex-page :is(.hx-pg-page-ethics, .hx-pg-page-corrections) .hx-sc-intro-simple-inset {
@@ -413,7 +410,6 @@ body.hx-pg-landing-eastgate .apex-main .paragraphs-bundles.pb-3d-carousel.pb-pat
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .apex-page .hx-pg-listing-events .hx-sc-prose-simple:nth-child(2),
@@ -434,7 +430,6 @@ body.hx-pg-landing-eastgate .apex-main .paragraphs-bundles.pb-3d-carousel.pb-pat
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .apex-page .hx-pg-landing-eastgate .hx-sc-prose-simple:nth-child(8),
@@ -451,7 +446,6 @@ body.hx-pg-landing-eastgate .apex-main .paragraphs-bundles.pb-3d-carousel.pb-pat
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 /* Footer icons follow the footer text color. */
@@ -586,7 +580,6 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
 body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-exposed-form input[type="submit"] {
   color: #fff;
   border-color: #a94a7c;
-  border-radius: 0;
   background: #a94a7c;
 }
 

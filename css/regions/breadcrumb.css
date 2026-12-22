@@ -18,4 +18,17 @@
   .apex-breadcrumb > .apex-container__inner {
     padding-block: 0;
   }
+
+  /* On a phone the scrolling row hid the last crumb (zero width); let the row wrap so every crumb shows in full. */
+  @media (max-width: 47.99rem) {
+    body:not(.path-admin) .apex-breadcrumb ul.apex-breadcrumb__menu {
+      overflow-x: visible;
+      flex-wrap: wrap;
+      white-space: normal;
+    }
+
+    body:not(.path-admin) .apex-breadcrumb ul.apex-breadcrumb__menu > li:last-child .apex-breadcrumb__title {
+      white-space: normal;
+    }
+  }
 }
