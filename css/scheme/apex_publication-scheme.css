@@ -248,26 +248,26 @@
   border-top-color: var(--r-heading);
 }
 
-body:is(.hx-pg-about-publication, .hx-pg-contact-newsroom, .hx-pg-error, .hx-pg-home, .hx-pg-landing-membership, .hx-pg-landing-newsletters, .hx-pg-landing-podcasts, .hx-pg-listing-events, .hx-pg-listing-housing, .hx-pg-listing-sections, .hx-pg-page-sitemap) .apex-main .pb-3d-flip-box__front.pb-3d-flip-box__front:is(.hx-sc-band-grid, .hx-sc-band-grid *) {
+body:is(.hx-pg-about-publication, .hx-pg-contact-newsroom, .hx-pg-error, .hx-pg-home, .hx-pg-landing-membership, .hx-pg-landing-newsletters, .hx-pg-landing-podcasts, .hx-pg-listing-events, .hx-pg-listing-housing, .hx-pg-landing-business-and-labor, .hx-pg-landing-climate, .hx-pg-landing-courts, .hx-pg-landing-transport, .hx-pg-listing-sections, .hx-pg-page-sitemap) .apex-main .pb-3d-flip-box__front.pb-3d-flip-box__front:is(.hx-sc-band-grid, .hx-sc-band-grid *) {
   background: var(--r-background);
 }
 
-body:is(.hx-pg-about-publication, .hx-pg-contact-newsroom, .hx-pg-error, .hx-pg-home, .hx-pg-landing-membership, .hx-pg-landing-newsletters, .hx-pg-landing-podcasts, .hx-pg-listing-events, .hx-pg-listing-housing, .hx-pg-listing-sections, .hx-pg-page-sitemap) .apex-main .pb-3d-flip-box.pb-pattern--3d-flip-box-peel.pb-pattern--3d-flip-box-peel:is(.hx-sc-band-grid, .hx-sc-band-grid *) .pb-3d-flip-box__toggle {
+body:is(.hx-pg-about-publication, .hx-pg-contact-newsroom, .hx-pg-error, .hx-pg-home, .hx-pg-landing-membership, .hx-pg-landing-newsletters, .hx-pg-landing-podcasts, .hx-pg-listing-events, .hx-pg-listing-housing, .hx-pg-landing-business-and-labor, .hx-pg-landing-climate, .hx-pg-landing-courts, .hx-pg-landing-transport, .hx-pg-listing-sections, .hx-pg-page-sitemap) .apex-main .pb-3d-flip-box.pb-pattern--3d-flip-box-peel.pb-pattern--3d-flip-box-peel:is(.hx-sc-band-grid, .hx-sc-band-grid *) .pb-3d-flip-box__toggle {
   color: var(--r-button-text);
   background-color: var(--r-button-background);
 }
 
-body:is(.hx-pg-article-event, .hx-pg-contact-newsroom, .hx-pg-guide-records-request, .hx-pg-listing-faq, .hx-pg-page-ethics) .apex-main .pb-content__full:is(.hx-sc-intro-simple-lede, .hx-sc-intro-simple-lede *) h1.pb-content__title.pb-content__title.pb-content__title {
+body:is(.hx-pg-article-event, .hx-pg-page-member-briefing-audit, .hx-pg-page-read-a-agenda, .hx-pg-page-records-workshop, .hx-pg-contact-newsroom, .hx-pg-guide-records-request, .hx-pg-page-how-to-read-a-agenda, .hx-pg-page-how-to-sit-in-court, .hx-pg-listing-faq, .hx-pg-page-ethics, .hx-pg-page-corrections) .apex-main .pb-content__full:is(.hx-sc-intro-simple-lede, .hx-sc-intro-simple-lede *) h1.pb-content__title.pb-content__title.pb-content__title {
   color: var(--r-heading);
   border-top-color: var(--r-heading);
 }
 
-body:is(.hx-pg-error, .hx-pg-home, .hx-pg-landing-eastgate, .hx-pg-listing-housing, .hx-pg-page-sitemap) .apex-main .paragraphs-bundles:is(.hx-sc-band-alert, .hx-sc-band-alert *) .pb-ui-inner.pb-ui-inner {
+body:is(.hx-pg-error, .hx-pg-home, .hx-pg-landing-eastgate, .hx-pg-listing-housing, .hx-pg-landing-business-and-labor, .hx-pg-landing-climate, .hx-pg-landing-courts, .hx-pg-landing-transport, .hx-pg-page-sitemap) .apex-main .paragraphs-bundles:is(.hx-sc-band-alert, .hx-sc-band-alert *) .pb-ui-inner.pb-ui-inner {
   color: inherit;
   background: none;
 }
 
-body:is(.hx-pg-error, .hx-pg-listing-housing, .hx-pg-page-sitemap) .apex-main .pb-pattern--slideshow-ledger:is(.hx-sc-band-slideshow-ledger, .hx-sc-band-slideshow-ledger *) > .pb-ui-inner.pb-ui-inner {
+body:is(.hx-pg-error, .hx-pg-listing-housing, .hx-pg-landing-business-and-labor, .hx-pg-landing-climate, .hx-pg-landing-courts, .hx-pg-landing-transport, .hx-pg-page-sitemap) .apex-main .pb-pattern--slideshow-ledger:is(.hx-sc-band-slideshow-ledger, .hx-sc-band-slideshow-ledger *) > .pb-ui-inner.pb-ui-inner {
   background: none;
 }
 
@@ -331,8 +331,8 @@ body.hx-pg-landing-eastgate .apex-main .paragraphs-bundles.pb-3d-carousel.pb-pat
    as the region's own roles on that section; the ground runs to both screen edges. */
 .apex-page .hx-pg-article .hx-sc-prose-simple-pull-quote,
 .apex-page .hx-pg-article .hx-sc-intro-simple-inset,
-.apex-page .hx-pg-listing-housing .hx-sc-prose-simple:nth-child(2),
-.apex-page .hx-pg-listing-housing .hx-sc-band-slideshow-ledger,
+.apex-page :is(.hx-pg-listing-housing, .hx-pg-landing-business-and-labor, .hx-pg-landing-climate, .hx-pg-landing-courts, .hx-pg-landing-transport) .hx-sc-prose-simple:nth-child(2),
+.apex-page :is(.hx-pg-listing-housing, .hx-pg-landing-business-and-labor, .hx-pg-landing-climate, .hx-pg-landing-courts, .hx-pg-landing-transport) .hx-sc-band-slideshow-ledger,
 .apex-page .hx-pg-landing-newsletters .hx-sc-prose-simple:nth-child(2),
 .apex-page .hx-pg-landing-newsletters .hx-sc-band-grid,
 .apex-page .hx-pg-listing-sections .hx-sc-prose-simple,
@@ -357,34 +357,34 @@ body.hx-pg-landing-eastgate .apex-main .paragraphs-bundles.pb-3d-carousel.pb-pat
 .apex-page .hx-pg-article .hx-sc-prose-simple,
 .apex-page .hx-pg-article .hx-sc-features-grid-entries,
 .apex-page .hx-pg-contact-newsroom .hx-sc-features-two-columns-sticky-aside,
-.apex-page .hx-pg-article-event .hx-sc-prose-simple,
-.apex-page .hx-pg-article-event .hx-sc-band-two-columns,
+.apex-page :is(.hx-pg-article-event, .hx-pg-page-member-briefing-audit, .hx-pg-page-read-a-agenda, .hx-pg-page-records-workshop) .hx-sc-prose-simple,
+.apex-page :is(.hx-pg-article-event, .hx-pg-page-member-briefing-audit, .hx-pg-page-read-a-agenda, .hx-pg-page-records-workshop) .hx-sc-band-two-columns,
 .apex-page .hx-pg-listing-events .hx-sc-prose-simple:nth-child(6),
 .apex-page .hx-pg-listing-faq .hx-sc-band-two-columns,
-.apex-page .hx-pg-guide-records-request .hx-sc-prose-simple:nth-child(2),
-.apex-page .hx-pg-guide-records-request .hx-sc-facts-widget-steps,
-.apex-page .hx-pg-guide-records-request .hx-sc-links-link-quick-links,
+.apex-page :is(.hx-pg-guide-records-request, .hx-pg-page-how-to-read-a-agenda, .hx-pg-page-how-to-sit-in-court) .hx-sc-prose-simple:nth-child(2),
+.apex-page :is(.hx-pg-guide-records-request, .hx-pg-page-how-to-read-a-agenda, .hx-pg-page-how-to-sit-in-court) .hx-sc-facts-widget-steps,
+.apex-page :is(.hx-pg-guide-records-request, .hx-pg-page-how-to-read-a-agenda, .hx-pg-page-how-to-sit-in-court) .hx-sc-links-link-quick-links,
 .apex-page .hx-pg-landing-eastgate .hx-sc-prose-simple:nth-child(2),
 .apex-page .hx-pg-landing-eastgate .hx-sc-band-three-d-carousel-portfolio,
-.apex-page .hx-pg-listing-housing .hx-sc-prose-simple:nth-child(8),
-.apex-page .hx-pg-listing-housing .hx-sc-features-two-columns-halves,
+.apex-page :is(.hx-pg-listing-housing, .hx-pg-landing-business-and-labor, .hx-pg-landing-climate, .hx-pg-landing-courts, .hx-pg-landing-transport) .hx-sc-prose-simple:nth-child(8),
+.apex-page :is(.hx-pg-listing-housing, .hx-pg-landing-business-and-labor, .hx-pg-landing-climate, .hx-pg-landing-courts, .hx-pg-landing-transport) .hx-sc-features-two-columns-halves,
 .apex-page .hx-pg-landing-membership .hx-sc-prose-simple:nth-child(4),
 .apex-page .hx-pg-landing-membership .hx-sc-features-two-columns-facing,
 .apex-page .hx-pg-landing-membership .hx-sc-prose-simple:nth-child(8),
 .apex-page .hx-pg-landing-membership .hx-sc-band-two-columns:nth-child(9),
 .apex-page .hx-pg-landing-newsletters .hx-sc-prose-simple:nth-child(6),
 .apex-page .hx-pg-landing-newsletters .hx-sc-band-two-columns,
-.apex-page .hx-pg-about-person .hx-sc-prose-simple,
-.apex-page .hx-pg-about-person .hx-sc-features-grid-entries,
-.apex-page .hx-pg-article-podcast-episode .hx-sc-features-two-columns-picture-text,
-.apex-page .hx-pg-article-podcast-episode .hx-sc-prose-simple:nth-child(5),
-.apex-page .hx-pg-article-podcast-episode .hx-sc-features-grid-entries,
+.apex-page :is(.hx-pg-about-person, .hx-pg-page-callum-rees, .hx-pg-page-devin-cho) .hx-sc-prose-simple,
+.apex-page :is(.hx-pg-about-person, .hx-pg-page-callum-rees, .hx-pg-page-devin-cho) .hx-sc-features-grid-entries,
+.apex-page :is(.hx-pg-article-podcast-episode, .hx-pg-article-bellhaven-daily, .hx-pg-article-two-rivers-issue) .hx-sc-features-two-columns-picture-text,
+.apex-page :is(.hx-pg-article-podcast-episode, .hx-pg-article-bellhaven-daily, .hx-pg-article-two-rivers-issue) .hx-sc-prose-simple:nth-child(5),
+.apex-page :is(.hx-pg-article-podcast-episode, .hx-pg-article-bellhaven-daily, .hx-pg-article-two-rivers-issue) .hx-sc-features-grid-entries,
 .apex-page .hx-pg-landing-podcasts .hx-sc-prose-simple:nth-child(2),
 .apex-page .hx-pg-landing-podcasts .hx-sc-band-slideshow-shuffle,
 .apex-page .hx-pg-landing-podcasts .hx-sc-prose-simple:nth-child(6),
 .apex-page .hx-pg-landing-podcasts .hx-sc-band-two-columns,
-.apex-page .hx-pg-page-ethics .hx-sc-prose-simple,
-.apex-page .hx-pg-page-ethics .hx-sc-band-two-columns,
+.apex-page :is(.hx-pg-page-ethics, .hx-pg-page-corrections) .hx-sc-prose-simple,
+.apex-page :is(.hx-pg-page-ethics, .hx-pg-page-corrections) .hx-sc-band-two-columns,
 .apex-page .hx-pg-listing-resources .hx-sc-features-two-columns-media-row,
 .apex-page .hx-pg-listing-sections .hx-sc-links-link-contents,
 .apex-page .hx-pg-listing-stories .hx-sc-links-link-quick-links {
@@ -420,7 +420,7 @@ body.hx-pg-landing-eastgate .apex-main .paragraphs-bundles.pb-3d-carousel.pb-pat
   clip-path: inset(0 -100vmax);
 }
 
-.apex-page .hx-pg-page-ethics .hx-sc-intro-simple-inset {
+.apex-page :is(.hx-pg-page-ethics, .hx-pg-page-corrections) .hx-sc-intro-simple-inset {
   --r-background: #f9f9f9;
   --r-text: var(--apex-scheme-ink-dark);
   --r-heading: var(--apex-scheme-primary);
@@ -440,8 +440,8 @@ body.hx-pg-landing-eastgate .apex-main .paragraphs-bundles.pb-3d-carousel.pb-pat
 .apex-page .hx-pg-listing-events .hx-sc-band-two-columns,
 .apex-page .hx-pg-landing-eastgate .hx-sc-prose-simple:nth-child(6),
 .apex-page .hx-pg-landing-eastgate .hx-sc-features-grid-layout,
-.apex-page .hx-pg-listing-housing .hx-sc-prose-simple:nth-child(4),
-.apex-page .hx-pg-listing-housing .hx-sc-rows-vvjt-contents {
+.apex-page :is(.hx-pg-listing-housing, .hx-pg-landing-business-and-labor, .hx-pg-landing-climate, .hx-pg-landing-courts, .hx-pg-landing-transport) .hx-sc-prose-simple:nth-child(4),
+.apex-page :is(.hx-pg-listing-housing, .hx-pg-landing-business-and-labor, .hx-pg-landing-climate, .hx-pg-landing-courts, .hx-pg-landing-transport) .hx-sc-rows-vvjt-contents {
   --r-background: var(--apex-scheme-primary);
   --r-text: var(--apex-scheme-ink-light);
   --r-heading: var(--apex-scheme-ink-light);
@@ -497,16 +497,16 @@ body.hx-pg-landing-eastgate .apex-main .paragraphs-bundles.pb-3d-carousel.pb-pat
 }
 
 /* Round 26, inner pages by their mockups */
-.apex-page :is(.hx-pg-article, .hx-pg-landing-eastgate, .hx-pg-landing-newsletters, .hx-pg-listing-housing, .hx-pg-listing-sections) .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup li::before {
+.apex-page :is(.hx-pg-article, .hx-pg-landing-eastgate, .hx-pg-landing-newsletters, .hx-pg-listing-housing, .hx-pg-landing-business-and-labor, .hx-pg-landing-climate, .hx-pg-landing-courts, .hx-pg-landing-transport, .hx-pg-listing-sections) .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup li::before {
   background-color: #a94a7c;
 }
 
-.apex-page :is(.hx-pg-article, .hx-pg-landing-eastgate, .hx-pg-landing-newsletters, .hx-pg-listing-housing, .hx-pg-listing-sections) .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .pb-col-left p > a:only-child {
+.apex-page :is(.hx-pg-article, .hx-pg-landing-eastgate, .hx-pg-landing-newsletters, .hx-pg-listing-housing, .hx-pg-landing-business-and-labor, .hx-pg-landing-climate, .hx-pg-landing-courts, .hx-pg-landing-transport, .hx-pg-listing-sections) .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .pb-col-left p > a:only-child {
   color: #fff;
   background-color: #a94a7c;
 }
 
-.apex-page :is(.hx-pg-article, .hx-pg-landing-eastgate, .hx-pg-landing-newsletters, .hx-pg-listing-housing, .hx-pg-listing-sections) .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .pb-col-left p > a:only-child:is(:hover, :focus-visible) {
+.apex-page :is(.hx-pg-article, .hx-pg-landing-eastgate, .hx-pg-landing-newsletters, .hx-pg-listing-housing, .hx-pg-landing-business-and-labor, .hx-pg-landing-climate, .hx-pg-landing-courts, .hx-pg-landing-transport, .hx-pg-listing-sections) .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .pb-col-left p > a:only-child:is(:hover, :focus-visible) {
   background-color: #5d3917;
 }
 
