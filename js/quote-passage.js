@@ -2,48 +2,20 @@
  * @file
  * APEX Publication: "Copy as citation" for a passage the reader selects.
  *
- * Select 8 to 300 characters in the main content and a small "Citation
- * tools" bar appears at the foot of the window with one button. It copies a
- * ready citation, on three lines: the quote in quotation marks; the story
- * title and the site name; and a link that opens the page at that passage (a
- * URL text fragment, `#:~:text=`). The citation never carries a date, on
- * purpose.
+ * Selecting 8 to 300 characters in the main content shows a "Citation tools"
+ * bar with one button that copies the quote, the story title and a link to
+ * the passage (a URL text fragment). Copying is the parent's routine
+ * (apex/clipboard); this file reads the selection and builds the text.
  *
- * The link matches whole words: a selection that starts or ends inside a
- * word is widened to the whole word for the link only (the quote keeps what
- * the reader selected). A passage longer than ten words, or one that spans
- * paragraphs, links by its first and last words (textStart,textEnd), because
- * one exact term cannot cross a paragraph.
- *
- * Copying, the copied state and the "Citation copied" announcement are the
- * parent's one routine (apex/js/apex-clipboard.js, library apex/clipboard).
- * This file only reads the selection, places the bar and builds the text.
- * The page's own markup (Paragraphs Bundles included) is read, never changed:
- * the bar is one element placed after `main`.
- *
- * Keyboard path:
- * 1. Turn on caret browsing (F7 in Chrome, Edge and Firefox; Safari has no
- *    caret browsing, so there a reader selects with the screen reader's own
- *    text selection or the pointer), move the caret into the story, and hold
- *    Shift with the arrow keys, Home, End, Page Up or Page Down to select.
- * 2. A reader who selected by keyboard hears "Citation tools ready. Press Tab
- *    to copy as citation." once per selection.
- * 3. The very next Tab (no Shift or other modifier) moves focus straight to
- *    "Copy as citation", even when it is pressed before the bar has shown:
- *    the selection is read at that moment. A new passage arms this again.
- * 4. Enter or Space copies; "Citation copied" is announced.
- * 5. Escape on the bar hides it, puts the selection back and returns focus to
- *    where it was. While focus is on the bar it never disappears, even when
- *    copying moves the selection.
- *
- * Nothing is stored. Without JavaScript nothing appears.
- *
- * @license   SPDX-License-Identifier: GPL-2.0-or-later
+ * Keyboard path: after a keyboard selection the next Tab moves focus to the
+ * button, Enter or Space copies, and Escape hides the bar and restores focus.
  *
  * @param {Object} Drupal
  *   The Drupal global object.
  * @param {Function} once
- *   Core's once() function, which marks elements so a behavior runs once each.
+ *   Core's once() function.
+ *
+ * @license   SPDX-License-Identifier: GPL-2.0-or-later
  */
 
 (function (Drupal, once) {

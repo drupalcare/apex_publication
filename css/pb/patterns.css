@@ -1,12 +1,7 @@
 /* cspell:ignore vvja vvjb vvjf vvjh vvjl vvjp vvjr vvjs vvjt */
 /**
  * @file
- * APEX Publication: how the approved mockups set the Paragraphs Bundles and VVJ patterns.
- *
- * Ported from the mockup pages' own style rules on 2026-12-15 (round 21): the mockup wrapper classes are left out, the
- * mockup variables are written as values, fonts stay the site's font settings. Each rule was kept only when it brought
- * the built pages nearer to their mockups at 1440 and 390 pixels. Colors are in css/scheme. Loaded before
- * sections.css, which holds the site's own sections and wins where both speak.
+ * APEX Publication: Paragraphs Bundles and VVJ pattern overrides.
  */
 
 @media (min-width: 62rem) {

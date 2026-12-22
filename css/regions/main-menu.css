@@ -1,14 +1,9 @@
 /**
  * @file
  * APEX Publication: the main menu, layout and type only.
- *
- * Source: the approved mockup, mockups/view/publication/v001/home.html.
- * Verdicts (CSS-10): SUB; the spacing uses the variables apex_menu reads (CSS-94);
- * no APEX setting gives the label weight.
  */
 
 @layer apex.subtheme {
-  /* Labels with no side padding, 48px high and the mockup's gap (clamp(1rem, 2vw, 2rem)) between them. The padding variables are apex_menu's (apex_menu/css/base/apex-menu-variables.css:46-47, read at apex-menu-basic.css:113-114). */
   .hx-sc-main-menu {
     --apex-menu-toggler-size: var(--apex-px24);
     --apex-menu-toggler-icon-size: var(--apex-px16);

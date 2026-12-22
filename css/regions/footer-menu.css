@@ -1,14 +1,9 @@
 /**
  * @file
- * APEX Publication: the footer menu row (the nav_footer region), layout only.
- *
- * Source: the approved mockup, mockups/view/publication/v001/home.html
- * (.low, .low ul, .low a, .jump a).
- * Verdicts (CSS-10): SUB; APEX has no setting for the row spacing.
+ * APEX Publication: the footer menu row, layout only.
  */
 
 @layer apex.subtheme {
-  /* The region: a 1px rule on top, 0.6rem above and below the row (mockup .low, .low ul). */
   .apex-nav-footer {
     border-block-start: var(--apex-border-thin) solid var(--r-border);
   }
@@ -17,13 +12,11 @@
     padding-block: 0.6rem;
   }
 
-  /* One row from the left, 24px between links, as in the mockup. The block class and .apex-menu sit on the same nav, so the variable rule is a compound selector. */
   .hx-sc-menu-block-footer-menu.apex-menu {
     --apex-menu-padding-inline: 0;
     --apex-menu-padding-block: 0;
   }
 
-  /* Semibold links on 48px rows, 0.45rem between icon and label, no wrapping (mockup .low a). */
   .hx-sc-menu-block-footer-menu .apex-menu__link {
     display: flex;
     align-items: center;
@@ -39,7 +32,6 @@
     gap: 0 var(--apex-px24);
   }
 
-  /* Under 600px: two columns, 2rem apart, labels may wrap (mockup max-width 600px). */
   @media (max-width: 37.5rem) {
     .hx-sc-menu-block-footer-menu .apex-menu__menubar {
       display: grid;

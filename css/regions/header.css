@@ -1,18 +1,9 @@
 /**
  * @file
- * APEX Publication: the header region (logo and site name), layout and type only.
- *
- * Source: the approved mockup, mockups/view/publication/v001/home.html.
- * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
- * Verdicts (CSS-10): SUB, Publication's own look; APEX has no setting for the logo
- * size or the branding gap. The fonts and the site name size are APEX settings,
- * written by mockup-to-spec.py.
- * The mockup draws the date line above the logo; APEX puts it beside the logo
- * (BLOCKERS.md, header rows above the logo).
+ * APEX Publication: the header region, layout and type only.
  */
 
 @layer apex.subtheme {
-  /* Logo 68px high, 16px before the name, its top level with the name's line (the name's line is 68px high), as in the mockup (.brand: flex, gap 16px). */
   .hx-sc-site-logo .apex-branding__logo-svg > :where(svg) {
     inline-size: auto;
     block-size: calc(var(--apex-px48) + var(--apex-px20));
@@ -23,7 +14,6 @@
     gap: var(--apex-px16);
   }
 
-  /* The site name: the heading font (APEX's site-name list holds display faces only), bold and slightly tight, no heading margin. */
   .hx-sc-site-logo .site-name {
     display: flex;
     align-items: center;
@@ -34,8 +24,6 @@
     font-weight: 750;
   }
 
-  /* The slogan: italic in the heading font, 8px under the name, as in the mockup. It wraps on a phone: APEX keeps it on
-   * one line (apex_theme css/components/header.css:154), which pushed the nameplate past the screen edge at 390. */
   .hx-sc-site-logo .site-slogan {
     margin-block-start: var(--apex-px8);
     white-space: normal;
@@ -43,7 +31,7 @@
     font-style: italic;
   }
 
-  /* Two rows, as in the mockup: the dateline band across the top; the nameplate on the left and the ear (support line and Subscribe) on the right. Placed by grid lines, because APEX's header preset orders the logo first. */
+  /* Placed by grid lines, because APEX's header preset orders the logo first. */
   .apex-header__inner:has(> .hx-sc-header-block-block-header-one) {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 20rem);
@@ -61,7 +49,6 @@
     grid-column: 1;
   }
 
-  /* The dateline: a 44px band, semibold, ruled underneath. */
   .hx-sc-header-block-block-header-one {
     display: flex;
     grid-row: 1;
@@ -78,7 +65,6 @@
     margin: 0;
   }
 
-  /* The ear: a box up to 20rem wide, a 4px top rule, italic serif words over a filled button. */
   .hx-sc-header-block-block-header-two {
     display: grid;
     grid-row: 2;
@@ -98,14 +84,12 @@
     margin: 0;
   }
 
-  /* The words and the button sit in one text field, so the 0.6rem gap is set on that field as well (mockup .ear). */
   .hx-sc-header-block-block-header-two .apex-field {
     display: grid;
     justify-items: start;
     gap: 0.6rem;
   }
 
-  /* Below 768px (APEX's medium grid breakpoint; the header has no breakpoint setting, CSS-61) the ear goes full width under the nameplate, as in the mockup. */
   @media (max-width: 47.99rem) {
     .apex-header__inner:has(> .hx-sc-header-block-block-header-one) {
       grid-template-columns: minmax(0, 1fr);
@@ -120,7 +104,6 @@
     }
   }
 
-  /* Phone (mockup max-width 600px): a 52px logo. */
   @media (max-width: 37.5rem) {
     .hx-sc-site-logo .apex-branding__logo-svg > :where(svg) {
       block-size: calc(var(--apex-px48) + var(--apex-px4));
@@ -130,7 +113,6 @@
       min-block-size: calc(var(--apex-px48) + var(--apex-px4));
     }
 
-    /* The name wraps to two lines here; the mockup centres the 52px logo on them (.brand: align-items center), about 12px down. */
     .hx-sc-site-logo .branding-first {
       margin-block-start: var(--apex-px12);
     }

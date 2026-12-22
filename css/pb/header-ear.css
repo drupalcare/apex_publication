@@ -1,13 +1,6 @@
 /**
  * @file
  * APEX Publication: the header ear's Subscribe link as a filled button.
- *
- * The ear is a Paragraphs Bundles paragraph whose text format keeps no class
- * on links, and Paragraphs Bundles styles its links outside any cascade
- * layer, so this override lives here, also outside a layer, naming the PB
- * class (CSS-88 exception).
- * Source: mockups/view/publication/v001/home.html (.ear, .g .btn).
- * Colors: css/scheme/apex_publication-scheme.css.
  */
 
 .hx-sc-header-block-block-header-two .paragraphs-bundles p a[href] {

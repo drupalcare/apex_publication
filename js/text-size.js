@@ -1,29 +1,15 @@
 /**
- * @param {Object} Drupal
- *   The Drupal global object.
- * @param {Function} once
- *   Core's once() function, which marks elements so a behavior runs once each.
  * @file
  * APEX Publication: a reader's text size control (A, A+, A++) on story pages.
  *
- * A small "Text size" group with three buttons is placed at the start of the
- * content area, on pages with body text (`.apex-field--text-formatted` in
- * main). Pressing a
- * button sets `data-apex-text-size` on `<html>`, and
- * css/components/text-size.css scales the story body text by it. The choice
- * is a reading preference kept in localStorage under
- * `apexPublicationTextSize` (only the keyword: "standard", "large" or
- * "larger"), so it stays on every story page.
+ * Sets `data-apex-text-size` on `<html>`; css/components/text-size.css scales
+ * the story body by it. The choice is kept in localStorage. Without
+ * JavaScript, or with storage blocked, the page keeps its normal size.
  *
- * Story pages are node pages other than the front page
- * (`body.path-node:not(.path-frontpage)`), the same scope as the reading
- * progress bar. Elsewhere this file does nothing and applies no stored size.
- *
- * A body field inside a link or button (the hero's linked summary) is never
- * the insertion point: buttons inside a link are invalid and unusable.
- *
- * Without JavaScript, or when storage is blocked, the page shows no control
- * and the text keeps its normal size. Browser zoom works as always.
+ * @param {Object} Drupal
+ *   The Drupal global object.
+ * @param {Function} once
+ *   Core's once() function.
  *
  * @license   SPDX-License-Identifier: GPL-2.0-or-later
  */

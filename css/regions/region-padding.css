@@ -1,27 +1,13 @@
 /**
  * @file
- * APEX Publication: region padding the approved mockup leaves out.
- *
- * Moved here from the package theme settings on 2026-12-13: Hatchout locks region padding settings to the theme's
- * defaults (hatchout library/layout-rules.yml locked_settings, owner rule 2026-11-18), so the package may not set them.
- * Same result as the settings it replaces: APEX adds .apex-padding-inline-off / .apex-padding-block-off for them
- * (apex_theme partials/_footer-container.html.twig, _nav-primary.html.twig, _top-container.html.twig), which skips
- * apex_theme/css/layout/apex-layout.css:173-181. Layer apex.subtheme comes after apex.layout, so these win.
+ * APEX Publication: region padding the approved design leaves out.
  */
 
 @layer apex.subtheme {
-  /* Pages on the landing page content type (contact, forms): APEX pads the main container and its content slot both
-     (apex_theme/css/layout/apex-layout.css:178-181), so the sections sat one gutter further in than the mockup's single
-     page gutter. The :has() rule below never matches them (no .apex-ct-sections node, no first-child sections
-     wrapper). Measured 2026-12-15 (round 15f): the first heading's left edge then matches the mockup at 1440 and 390. */
   body.page-node-type-apex-landing-page .apex-main > .apex-main__inner {
     padding-inline: 0;
   }
 
-  /* Pages whose body is a list of sections on a content type other than the section page (locations, people, events):
-     APEX pads the main container and its content slot both, so these pages sat one gutter further in than the
-     mockup's single page gutter (mockups/view/publication/v001, measured 2026-12-13). The content slot keeps its padding;
-     the container's is removed. */
   body:not(.page-node-type-pb-content) .apex-main:has(.node.apex-ct-sections, .node--view-mode-full > .node__content > .paragraphs-bundles:first-child) > .apex-main__inner {
     padding: 0;
   }

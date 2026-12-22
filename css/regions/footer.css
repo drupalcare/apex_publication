@@ -1,25 +1,15 @@
 /**
  * @file
- * APEX Publication: the footer columns (headings, menus, social links), layout and type only.
- *
- * Source: the approved mockup, mockups/view/publication/v001/home.html.
- * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
- * Verdicts (CSS-10): SUB, Publication's own look; APEX has no setting for the footer
- * heading style or a menu shown as a column. The column widths are the APEX setting
- * layout__footer_3col, written by mockup-to-spec.py. Contact lines drawn with icons
- * are Paragraphs Bundles icons whose size is a field, never CSS (the icon list
- * in Paragraphs Bundles replaces them).
+ * APEX Publication: the footer columns, layout and type only.
  */
 
 @layer apex.subtheme {
-  /* These regions keep the mockup's 1.125rem text on a phone (its body size at every width); APEX's fluid base would make it smaller. */
   :where(.apex-footer, .apex-nav-footer) {
     --apex-text-base: 1.125rem;
 
     font-size: 1.125rem;
   }
 
-  /* The footer band: 40px between the rows, the column gap and the top and bottom padding fluid (mockup .foot). The slots add none of their own. */
   .apex-footer .apex-footer__inner {
     padding-block: clamp(2.5rem, 5vw, 4rem);
     row-gap: 2.5rem;
@@ -30,7 +20,6 @@
     padding-block: 0;
   }
 
-  /* Column headings: the heading font, 1.4rem bold, 0.7rem above the lines (mockup .foot h2). */
   .apex-footer :where(.hx-sc-footer-block-block-footer-first-one, .hx-sc-menu-block-nav-read-and-listen, .hx-sc-social-links) h2 {
     margin: 0 0 0.7rem;
     font-family: var(--apex-font-heading, inherit);
@@ -39,27 +28,23 @@
     line-height: 1.15;
   }
 
-  /* The copyright row: 16px above and below, 16px type (mockup .copy). */
   .apex-copyright .apex-copyright__inner {
     padding-block: var(--apex-px16);
     font-size: var(--apex-px16);
     line-height: 1.55;
   }
 
-  /* Social links: small icons beside their names, side by side from the left, as in the mockup. */
   .hx-sc-social-links .apex-social__list {
     justify-content: flex-start;
     gap: var(--apex-px10);
     padding-inline: 0;
   }
 
-  /* Social icons: 46px outlined squares, as in the mockup (shape, fill and color are the block's settings). */
   .hx-sc-social-links .apex-social__icon {
     inline-size: calc(var(--apex-px48) - var(--apex-px2));
     block-size: calc(var(--apex-px48) - var(--apex-px2));
   }
 
-  /* The reading menu: two columns of 48px semibold lines, as in the mockup. */
   .hx-sc-menu-block-nav-read-and-listen .apex-menu__menubar {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -78,7 +63,6 @@
     font-weight: var(--apex-font-semibold);
   }
 
-  /* Between 600px and 992px: two columns, the third across the full row (mockup max-width 991px). */
   @media (min-width: 37.5625rem) and (max-width: 61.99rem) {
     .apex-footer__inner.apex-grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -89,14 +73,13 @@
     }
   }
 
-  /* Footer columns 1fr, 1.1fr and 1.3fr from APEX's 992px footer breakpoint, as in the mockup; APEX's three-column presets are equal or 1-2-1. */
+  /* APEX's three-column presets are equal or 1-2-1, so the columns are set here. */
   @media (min-width: 62rem) {
     .apex-footer__inner.apex-grid {
       grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr) minmax(0, 1.3fr);
     }
   }
 
-  /* Phone: the copyright line from the left, then the designer credit on one line at the right, 8px under it, as in the mockup (its copyright row wraps; the second part is right-aligned). */
   @media (max-width: 47.99rem) {
     .hx-sc-copyright .apex-copyright-block {
       text-align: start;

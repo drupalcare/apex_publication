@@ -1,11 +1,7 @@
 /* cspell:ignore vvjb */
 /**
  * @file
- * APEX Publication: color declarations of the theme's own CSS (website rule CSS-87).
- *
- * Only the scheme's own variables are read here, plus (round 5, owner order) the
- * mockup's five home-page grounds, named once as --apex-publication-* roles. Attached last, as the apex_publication/scheme
- * library.
+ * APEX Publication: color declarations of the theme's own CSS.
  */
 
 /* The dateline band: the header's form gray, ruled in the heading color. */
@@ -31,14 +27,14 @@
   background-color: var(--r-button-background-hover);
 }
 
-/* Quote this passage bar (css/components/quote-passage.css sets its layout): opaque over the text. */
+/* Quote this passage bar: opaque over the text. */
 .apex-publication-quote {
   color: var(--r-text);
   border-color: var(--r-border);
   background-color: var(--r-background);
 }
 
-/* Text size buttons: APEX's button colors, restated above the Paragraphs Bundles reset (css/pb/text-size.css). */
+/* Text size buttons: APEX's button colors, restated above the Paragraphs Bundles reset. */
 .apex-main .apex-publication-text-size__button {
   --apex-focus-ring-color: var(--r-text);
 
@@ -52,10 +48,6 @@
   background-color: var(--r-button-background-hover);
 }
 
-/* Home page content sections (css/pb/sections.css sets their layout). Round 5: the mockup's own grounds,
-   named once as roles (mockup home.html:45-53, the .g-* role sets): rose #f7ecf2, sand #f1e7d9, paper #f9f9f9,
-   link on light grounds #0b5c61, border on dark bands #e8d3b4. They replace the earlier seed mixes, which
-   were close but not equal (sand was grayer). Plum, teal and brown stay the accent, secondary and primary seeds. */
 :where(.hx-pg-home) {
   --apex-publication-rose: #f7ecf2;
   --apex-publication-sand: #f1e7d9;
@@ -64,8 +56,6 @@
   --apex-publication-band-border: #e8d3b4;
 }
 
-/* The page ground under the bands: the mockup's :root --r-background, paper (home.html:56). Needs checking:
-   the region ground is set by the region's scheme config, which this file cannot read. */
 :where(.hx-pg-home) .apex-main {
   --r-background: var(--apex-publication-paper);
 
@@ -143,7 +133,7 @@
   --r-button-text: var(--apex-scheme-ink-light);
 }
 
-/* Every band paints its ground and its headings (Paragraphs Bundles headings inherit the text color). */
+/* Every band paints its ground and its headings, because Paragraphs Bundles headings inherit the text color. */
 :where(.hx-pg-home) .hx-sc-band-alert,
 :where(.hx-pg-home) .hx-sc-gallery-carousel-feed,
 :where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-tabs-glossary),
@@ -179,7 +169,6 @@
   color: var(--r-heading);
 }
 
-/* Section heads and the Top stories heading: the 3px rule in the heading color. */
 :where(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-band-tabs-glossary) :where(.field--name-pb-content-body, .pb-content__title),
 :where(.hx-pg-home) .hx-sc-band-tabs-glossary :where(.field--name-pb-content-body, .pb-content__title),
 :where(.hx-pg-home) .hx-sc-features-three-columns-frontpage :where(.field--name-pb-content-body, .pb-content__title),
@@ -196,9 +185,7 @@
   border-color: var(--r-heading);
 }
 
-/* Shared look (round 19): VVJ accordion and tab controls. apex_form's apex-form-pb-button-revert.css gives every .button
-   inside a Paragraphs Bundles paragraph the theme's button surface (0,4,0, outside the layers), which also painted these
-   controls solid. Each rule below restores what the pattern's own stylesheet sets. */
+/* Beats the apex_form button revert, which paints VVJ accordion and tab controls solid. */
 .apex-page .paragraphs-bundles .vvj-pattern .vvja-button.vvja-button {
   color: inherit;
   background-color: transparent;
@@ -228,22 +215,18 @@
   }
 }
 
-/* A heading's own field wrapper takes the heading's color; the bridge file gives a section's text color to every div. */
 .apex-page .paragraphs-bundles.paragraphs-bundles :is(h1, h2, h3, h4) :where(.apex-field, .field, .field__item) {
   color: inherit;
 }
 
-/* Section headings take the heading role, as in the mockups; Paragraphs Bundles sets them to the text color. */
 .apex-page .apex-main .paragraphs-bundles .pb-ui-inner :where(h2, h3, h4) {
   color: var(--r-heading);
 }
 
-/* Flip card figures take the pattern's own color for its dark ground, not the page's text color. */
 .apex-page .vvj-pattern.vvj-pattern.vvjf.vvj-pattern--vvjf-figures :is(.flipbox-front, .flipbox-back, .vvj-count) {
   color: var(--vvj-stage-color);
 }
 
-/* Pattern colors of the inner pages (round 21), ported from the mockups by lead_port2.py. */
 .apex-page .apex-main .pb-sl:is(.hx-sc-band-two-columns, .hx-sc-band-two-columns *, .hx-sc-features-two-columns-signup, .hx-sc-features-two-columns-signup *, .hx-sc-features-two-columns-sticky-aside, .hx-sc-features-two-columns-sticky-aside *) {
   border-top-color: var(--r-heading);
 }
@@ -325,10 +308,7 @@ body.hx-pg-landing-eastgate .apex-main .pb-icon:is(.hx-sc-features-grid-icon-sta
 body.hx-pg-landing-eastgate .apex-main .paragraphs-bundles.pb-3d-carousel.pb-pattern--3d-carousel-portfolio:is(.hx-sc-band-three-d-carousel-portfolio, .hx-sc-band-three-d-carousel-portfolio *) .pb-3d-carousel__ring > .pb-3d-carousel__slide.pb-3d-carousel__slide {
   background: var(--r-background);
 }
-/* End of the ported pattern colors. */
 
-/* Band grounds of the inner pages (round 19), generated from the mockups by lead_tones.py: the colors each band draws,
-   as the region's own roles on that section; the ground runs to both screen edges. */
 .apex-page .hx-pg-article .hx-sc-prose-simple-pull-quote,
 .apex-page .hx-pg-article .hx-sc-intro-simple-inset,
 .apex-page :is(.hx-pg-listing-housing, .hx-pg-landing-business-and-labor, .hx-pg-landing-climate, .hx-pg-landing-courts, .hx-pg-landing-transport) .hx-sc-prose-simple:nth-child(2),
@@ -474,15 +454,12 @@ body.hx-pg-landing-eastgate .apex-main .paragraphs-bundles.pb-3d-carousel.pb-pat
   clip-path: inset(0 -100vmax);
 }
 
-/* End of the generated band grounds. */
-
 /* Footer icons follow the footer text color. */
 .apex-page .apex-footer .pb-icon .pb-svg svg,
 .apex-page [class*="footer"] .pb-icon .pb-svg svg {
   color: var(--r-text);
 }
 
-/* Round 22, home page by its mockup (home.html). */
 .hx-pg-home.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup li::marker {
   color: #a94a7c;
 }
@@ -496,7 +473,6 @@ body.hx-pg-landing-eastgate .apex-main .paragraphs-bundles.pb-3d-carousel.pb-pat
   background-color: #5d3917;
 }
 
-/* Round 26, inner pages by their mockups */
 .apex-page :is(.hx-pg-article, .hx-pg-landing-eastgate, .hx-pg-landing-newsletters, .hx-pg-listing-housing, .hx-pg-landing-business-and-labor, .hx-pg-landing-climate, .hx-pg-landing-courts, .hx-pg-landing-transport, .hx-pg-listing-sections) .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup li::before {
   background-color: #a94a7c;
 }
@@ -546,7 +522,7 @@ body:not(.hx-pg-home) .apex-page .apex-main .pb-sl-two-col--signup {
   background-color: #f1e7d9;
 }
 
-/* Icons stand bare on the card, as the mockups draw them; layout in css/pb/sections.css. */
+/* Icons stand bare on the card; layout is in css/pb/sections.css. */
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats .pb-icon__header .icon-wrapper {
   --apex-icon-ground: transparent;
 
@@ -558,12 +534,12 @@ body:not(.hx-pg-home) .apex-page .apex-main .pb-sl-two-col--signup {
   color: #fff;
 }
 
-/* Line icons keep their open shapes.  The base paints every icon shape. */
+/* Line icons keep their open shapes. */
 .apex-page .apex-main .paragraphs-bundles.pb-icon .icon-wrapper svg[fill="none"] :is(path, rect, circle, line, polyline, polygon, ellipse) {
   fill: none;
 }
 
-/* Inner pages, round 34: grounds and text colors of the mockups. */
+/* Inner pages: grounds and text colors. */
 body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule {
   --r-background: #0f6d70;
   --r-heading: #fff;
@@ -614,7 +590,7 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
   background: #a94a7c;
 }
 
-/* Log in, round 32: the panel wears the heading color, its words the page ground. */
+/* Log in: the panel wears the heading color, its words the page ground. */
 body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content.apex-region--content {
   border-color: var(--r-border);
 }
@@ -659,5 +635,3 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
 body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-filters .exposed-form label {
   color: var(--r-heading);
 }
-
-/* End of log in. */

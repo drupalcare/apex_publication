@@ -1,12 +1,7 @@
 /* cspell:ignore colors outside any layer */
 /**
  * @file
- * APEX Publication: the demo notice in the highlight region (an alert holding an accordion).
- *
- * Colors: only the highlight region's own --r-* variables (website rule CSS-98).
- * The scheme sets them from the approved mockup (scheme-regions.yml, build step B3).
- * In css/pb/ because it overrides Paragraphs Bundles' own outside any layer styles
- * (website rule CSS-88); every selector names a Paragraphs Bundles class.
+ * APEX Publication: the demo notice in the highlight region.
  */
 
 /* The region's background runs edge to edge. */
@@ -15,7 +10,6 @@
   background-color: var(--r-background);
 }
 
-/* Paragraphs Bundles colors its inner text with --pb-tx; nested bundles inherit it. */
 .apex-highlight .paragraphs-bundles {
   --pb-tx: var(--r-text);
 }
@@ -27,7 +21,7 @@
   background-color: var(--r-background);
 }
 
-/* The mockup draws the notice without the alert's state icon. */
+/* The notice has no state icon. */
 .apex-highlight .paragraphs-bundles.pb-alert[data-alert-state] > .pb-ui-inner > .pb-alert--top > .pb-alert__state-icon {
   display: none;
 }
@@ -58,7 +52,6 @@
   color: var(--r-link-hover);
 }
 
-/* No space above or below the 38px row (Paragraphs Bundles pads the alert box 6px). */
 .apex-highlight .paragraphs-bundles.pb-alert > .pb-ui-inner {
   padding-block: 0;
 }

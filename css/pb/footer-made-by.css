@@ -1,14 +1,7 @@
 /* cspell:ignore unlayered */
 /**
  * @file
- * APEX Publication: the footer "Theme demo by Flash Web Center" line as one sentence, and the contact lines' spacing.
- *
- * The package builds the line from several Paragraphs Bundles paragraphs (the
- * words, an icon, the link, the company line, an icon, the Comptroller link);
- * the mockup prints them as one paragraph (mockups/view/publication/v001/home.html,
- * p.llc). Paragraphs Bundles sets their display outside any cascade layer, so
- * this override lives here, also outside a layer, naming PB classes (CSS-88
- * exception).
+ * APEX Publication: the footer "made by" line and the contact lines' spacing.
  */
 
 .hx-sc-footer-block-block-socialicons-text :is(.paragraphs-bundles, .pb-ui-inner, .pb-content__full, .pb-icon__header, .icon-wrapper, .apex-field, p) {
@@ -17,8 +10,6 @@
   padding: 0;
 }
 
-/* The icon paragraphs: Paragraphs Bundles lays them out with three- and four-class selectors, matched here plus the
- * block class (the package's icon paragraphs carry no pb-icon--line class). */
 .hx-sc-footer-block-block-socialicons-text .paragraphs-bundles.pb-icon :is(.pb-icon__inner, .pb-content__full, .pb-icon__header, .icon-wrapper, .apex-field) {
   display: inline;
 }
@@ -28,7 +19,6 @@
   block-size: 20px;
 }
 
-/* The link icons sit on the text line, 20px as in the mockup (p.llc svg); Paragraphs Bundles draws them 80px. */
 .hx-sc-footer-block-block-socialicons-text .paragraphs-bundles.pb-icon .pb-svg {
   display: inline-flex;
   vertical-align: middle;
@@ -36,14 +26,12 @@
   block-size: 20px;
 }
 
-/* The contact lines in the first footer column: Paragraphs Bundles icon paragraphs, no margin, 38px rows (mockup .ln). Unlayered because Paragraphs Bundles sets their box outside any layer. */
+/* The contact lines are Paragraphs Bundles icon paragraphs. */
 .hx-sc-footer-block-block-footer-first-one .hx-sc-band-icon {
   min-block-size: 38px;
   margin: 0;
 }
 
-/* Each contact line is one row: a 23px icon, then the words 9.6px after it, at the column's start (mockup .ln: flex,
- * gap .6rem, align center; .i 23px). Paragraphs Bundles stacks and centers an icon paragraph and draws the icon 80px. */
 .hx-sc-footer-block-block-footer-first-one .hx-sc-band-icon :is(.pb-icon__inner, .pb-content__full) {
   margin: 0;
   padding: 0;

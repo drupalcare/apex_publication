@@ -1,18 +1,9 @@
 /**
  * @file
- * APEX Publication: the "Text size" control of js/text-size.js and the story body sizes it sets, layout and type only.
- *
- * The control exists only when JavaScript made it, so its selectors are the
- * classes that file adds. The sizes apply only while `<html>` carries
- * `data-apex-text-size` (set by that file on story pages only) and only to the
- * story body text in main; headings keep their own sizes.
- * The buttons' own rules (size, frame, pressed state, focus) are in
- * css/pb/text-size.css, because Paragraphs Bundles resets buttons outside any
- * layer. Colors are not here: css/scheme/apex_publication-scheme.css (CSS-87).
+ * APEX Publication: the "Text size" control and the story body sizes it sets, layout and type only.
  */
 
 @layer apex.subtheme {
-  /* The story body, one step and two steps up; paragraphs and lists inherit it. */
   html[data-apex-text-size="large"] body.path-node:not(.path-frontpage) main .apex-field--text-formatted {
     font-size: 112.5%;
   }
@@ -26,7 +17,6 @@
     font-size: inherit;
   }
 
-  /* The group: the label and three buttons in one row above the story body. */
   .apex-publication-text-size {
     display: flex;
     flex-wrap: wrap;

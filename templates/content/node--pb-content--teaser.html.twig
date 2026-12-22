@@ -3,12 +3,8 @@
  * @file
  * APEX Publication: PB Content in the teaser view mode (search results).
  *
- * PB Content is an open-layout content type: all of its content is the
- * pb_content_type_body paragraphs field, and Paragraphs Bundles ships its
- * teaser display disabled, so a teaser fell back to the whole page. This
- * prints the same markup as apex_theme's node.html.twig, but its content is
- * only the apex_search excerpt: PB Content's display fields (width, opacity,
- * background) and links are layout settings, not text for a result row.
+ * Prints apex_theme's node.html.twig markup, but its content is only the
+ * apex_search excerpt, because PB Content's fields are layout settings.
  */
 #}
 {% set classes = [
@@ -28,8 +24,7 @@
   {% if not ((label and view_mode != 'full') or display_submitted) %}{% set header_classes = header_classes|merge(['header-is-empty']) %}{% endif %}
   <header{{ create_attribute().addClass(header_classes) }}>
     {{ title_prefix }}
-    {# The display already returned a linked <h3>; wrapping it again nests a
-       heading inside a heading. See ApexThemeHooks::nodeLabel(). #}
+    {# The display already returned a linked <h3>; wrapping it again would nest headings. #}
     {% if label and view_mode != 'full' and label_is_heading %}
       {{ label }}
     {% elseif label and view_mode != 'full' %}
@@ -46,15 +41,7 @@
           {{ author_picture }}
         </div>
       {% endif %}
-        {#
-          `date` is the rendered `created` field (NodeThemeHooks.php:159), a
-          human-formatted string with no machine-readable half, so
-          `<time datetime>` carries the timestamp from
-          `node.getCreatedTime()` (same pattern as comment.html.twig:147).
-          It is guarded because core sets `date` to '' when the `created`
-          element is not in the display, which would otherwise yield an empty
-          <time>.
-        #}
+        {# `date` has no machine-readable half, so `<time datetime>` is built from the created time; core sets `date` to '' when the field is hidden. #}
         <div{{ author_attributes.addClass('node__author-info') }}>
           {{ 'By'|t }} {{ author_name }}
           {%- if date %} |
