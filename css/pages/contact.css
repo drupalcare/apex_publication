@@ -1,0 +1,99 @@
+/* cspell:ignore hx */
+/**
+ * @file
+ * APEX Publication: Contact pages.
+ */
+
+/* The repeated page class beats the shipped pb-992 rule that sets the 3:9 column split. */
+@media (min-width: 62rem) {
+  .hx-pg-contact-newsroom.hx-pg-contact-newsroom.hx-pg-contact-newsroom .paragraphs-bundles.pb-layout.pb__992 .pb-two-columns.pb-two-columns--l3-l9 {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: clamp(2rem, 5vw, 5rem);
+  }
+}
+
+/* The repeated page class beats the shipped pb-992 rule that sets the 3:9 column split. */
+.hx-pg-contact-newsroom.hx-pg-contact-newsroom.hx-pg-contact-newsroom .paragraphs-bundles.pb-sl-text--lede {
+  padding-block: clamp(1.5rem, 3vw, 2.5rem) 0;
+}
+
+.hx-pg-contact-newsroom .pb-sl-text--lede .pb-simple__inner {
+  padding-block: 1rem;
+}
+
+.hx-pg-contact-newsroom .pb-sl-text--lede h1.pb-content__title {
+  padding-top: 0.7rem;
+  border-top: 3px solid var(--r-heading);
+}
+
+.hx-pg-contact-newsroom .pb-sl-text--lede .pb-content__full p {
+  max-width: none;
+  font-size: 1.25rem;
+}
+
+.hx-pg-contact-newsroom .pb-col-right .pb-simple__inner {
+  padding: 0;
+}
+
+.hx-pg-contact-newsroom.hx-pg-contact-newsroom .pb-col-right .pb-simple__inner h2.pb-content__title {
+  margin: 1.5rem 0 0.6rem;
+  font-size: 1.6rem;
+}
+
+.hx-pg-contact-newsroom .pb-col-right .pb-simple__inner p {
+  margin: 0 0 0.7rem;
+  font-size: 1.125rem;
+}
+
+.hx-pg-contact-newsroom .pb-col-right .pb-simple__inner p + p {
+  margin-block-start: 0.9rem;
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-contact-newsroom .pb-sl-text--lede .pb-content__full p {
+    font-size: 1.75rem;
+  }
+}
+
+@media (max-width: 61.99rem) {
+  .hx-pg-contact-newsroom main {
+    --apex-text-base: 1.125rem;
+
+    font-size: var(--apex-text-base);
+  }
+}
+
+/* The repeated page class beats the shipped pb-992 rule that sets the 3:9 column split. */
+.hx-pg-contact-newsroom.hx-pg-contact-newsroom .pb-sl-text--lede .pb-content__full p {
+  line-height: 1.4;
+}
+
+.hx-pg-contact-newsroom .webform-submission-form :is(input.apex-input, select.apex-select) {
+  min-height: 3rem;
+}
+
+.hx-pg-contact-newsroom .webform-submission-form textarea.apex-input {
+  min-height: 14.8rem;
+}
+
+/* An empty label field prints an empty pill. */
+.apex-page .hx-pg-contact-newsroom .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+  padding-block-start: 4.5rem;
+}
+
+@media (min-width: 62rem) {
+  .apex-page .hx-pg-contact-newsroom .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+    padding-block-start: 6.5rem;
+  }
+}
+
+/* Forms: open fields on the section ground, square buttons. */
+body .apex-page .apex-main .hx-pg-contact-newsroom .pb-col-right .pb-simple__inner.pb-simple__inner {
+  padding: 0;
+  border: 0;
+}
+
+/* Stories: the desk picker on one row, a tall lead picture. */
+body .apex-page .apex-main .hx-pg-contact-newsroom .node__content > :last-child {
+  margin-block-end: calc(-1 * var(--apex-region-padding-block));
+}

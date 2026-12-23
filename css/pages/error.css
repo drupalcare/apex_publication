@@ -1,0 +1,62 @@
+/* cspell:ignore hx */
+/**
+ * @file
+ * APEX Publication: Error pages (403, 404).
+ */
+
+/* An empty label field prints an empty pill. */
+@media (min-width: 62rem) {
+  .apex-page .hx-pg-error .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links {
+    padding-block-end: 9rem;
+  }
+
+  .apex-page .hx-pg-error .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links {
+    padding-block-start: 8rem;
+  }
+
+  .apex-page .hx-pg-error .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
+    padding-block-start: 10rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-error .node__content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    margin: 24px clamp(1.25rem, 4vw, 3.6rem) 48px;
+    border: 1px solid var(--r-border);
+  }
+
+  body .apex-page .apex-main .hx-pg-error .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro {
+    display: grid;
+    align-content: center;
+    margin: 0;
+    padding: 48px 52px;
+    border: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-error .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro :is(.pb-simple__inner, .pb-content__full, h1, p) {
+    margin-inline: 0;
+    padding-inline: 0;
+    border: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-error .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-quick-links {
+    margin: 0;
+    padding: 48px 52px;
+  }
+
+  body .apex-page .apex-main .hx-pg-error .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-quick-links :is(.pb-link__inner, .pb-content__full) {
+    margin: 0;
+    padding: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-error .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-quick-links .pb-content__full {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Stories: the desk picker on one row, a tall lead picture. */
+body .apex-page .apex-main .hx-pg-error .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro .pb-content__full.pb-content__full > .field--name-pb-content-body.field--name-pb-content-body,
+body .apex-page .apex-main .hx-pg-error .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro .pb-content__full.pb-content__full > .field--name-pb-content-body.field--name-pb-content-body p {
+  padding-inline: 0;
+}

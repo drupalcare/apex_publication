@@ -1,0 +1,63 @@
+/* cspell:ignore hx */
+/**
+ * @file
+ * APEX Publication: About pages.
+ */
+
+/* Entry facts: plain table rows; the portrait fills its column. */
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-about-publication .paragraphs-bundles.hx-sc-intro-simple-manifesto.hx-sc-intro-simple-manifesto.hx-sc-intro-simple-manifesto {
+    padding-inline: 57.6px;
+  }
+
+  .apex-page .apex-main .hx-pg-about-publication .paragraphs-bundles.hx-sc-intro-simple-manifesto.hx-sc-intro-simple-manifesto.hx-sc-intro-simple-manifesto > .pb-ui-inner > .pb-content__full {
+    display: grid;
+    grid-template-rows: auto;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    gap: 48px;
+    align-items: start;
+    padding-inline: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-about-publication .paragraphs-bundles.hx-sc-intro-simple-manifesto.hx-sc-intro-simple-manifesto.hx-sc-intro-simple-manifesto > .pb-ui-inner > .pb-content__full > * {
+    grid-area: auto;
+    margin: 0;
+  }
+}
+
+/* The events drawing shows whole. */
+@media (max-width: 61.99rem) {
+  /* Heading rows on a phone keep both side margins. */
+  .apex-page .apex-main .hx-pg-about-publication .hx-sc-hero-masthead.hx-sc-hero-masthead .pb-u-image-full {
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+  }
+
+  .apex-page .apex-main .hx-pg-about-publication .hx-sc-hero-masthead.hx-sc-hero-masthead .pb-u-image-full svg {
+    position: relative;
+    inset-inline-start: 50%;
+    inline-size: auto;
+    max-inline-size: none;
+    block-size: 100%;
+    translate: -50% 0;
+  }
+}
+
+/* About: the opening sits on the page margins. */
+body .apex-page .apex-main .hx-pg-about-design .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text > .pb-ui-inner {
+  padding-inline: max(16px, 4vw);
+}
+/* Podcasts, the FAQ band on a phone. */
+@media (max-width: 47.9375rem) {
+  body.hx-pg-about-publication:not(.hx-pg-home) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .paragraphs-bundles):has(h2) {
+    padding-block: 2.5rem 0;
+  }
+
+  body.hx-pg-about-publication:not(.hx-pg-home) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .paragraphs-bundles):has(h2) > .pb-ui-inner > .pb-content__full h2 {
+    margin-block-end: 0.2rem;
+  }
+
+  .apex-page .apex-main .hx-pg-about-publication .hx-sc-hero-masthead.hx-sc-hero-masthead .pb-u-image-full .pb-svg--art {
+    block-size: 100%;
+  }
+}
