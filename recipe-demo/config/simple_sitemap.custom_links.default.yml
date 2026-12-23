@@ -1,0 +1,9 @@
+links:
+  -
+    path: /
+    priority: '1.0'
+    changefreq: ''
+  -
+    path: /about-this-design
+    priority: '0.5'
+    changefreq: ''

@@ -6,11 +6,14 @@ label: Global
 tags:
   canonical_url: '[current-page:url]'
   description: 'APEX Publication: an introduction to the site, its pages and how to get in touch.'
+  og_image: '[site:url]themes/contrib/apex_publication/images/social-card.png'
   og_site_name: '[site:name]'
   og_type: website
+  robots: 'noindex, follow'
   schema_web_site_id: '[site:url]#website'
   schema_web_site_name: '[site:name]'
   schema_web_site_type: WebSite
   schema_web_site_url: '[site:url]'
   title: '[current-page:title] | [site:name]'
+  twitter_cards_image: '[site:url]themes/contrib/apex_publication/images/social-card.png'
   twitter_cards_type: summary_large_image

@@ -64,13 +64,13 @@ default:
               format: fw_basic
           pb_content_title:
             -
-              value: 'Page not found'
+              value: 'Where to go from here'
           pb_content_title_alignment:
             -
               value: left
           pb_content_title_tag:
             -
-              value: h1
+              value: h2
           pb_display_bg_opacity:
             -
               value: 100

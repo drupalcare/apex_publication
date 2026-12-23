@@ -38,7 +38,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"APEX Publication is a reader-funded newsroom in Bellhaven: city hall, housing, climate, courts, podcasts and the Eastgate Files investigation."}'
+      value: '{"description":"APEX Publication is a reader-funded newsroom in Bellhaven: city hall, housing, climate, courts, podcasts and the Eastgate Files investigation.","robots":"index, follow"}'
   pb_content_type_body:
     -
       entity:
@@ -55,9 +55,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_alert_body:
             -
               entity:
@@ -74,9 +71,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p><strong>Breaking</strong> The council voted 6-3 to pause Eastgate rezonings.</p>'
@@ -132,9 +126,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -151,9 +142,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Bellhaven <em>Updated this morning</em></p><h3>In brief</h3><ol><li><strong><a href="/sections/the-eastgate-files">Council votes on the Eastgate pause</a></strong> The roll call, the arguments on both sides, and what the auditor will be allowed to read.</li><li><strong><a href="/sections/housing">The rent numbers the city stopped publishing</a></strong> Clayfield lost its quarterly rent report in spring. We rebuilt it from 900 listings.</li><li><strong><a href="#desks">The 14 bus and the garage</a></strong> Why the last bus leaves Mill End before the last shift ends.</li><li><strong><a href="/sections/housing">Eviction court, from the back row</a></strong> One morning, 38 cases, and an average hearing of four minutes.</li><li><strong><a href="#desks">Where the flood money landed</a></strong> 214 flooded properties were bought. Nobody had to say what came next.</li></ol>'
@@ -180,9 +168,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h3><a href="/sections/the-eastgate-files">The developer who owns half of Eastgate, and the council that kept saying yes</a></h3>'
@@ -208,9 +193,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Plum marks the buildings one firm owns. Illustration, not a survey.</p>'
@@ -242,9 +224,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>One family firm has won 311 of the last 340 planning votes. We read every file.</p><p>Over six months, two reporters read 1,412 pages of city records and counted every planning vote since 2019. The same firm asked for 340 decisions. It got what it wanted in 311 of them. By Marta Oyelaran and Devin Cho.</p><p>The city’s own planners advised against the firm 41 times and lost. On Monday the council paused 19 of its rezonings and ordered an audit from outside the city.</p><p><a href="/sections/the-eastgate-files">Read the investigation</a></p>'
@@ -271,9 +250,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h3>Most read</h3><ul><li><a href="/sections/the-eastgate-files">The four months it took to get 1,412 pages</a></li><li><a href="#desks">The 14 bus and the garage</a></li><li><a href="#data">Who owns your building</a></li><li><a href="#desks">Stop calling it a shipyard closure</a></li><li><a href="#desks">Where the flood money landed</a></li></ul><h3>The question</h3><blockquote><p>Why does everything get approved?</p><p><em>A Dovebank resident, at Clayfield Library</em></p></blockquote><h3>How we work</h3><ul><li><a href="/sections/the-eastgate-files#reported">How we counted 340 votes</a></li><li><a href="/sections/the-eastgate-files">What we publish instead of a name</a></li><li><a href="/sections/the-eastgate-files">What happens when we get it wrong</a></li></ul><h3>Seen something?</h3><ul><li><a href="#contact">Send the newsroom a tip</a></li><li><a href="#events">Come to open hours</a></li></ul>'
@@ -365,9 +341,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Columns, guest essays and notes from the editor, all of them signed.</p>'
@@ -388,9 +361,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>The council did not discover a problem. It was handed one, 41 times.</p><p><em>Gideon Marsh, columnist</em></p>'
@@ -422,9 +392,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>I wrote the memo. I still think it was right.</p><p><em>Ada Nwachukwu, former planning supervisor</em></p>'
@@ -456,9 +423,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Why we named the employer and not the analyst.</p><p><em>Editor’s note</em></p>'
@@ -490,9 +454,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>A flood map is a promise about where you can sleep.</p><p><em>Ivy Sardar, climate</em></p>'
@@ -524,9 +485,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Stop calling it a shipyard closure. Count the jobs first.</p><p><em>Hugh Danvers, business and labor</em></p>'
@@ -558,9 +516,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>A bus route is a decision about who gets to keep a night job.</p><p><em>Tomas Berki, transport</em></p>'
@@ -637,9 +592,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2 id="desks">From the desks</h2><p>One story from each, picked this morning.</p>'
@@ -665,9 +617,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_tab_section:
             -
               entity:
@@ -684,9 +633,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -703,9 +649,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_publication:publication-desk-housing-65dc1c'
@@ -733,9 +676,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<h3>The rent numbers the city stopped publishing</h3><p>The city printed a rent report every quarter until this spring, when the page for Clayfield went blank. We rebuilt it from 900 public listings. A two-room apartment now costs a fifth more than it did when the last report came out.</p><p>By Marta Oyelaran</p>'
@@ -767,9 +707,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -786,9 +723,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_publication:publication-desk-climate-af1646'
@@ -816,9 +750,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<h3>Where the flood money landed</h3><p>Federal buyout money bought 214 flooded properties in Dovebank. We mapped what happened to the land afterward, which nobody was required to publish. Some lots are parks now. Most are grass behind a chain.</p><p>By Ivy Sardar</p>'
@@ -850,9 +781,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -869,9 +797,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_publication:publication-desk-business-75c723'
@@ -899,9 +824,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<h3>Stop calling it a shipyard closure</h3><p>Four hundred jobs went. Almost none of them were shipyard jobs, and the difference decided who qualified for retraining money. The welders got it. The cooks, cleaners and guards who worked beside them did not.</p><p>By Hugh Danvers</p>'
@@ -933,9 +855,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -952,9 +871,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_publication:publication-desk-transport-f057b6'
@@ -982,9 +898,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<h3>The 14 bus and the garage</h3><p>The last 14 leaves Mill End at 10:40 p.m. The late shift at the garage ends at 11. For two years riders have asked for twenty more minutes, and for two years the answer has been a study.</p><p>By Tomas Berki</p>'
@@ -1016,9 +929,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -1035,9 +945,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_publication:publication-desk-courts-acad88'
@@ -1065,9 +972,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<h3>Eviction court, from the back row</h3><p>We sat through one morning in the county’s busiest courtroom. There were 38 cases. The average hearing took four minutes, and most tenants were gone before the next name was called.</p><p>By Callum Rees</p>'
@@ -1117,9 +1021,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2 id="data">Data and trackers</h2><p>Turn a card over to see what is inside.</p>'
@@ -1145,9 +1046,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_grid_body:
             -
               entity:
@@ -1164,9 +1062,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -1183,9 +1078,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Search every Eastgate vote, donation and rezoning since 2019. We add new votes every Friday and mark the ones that went against staff advice.</p>'
@@ -1218,9 +1110,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_publication:publication-data-tracker'
@@ -1248,9 +1137,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>See what is inside</p>'
@@ -1297,9 +1183,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -1316,9 +1199,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Type your address to see how high the water came in 2023 and where it could reach by 2050. It covers every street in Dovebank and Mill End.</p>'
@@ -1350,9 +1230,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_publication:publication-data-flood-map'
@@ -1380,9 +1257,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>See what is inside</p>'
@@ -1429,9 +1303,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -1448,9 +1319,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>We traced 4,300 rental addresses back to 61 owners. Find yours, and see what else the same owner has bought nearby.</p>'
@@ -1483,9 +1351,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_publication:publication-data-owners'
@@ -1513,9 +1378,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>See what is inside</p>'
@@ -1562,9 +1424,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -1581,9 +1440,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>It took four months and a lawsuit to get 1,412 pages from the city. Every page is here to read, sorted by date and by meeting.</p>'
@@ -1616,9 +1472,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_publication:publication-data-records'
@@ -1646,9 +1499,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>See what is inside</p>'
@@ -1710,9 +1560,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2 id="listen">Listen and look</h2><p>Podcasts and the stories that need pictures.</p>'
@@ -1738,9 +1585,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_slideshow_section:
             -
               entity:
@@ -1757,9 +1601,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -1776,9 +1617,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Each square is one planning vote. The filled ones are the 311 one firm won, out of 340. The story runs in eight parts.</p>'
@@ -1834,9 +1672,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -1853,9 +1688,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Episode 6 of The Eastgate Files. Nine council members, one long evening, and the hour when the count moved.</p>'
@@ -1911,9 +1743,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -1930,9 +1759,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Fifteen minutes of local news, recorded before sunrise, so it is ready when your coffee is.</p>'
@@ -1987,9 +1813,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -2006,9 +1829,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Fen Adeyemi spends a Saturday at the market and asks every stall the same question: who still grows this here?</p>'
@@ -2063,9 +1883,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -2082,9 +1899,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>We walked every piece of land bought with federal flood money. One house is still standing in a row of empty lots.</p>'
@@ -2157,9 +1971,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_svg_image:
             -
               value: 'apex_publication:publication-form-morning-4d19f9'
@@ -2187,9 +1998,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -2206,9 +2014,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h2 id="support">Nobody pays us to look away.</h2><p>APEX Publication takes no money from developers. The Eastgate investigation cost $61,000 to report, and members covered all of it. Their money pays for:</p><ul><li>Four months of asking for public records</li><li>Two reporters on one story for half a year</li><li>Briefings where members ask the questions</li></ul><p><a href="#newsletter">Join from $8 a month</a></p>'
@@ -2235,9 +2040,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h3 id="newsletter">The Morning Cadd</h3><p>Everything Bellhaven needs to know, in your inbox by 6 a.m. on weekdays. Free, written by a person, and one click to leave.</p><ul><li>The main story, told in two minutes</li><li>Public meetings to attend that day</li><li>One public record worth reading</li><li>Corrections, if we made a mistake</li></ul>'
@@ -2263,9 +2065,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_webform:
                     -
                       target_id: fw_email
@@ -2338,9 +2137,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2 id="events">Events</h2><p>Meet the people who write this. Most evenings are free.</p>'
@@ -2366,9 +2162,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -2385,9 +2178,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_publication:publication-event-open-hours-2e81c7'
@@ -2416,9 +2206,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_views:
                     -
                       target_id: fw_timeline_events_home

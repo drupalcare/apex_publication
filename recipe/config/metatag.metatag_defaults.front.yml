@@ -6,6 +6,7 @@ label: 'Front page'
 tags:
   canonical_url: '[site:url]'
   og_type: website
+  robots: 'index, follow'
   schema_organization_id: 'https://flashwebcenter.com/#organization'
   schema_organization_name: '[site:name]'
   schema_organization_type: Organization

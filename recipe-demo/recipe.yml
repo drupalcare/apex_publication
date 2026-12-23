@@ -24,6 +24,7 @@ install:
   - apex_theme_settings
   - apex_block
   - apex_copyright
+  - simple_sitemap
   - vvj_core
   - vvjb
   - vvjt

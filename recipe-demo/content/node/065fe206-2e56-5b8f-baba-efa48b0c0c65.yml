@@ -35,7 +35,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"APEX Publication is a free Drupal theme for newspapers and magazines, shown here on a made-up newsroom in Bellhaven."}'
+      value: '{"description":"APEX Publication is a free Drupal theme for newspapers and magazines, shown here on a made-up newsroom in Bellhaven.","robots":"index, follow"}'
   pb_content_type_body:
     -
       entity:
@@ -52,9 +52,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -71,9 +68,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_publication:publication-design-page-9c2922'
@@ -102,9 +96,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>A real theme, set on an invented newsroom. APEX Publication is a free Drupal theme for newspapers, magazines and blogs.</p><p>To show it with real pages instead of filler, we made up a paper in a town called Bellhaven, gave it eight staff and one long investigation, and built its website.</p><p>The newsroom, its people, its prices and its results are invented. Nothing here is an offer, and no form sends or keeps your data.</p>'
@@ -192,9 +183,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_display_css_classes:
             -
               value: 'pb-sl-widget pb-sl-widget--spec hx-sc-facts-widget-spec'
