@@ -13,3 +13,4 @@ tags:
   schema_organization_url: '[site:url]'
   schema_web_site_publisher: 'a:2:{s:5:"@type";s:12:"Organization";s:3:"@id";s:40:"https://flashwebcenter.com/#organization";}'
   shortlink: '[site:url]'
+  title: 'Drupal News Magazine Theme Demo | APEX Publication'

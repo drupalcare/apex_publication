@@ -124,6 +124,34 @@ default:
                   pb_display_css_classes:
                     -
                       value: hx-it-block-apex-publication-highlight-alert-bundle-slimline-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 280da8fb-7eae-5213-baa4-242d6be375ef
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Want this for your organization? <a href="https://flashwebcenter.com/request-quote">Flash Web Center builds and hosts it</a>.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-block-apex-publication-highlight-alert-bundle-slimline-i2
           pb_display_alert_close_persist:
             -
               value: none
