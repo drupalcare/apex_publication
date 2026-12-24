@@ -35,7 +35,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"APEX Publication is a free Drupal theme for newspapers and magazines, shown here on a made-up newsroom in Bellhaven.","robots":"index, follow"}'
+      value: '{"description":"APEX Publication is a free Drupal theme for newspapers and magazines, shown here on a made-up newsroom in Bellhaven."}'
   pb_content_type_body:
     -
       entity:

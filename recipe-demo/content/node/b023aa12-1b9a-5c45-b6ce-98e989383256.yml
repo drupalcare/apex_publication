@@ -38,7 +38,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"APEX Publication is a reader-funded newsroom in Bellhaven: city hall, housing, climate, courts, podcasts and the Eastgate Files investigation.","robots":"index, follow"}'
+      value: '{"description":"APEX Publication is a reader-funded newsroom in Bellhaven: city hall, housing, climate, courts, podcasts and the Eastgate Files investigation."}'
   pb_content_type_body:
     -
       entity:
