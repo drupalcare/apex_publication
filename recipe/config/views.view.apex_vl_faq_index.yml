@@ -5,6 +5,7 @@ dependencies:
     - field.storage.node.apex_faq_answer
     - node.type.apex_faq
   module:
+    - metatag_views
     - node
     - text
     - user
@@ -422,7 +423,12 @@ display:
     display_plugin: page
     position: 1
     display_options:
-      display_extenders: {  }
+      display_extenders:
+        metatag_display_extender:
+          metatags:
+            schema_web_page_type: CollectionPage
+            schema_web_page_id: '[current-page:url]#webpage'
+            schema_web_page_breadcrumb: 'Yes'
       path: apex-faqs/all-questions
       menu:
         type: tab

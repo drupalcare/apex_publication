@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: d5f585e9-9a19-44ea-99cb-b4527db3e990
+  default_langcode: en
+default:
+  path:
+    -
+      value: /webform/fw_join
+  alias:
+    -
+      value: /form/fw-join
+  status:
+    -
+      value: true

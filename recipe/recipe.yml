@@ -91,6 +91,7 @@ install:
   - metatag
   - metatag_open_graph
   - metatag_twitter_cards
+  - metatag_views
   - search_api_db
   - paragraph_bundle_3d_carousel
   - paragraph_bundle_3d_flip_box

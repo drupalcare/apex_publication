@@ -30,3 +30,43 @@ install:
   - vvjt
 config:
   strict: true
+  actions:
+    views.view.apex_vl_article:
+      setProperties:
+        display.page_card.display_options.display_extenders.metatag_display_extender.metatags.description: 'Article (card layout) on the APEX Publication site: browse the full list and open any entry to read it in full.'
+        display.page_row.display_options.display_extenders.metatag_display_extender.metatags.description: 'Article (row layout) on the APEX Publication site: browse the full list and open any entry to read it in full.'
+        display.page_row.display_options.display_extenders.metatag_display_extender.metatags.title: 'Article (row layout) | [site:name]'
+        display.page_compact.display_options.display_extenders.metatag_display_extender.metatags.description: 'Article (compact layout) on the APEX Publication site: browse the full list and open any entry to read it in full.'
+        display.page_compact.display_options.display_extenders.metatag_display_extender.metatags.title: 'Article (compact layout) | [site:name]'
+    views.view.apex_vl_event:
+      setProperties:
+        display.page_card.display_options.display_extenders.metatag_display_extender.metatags.description: 'Event (card layout) on the APEX Publication site: browse the full list and open any entry to read it in full.'
+        display.page_row.display_options.display_extenders.metatag_display_extender.metatags.description: 'Event (row layout) on the APEX Publication site: browse the full list and open any entry to read it in full.'
+        display.page_row.display_options.display_extenders.metatag_display_extender.metatags.title: 'Event (row layout) | [site:name]'
+        display.page_compact.display_options.display_extenders.metatag_display_extender.metatags.description: 'Event (compact layout) on the APEX Publication site: browse the full list and open any entry to read it in full.'
+        display.page_compact.display_options.display_extenders.metatag_display_extender.metatags.title: 'Event (compact layout) | [site:name]'
+    views.view.apex_vl_faq:
+      setProperties:
+        display.page_card.display_options.display_extenders.metatag_display_extender.metatags.description: 'FAQ (card layout) on the APEX Publication site: browse the full list and open any entry to read it in full.'
+        display.page_row.display_options.display_extenders.metatag_display_extender.metatags.description: 'FAQ (row layout) on the APEX Publication site: browse the full list and open any entry to read it in full.'
+        display.page_row.display_options.display_extenders.metatag_display_extender.metatags.title: 'FAQ (row layout) | [site:name]'
+        display.page_compact.display_options.display_extenders.metatag_display_extender.metatags.description: 'FAQ (compact layout) on the APEX Publication site: browse the full list and open any entry to read it in full.'
+        display.page_compact.display_options.display_extenders.metatag_display_extender.metatags.title: 'FAQ (compact layout) | [site:name]'
+    views.view.apex_vl_faq_index:
+      setProperties:
+        display.page_index.display_options.display_extenders.metatag_display_extender.metatags.description: 'FAQ index on the APEX Publication site: browse the full list and open any entry to read it in full.'
+        display.page_index.display_options.display_extenders.metatag_display_extender.metatags.title: 'FAQ index | [site:name]'
+    views.view.apex_vl_person:
+      setProperties:
+        display.page_card.display_options.display_extenders.metatag_display_extender.metatags.description: 'Person (card layout) on the APEX Publication site: browse the full list and open any entry to read it in full.'
+        display.page_row.display_options.display_extenders.metatag_display_extender.metatags.description: 'Person (row layout) on the APEX Publication site: browse the full list and open any entry to read it in full.'
+        display.page_row.display_options.display_extenders.metatag_display_extender.metatags.title: 'Person (row layout) | [site:name]'
+        display.page_compact.display_options.display_extenders.metatag_display_extender.metatags.description: 'Person (compact layout) on the APEX Publication site: browse the full list and open any entry to read it in full.'
+        display.page_compact.display_options.display_extenders.metatag_display_extender.metatags.title: 'Person (compact layout) | [site:name]'
+    views.view.apex_vl_resource:
+      setProperties:
+        display.page_card.display_options.display_extenders.metatag_display_extender.metatags.description: 'Resource (card layout) on the APEX Publication site: browse the full list and open any entry to read it in full.'
+        display.page_row.display_options.display_extenders.metatag_display_extender.metatags.description: 'Resource (row layout) on the APEX Publication site: browse the full list and open any entry to read it in full.'
+        display.page_row.display_options.display_extenders.metatag_display_extender.metatags.title: 'Resource (row layout) | [site:name]'
+        display.page_compact.display_options.display_extenders.metatag_display_extender.metatags.description: 'Resource (compact layout) on the APEX Publication site: browse the full list and open any entry to read it in full.'
+        display.page_compact.display_options.display_extenders.metatag_display_extender.metatags.title: 'Resource (compact layout) | [site:name]'

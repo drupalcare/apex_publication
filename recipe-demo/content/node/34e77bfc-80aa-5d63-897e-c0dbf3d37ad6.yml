@@ -20,7 +20,7 @@ default:
       value: 'Business and Labor'
   created:
     -
-      value: 1797816379
+      value: 1798175411
   promote:
     -
       value: false
@@ -350,6 +350,9 @@ default:
           pb_display_slide_prev_next:
             -
               value: true
+          pb_display_slide_play_stop:
+            -
+              value: null
     -
       entity:
         _meta:

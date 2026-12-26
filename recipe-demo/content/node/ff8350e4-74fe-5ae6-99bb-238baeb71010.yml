@@ -20,7 +20,7 @@ default:
       value: 'The Room Where the Vote Changed'
   created:
     -
-      value: 1797816379
+      value: 1798175411
   promote:
     -
       value: false
@@ -168,7 +168,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<p>The drawing is the episode: one bar for each minute. The color changes at minute 22, when the members come back from a break and the numbers are not the same.</p><table><tbody><tr><th scope="row">Show</th><td>The Eastgate Files, episode 6</td></tr><tr><th scope="row">Host</th><td>Fen Adeyemi</td></tr><tr><th scope="row">Length</th><td>34 minutes</td></tr><tr><th scope="row">Recorded</th><td>118 Harbor Row and the council room</td></tr></tbody></table>'
+                      value: '<p>The drawing is the episode: one bar for each minute. The color changes at minute 22, when the members come back from a break and the numbers are not the same.</p><table><caption>Details of The Eastgate Files, episode 6</caption><tbody><tr><th scope="row">Show</th><td>The Eastgate Files, episode 6</td></tr><tr><th scope="row">Host</th><td>Fen Adeyemi</td></tr><tr><th scope="row">Length</th><td>34 minutes</td></tr><tr><th scope="row">Recorded</th><td>118 Harbor Row and the council room</td></tr></tbody></table>'
                       format: fw_full
                   pb_content_title:
                     -

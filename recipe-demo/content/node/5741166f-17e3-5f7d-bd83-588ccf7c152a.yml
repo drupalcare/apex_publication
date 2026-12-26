@@ -24,7 +24,7 @@ default:
       value: 'The rent numbers the city stopped publishing'
   created:
     -
-      value: 1797816379
+      value: 1798175411
   promote:
     -
       value: false
@@ -74,6 +74,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>Clayfield lost its quarterly rent report in spring. Nobody announced it. We rebuilt the number from 900 public listings, and it has gone up by a fifth.</p><p><strong>By Marta Oyelaran.</strong> August 23, 2027</p><p>Reported from Clayfield over nine weeks, with data by Devin Cho.</p>'
@@ -114,6 +117,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_svg_image_wide:
             -
               value: 'apex_publication:publication-rent-report-521bc9'
@@ -150,6 +156,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_left_column:
             -
               entity:
@@ -166,6 +175,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_title:
                     -
                       value: 'The numbers'
@@ -197,6 +209,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_link_section_title:
                             -
                               value: '900 listings'
@@ -223,6 +238,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_link_section_title:
                             -
                               value: '61 owners'
@@ -250,6 +268,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_link_section_title:
                             -
                               value: '38 cases'
@@ -277,6 +298,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_link_section_title:
                             -
                               value: '1,412 pages'
@@ -304,6 +328,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_link_section_title:
                             -
                               value: '6 steps'
@@ -332,6 +359,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>Until this spring, the city’s housing office printed a short report every three months. It gave one number for each neighborhood: what a two-room apartment rents for. Tenants took it to lease renewals. Landlords used it too, and so did council members, who quoted it in hearings about new buildings.</p><p>Then the Clayfield page went blank. There was no notice and no vote. The other neighborhoods stayed where they were, so the gap was easy to miss. We asked the housing office why. It said the Clayfield figures were under review and gave no date for their return.</p>'
@@ -366,6 +396,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>If the city would not count, we could. For nine weeks we saved every public rental listing we could find in Clayfield: on websites, in shop windows and on the corkboard at the library.</p><p>We took out the repeats, the short furnished stays and the ads with no address. That left 900. For each one we wrote down the street, the number of rooms, the asking rent and the date we saw it. Then a second person checked every line against the saved copy.</p>'
@@ -400,6 +433,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>A two-room apartment in Clayfield now costs a fifth more than it did in the last report the city printed. The climb is not even. Streets near the library rose the most. The older blocks by the river rose the least.</p><p>An asking rent is not the same as a rent paid. People who have stayed in one place for years often pay less than the ads say, and our count cannot see them. What it shows is the price a person would find if they had to move this week.</p>'
@@ -434,6 +470,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>A tenant with the old report could put it on the table. Without it, the landlord’s figure is the only one in the room. The council has the same problem. Each time it weighs a new building, somebody asks what rents are nearby. For Clayfield, nobody at city hall can now say.</p><p>Today the only public count of Clayfield rents is the sheet behind this story. It has 900 rows, each with a street, a number of rooms, an asking rent and the date we saw it.</p>'
@@ -516,6 +555,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>They took away the only number I could bring to the table. Now it is my word against his, and he owns the building.</p>'
@@ -550,6 +592,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p id="counted"><strong>Note: how we counted.</strong></p><p>We compared 900 listings posted from May to July 2027 with the city’s last report for Clayfield, using the same room sizes. Marta Oyelaran collected them and Devin Cho checked the math. We sent the housing office our method and asked for its own count.</p><p>Found a mistake? <a href="/about/corrections">See how we handle corrections</a>.</p>'
@@ -575,6 +620,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<h2>More from the desk</h2>'
@@ -606,6 +654,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_grid_body:
             -
               entity:
@@ -622,6 +673,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<h3><a href="/stories/eviction-court-from-the-back-row">Eviction court, from the back row</a></h3><p>One morning in the county’s busiest courtroom: 38 cases, about four minutes each.</p><p>July 27, 2027</p>'
@@ -647,6 +701,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<h3><a href="/stories/who-owns-your-building">Who owns your building</a></h3><p>We traced 4,300 rental addresses to 61 owners. Look up yours.</p><p>August 4, 2027</p>'
@@ -672,6 +729,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<h3><a href="/sections/the-eastgate-files/the-developer-who-owns-half-of-eastgate">The developer who owns half of Eastgate</a></h3><p>How one family firm came to own every second building in a neighborhood.</p><p>August 2, 2027</p>'
@@ -712,6 +772,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_svg_image:
             -
               value: 'apex_publication:publication-form-morning-4d19f9'
@@ -739,6 +802,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_left_column:
             -
               entity:
@@ -755,6 +821,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<h2>Nobody pays us to look away.</h2><p>APEX Publication takes no money from developers. The Eastgate investigation cost $61,000 to report, and members covered all of it. Their money pays for:</p><ul><li>Four months of asking for public records</li><li>Two reporters on one story for half a year</li><li>Briefings where members ask the questions</li></ul><p><a href="/subscribe">Join from $8 a month</a></p>'
@@ -781,6 +850,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>Everything Bellhaven needs to know, in your inbox by 6 a.m. on weekdays. Free, written by a person, and one click to leave.</p><ul><li>The main story, told in two minutes</li><li>Public meetings to attend that day</li><li>One public record worth reading</li><li>Corrections, if we made a mistake</li></ul>'
@@ -812,6 +884,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_webform:
                     -
                       target_id: fw_email

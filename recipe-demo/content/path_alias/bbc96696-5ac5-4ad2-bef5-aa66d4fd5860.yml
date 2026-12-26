@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: bbc96696-5ac5-4ad2-bef5-aa66d4fd5860
+  default_langcode: und
+default:
+  path:
+    -
+      value: /webform/fw_email
+  alias:
+    -
+      value: /form/fw-email
+  status:
+    -
+      value: true

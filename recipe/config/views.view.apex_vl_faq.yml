@@ -8,6 +8,7 @@ dependencies:
     - node.type.apex_faq
     - taxonomy.vocabulary.apex_tx_tags
   module:
+    - metatag_views
     - node
     - taxonomy
     - user
@@ -381,7 +382,12 @@ display:
           empty: false
           content: '<h2 class="visually-hidden">All questions</h2>'
           tokenize: false
-      display_extenders: {  }
+      display_extenders:
+        metatag_display_extender:
+          metatags:
+            schema_web_page_type: CollectionPage
+            schema_web_page_id: '[current-page:url]#webpage'
+            schema_web_page_breadcrumb: 'Yes'
       path: apex-faqs/card
       menu:
         type: 'default tab'
@@ -446,7 +452,12 @@ display:
           empty: false
           content: '<h2 class="visually-hidden">All questions</h2>'
           tokenize: false
-      display_extenders: {  }
+      display_extenders:
+        metatag_display_extender:
+          metatags:
+            schema_web_page_type: CollectionPage
+            schema_web_page_id: '[current-page:url]#webpage'
+            schema_web_page_breadcrumb: 'Yes'
       path: apex-faqs/compact
       menu:
         type: tab
@@ -505,7 +516,12 @@ display:
           empty: false
           content: '<h2 class="visually-hidden">All questions</h2>'
           tokenize: false
-      display_extenders: {  }
+      display_extenders:
+        metatag_display_extender:
+          metatags:
+            schema_web_page_type: CollectionPage
+            schema_web_page_id: '[current-page:url]#webpage'
+            schema_web_page_breadcrumb: 'Yes'
       path: apex-faqs/row
       menu:
         type: tab

@@ -29,7 +29,7 @@ installed. Enable `apex_subtheme_helper` first, then the theme.
 - `drupal/entity_reference_revisions` (`^1.15`): `entity_reference_revisions`
 - `drupal/field_group` (`4.1.0-beta1`): `field_group`
 - `drupal/link_attributes` (`^2.1`): `link_attributes`
-- `drupal/metatag` (`^2.2`): `metatag`, `metatag_open_graph`, `metatag_twitter_cards`
+- `drupal/metatag` (`^2.2`): `metatag`, `metatag_open_graph`, `metatag_twitter_cards`, `metatag_views`
 - `drupal/paragraphs` (`^1.23`): `paragraphs`
 - `drupal/paragraphs_bundles` (`2.2.x-dev`): `paragraph_bundle_3d_carousel`, `paragraph_bundle_3d_flip_box`, `paragraph_bundle_accordion`, `paragraph_bundle_alert`, `paragraph_bundle_card`, `paragraph_bundle_carousel`, `paragraph_bundle_content`, `paragraph_bundle_grid`, `paragraph_bundle_hero`, `paragraph_bundle_icon`, `paragraph_bundle_image`, `paragraph_bundle_layout`, `paragraph_bundle_link`, `paragraph_bundle_slideshow`, `paragraph_bundle_tabs`, `paragraph_bundle_views`, `paragraph_bundle_webform`, `paragraphs_bundles`, `paragraphs_bundles_apex`, `paragraphs_bundles_patterns`
 - `drupal/robotstxt` (`^1.6`): `robotstxt`
